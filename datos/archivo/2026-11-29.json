@@ -1,5 +1,1029 @@
 [
  {
+  "id": "b26b041b0ffd01",
+  "fuente_id": "abc-economia",
+  "titular": "¿Estás de baja laboral? Estos son los 5 límites legales que las mutuas tienen prohibido cruzar",
+  "bajada": "Cada día, más de millón y medio de trabajadores faltan a su puesto en España en un momento en el que las incapacidades temporales marcan máximos históricos. Según los últimos balances de la Seguridad Social, solo durante el último ejercicio cerrado se iniciaron cerca de diez…",
+  "enlace": "https://www.abc.es/economia/cuentas-corrientes/baja-laboral-limites-legales-mutuas-prohibido-cruzar-20261130025413-nt.html",
+  "fecha": "2026-11-30T04:37:48+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "d81d2f20a08804",
+  "fuente_id": "yahoo-finance",
+  "titular": "NVDA Stock: Cathie Wood Sees 25% Five-Year Returns, CEO Jensen Huang Faces Congress In High-Stakes AI Week",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNazZETHJCaTUtNFc5REVtTzJ1cnBHT3k2dWdGSVNNbjJlZHRQZk1XdE1tRmEyN2dSOV83R1dTR1ZGZWktdXoxakE2bEw0RkhrcDBJQW9aaklqNG84bWNyTGU2eVVveThJbDg5dWlEOUNJZEl0N3hSZGt1SjdEMmFXemloMFNYNDk3WGQzb3ZkZktZZ3lQQURB?oc=5",
+  "fecha": "2026-11-30T04:37:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "6d4c120d927fc2",
+  "fuente_id": "abc-economia",
+  "titular": "Atención si eres familia monoparental con dos hijos: así cambia tu situación el 1 de enero de 2027",
+  "bajada": "Sacar adelante una casa con un solo sueldo y dos menores a cargo obliga a hacer encaje de bolillos cada mes, una realidad que explica por qué la tasa de riesgo de pobreza en estos hogares ronda ya el 50,6 %, casi el doble que la media nacional. Sin embargo, la publicación del…",
+  "enlace": "https://www.abc.es/economia/cuentas-corrientes/atencion-familia-monoparental-dos-hijos-cambia-situacion-20261130025420-nt.html",
+  "fecha": "2026-11-30T04:12:15+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "5601184bcadaa2",
+  "fuente_id": "it-brief",
+  "titular": "Salesbox urges wider AI use to boost B2B demand generation",
+  "bajada": "Marketers face pressure to turn rising AI spend into pipeline gains, as most still lack the readiness to use the tools consistently.",
+  "enlace": "https://itbrief.com.au/story/salesbox-urges-wider-ai-use-to-boost-b2b-demand-generation",
+  "fecha": "2026-11-30T04:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "c8f2d50d963ad1",
+  "fuente_id": "ecommercenews",
+  "titular": "Salesbox urges wider AI use to boost B2B demand generation",
+  "bajada": "Marketers face pressure to turn rising AI spend into pipeline gains, as most still lack the readiness to use the tools consistently.",
+  "enlace": "https://ecommercenews.com.au/story/salesbox-urges-wider-ai-use-to-boost-b2b-demand-generation",
+  "fecha": "2026-11-30T04:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "e58a3f6579b51f",
+  "fuente_id": "abc-economia",
+  "titular": "El día después",
+  "bajada": "Hace unos días tuve un encuentro con importantes inversores en el que el tema de conversación era, básicamente, el día después de las elecciones. Y la sensación que me llevé fue muy clara: hay un sensación de angustia. Alguno llegó incluso a confesar que llevaba varios días sin…",
+  "enlace": "https://www.abc.es/economia/jose-ramon-iturriaga-dia-despues-20261130043709-nt.html",
+  "fecha": "2026-11-30T03:37:09+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "f3e959a8687261",
+  "fuente_id": "yahoo-finance",
+  "titular": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGZRVmU5SjNER0dTcGh1NmZuV3pZUHdDcHljZDlZcXVZb21lb2dzbXVPSHhuUl9fWGJiZ3pHb2ZOcXVCclVoNmhNRjRjd2VMRDU4YXhka3RPM191NUZWc0lEd1NWZXllTFZ0NFYxZUpGUWtvMENQTmxIV0Q3MG9kOThWU2hPdXZnNlo1eDRJbVF4NzFiT282R2Vjaw?oc=5",
+  "fecha": "2026-11-30T03:32:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "d2f64e8d28241b",
+  "fuente_id": "it-brief",
+  "titular": "What It Takes to Build Reliable Vision Systems for Real-World Physical AI",
+  "bajada": "Millimetre-level depth errors can cause grasp failures or collisions, making camera testing and synchronisation vital before robots reach production.",
+  "enlace": "https://itbrief.com.au/story/what-it-takes-to-build-reliable-vision-systems-for-real-world-physical-ai",
+  "fecha": "2026-11-30T03:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "867d7d8b99ecb3",
+  "fuente_id": "channellife",
+  "titular": "What It Takes to Build Reliable Vision Systems for Real-World Physical AI",
+  "bajada": "Millimetre-level depth errors can cause grasp failures or collisions, making camera testing and synchronisation vital before robots reach production.",
+  "enlace": "https://channellife.com.au/story/what-it-takes-to-build-reliable-vision-systems-for-real-world-physical-ai",
+  "fecha": "2026-11-30T03:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "f925356b25b61d",
+  "fuente_id": "channellife",
+  "titular": "Vision AI and Language Models: Turning Camera Footage into Operational Decisions",
+  "bajada": "Industrial sites can now turn unwatched camera footage into faster safety action, as AI summaries help supervisors spot risks before they repeat.",
+  "enlace": "https://channellife.com.au/story/vision-ai-and-language-models-turning-camera-footage-into-operational-decisions",
+  "fecha": "2026-11-30T03:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "332bbfd063fe96",
+  "fuente_id": "ecommercenews",
+  "titular": "What It Takes to Build Reliable Vision Systems for Real-World Physical AI",
+  "bajada": "Millimetre-level depth errors can cause grasp failures or collisions, making camera testing and synchronisation vital before robots reach production.",
+  "enlace": "https://ecommercenews.com.au/story/what-it-takes-to-build-reliable-vision-systems-for-real-world-physical-ai",
+  "fecha": "2026-11-30T03:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "466772e058037e",
+  "fuente_id": "ecommercenews",
+  "titular": "Attention has moved to the screen. The budgets are still catching up",
+  "bajada": "Budgets are lagging behind viewers, even as paid streaming in Southeast Asia has climbed 19% to more than 61 million accounts and 4.2 billion hours watched.",
+  "enlace": "https://ecommercenews.com.au/story/attention-has-moved-to-the-screen-the-budgets-are-still-catching-up",
+  "fecha": "2026-11-30T03:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "191789c5492ce5",
+  "fuente_id": "ecommercenews",
+  "titular": "Vision AI and Language Models: Turning Camera Footage into Operational Decisions",
+  "bajada": "Industrial sites can now turn unwatched camera footage into faster safety action, as AI summaries help supervisors spot risks before they repeat.",
+  "enlace": "https://ecommercenews.com.au/story/vision-ai-and-language-models-turning-camera-footage-into-operational-decisions",
+  "fecha": "2026-11-30T03:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "7e4d7601d84954",
+  "fuente_id": "the-manufacturer",
+  "titular": "Chinese automotive supplier Rongtai plans further expansion in León, Mexico",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU01ldEZQLTZpOHd2MDZRaXhkMkp5VlBNTUJCa0UxaVRLaEtNekJzQmlMQ2s5U1dxdU16SUxDeU0wdzVOdjJRcWxUbWN1UzJqYVUtRkFaTEZFUU5nbG1RN1JPNmtsSjdJSEljYlhfV1dUa3FWQTBndEVQR25lVHl2RXJMTGF0Y2RwS2Q3ZnJsNGt6WmctMDdYOGlQM3hjNWRxZTVwaXBqMklMcFhmc3UzYUVJRjhiYnc?oc=5",
+  "fecha": "2026-11-30T03:19:04+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "489dc249157003",
+  "fuente_id": "the-manufacturer",
+  "titular": "North America Manufacturing News Digest – the industry stories you should be aware of",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlpMY09lbVBXMTQwU2J5RV9yNDFFOXg2SE9hNDFTQ1dHM3BlQ1RONmJYU0Z3dTMtcWpyREIyUWRkY1JOeXVoSVkwQXFFZkFoRkRSdVJKQ1c1LWNqbEEtWVd3dFJCZkxJT3Q2NGU3b3BfVFZzcUVaMm1MR0JMeXJyTmJTb1R5aXNqaEhGX2JORnJfa0lNOVR1SldOWkNTbXFxR0V2cWhhak4wdkUtTHNGTHF6SVphRktZUU5PdDBhZWVNYVBkN0tmRldDTEM?oc=5",
+  "fecha": "2026-11-30T03:19:04+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "6f3b1d8d6311ca",
+  "fuente_id": "securitybrief",
+  "titular": "Qualys warns AI-driven bug hunts are fuelling patch rush",
+  "bajada": "Pressure on IT teams is mounting as AI-assisted vulnerability hunting accelerates disclosures while critical systems remain slow to patch.",
+  "enlace": "https://securitybrief.com.au/story/qualys-warns-ai-driven-bug-hunts-are-fuelling-patch-rush",
+  "fecha": "2026-11-30T03:15:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "c697c7fd90574c",
+  "fuente_id": "bbva",
+  "titular": "‘Green premium’ vs ‘brown discount’: cuando la sostenibilidad impacta en el valor de un edificio",
+  "bajada": "",
+  "enlace": "https://www.bbva.com/es/sostenibilidad/green-premium-vs-brown-discount-cuando-la-sostenibilidad-impacta-en-el-valor-de-un-edificio/",
+  "fecha": "2026-11-30T03:03:41+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZjNLQk0zS2Q1bnhRVno3RmU2aUFBVkM3Snd3NUlJbnY4Z09Lek5vbVZYTl9VbnBJdGd5S19BMVYyWS1ZRG9MOHBMQ0FKQ1R5bkl6UFM4RG5UNTFxcFJCdmRFWUhZUTEtaGlZdWdyY29idllnTGlMQnVpbmNQaDNmaVdfTjBHamp0MnJaSE5JRmxQM2V6U2l2ZEUzTThoM2tUcGwwVUkzS0lIaEszd2JDZEEwUVRuUXFUMDlRUzk3bXZHcnAwOXRhaFlVUQ?oc=5"
+ },
+ {
+  "id": "eaf5f53c0e45ee",
+  "fuente_id": "el-universal",
+  "titular": "Foto del Día: 30 de noviembre de 2026",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/opinion/foto-del-dia/2026/11/29/foto-del-dia-30-de-noviembre-de-2026/",
+  "fecha": "2026-11-30T03:02:27+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQWtzNDR1YUZCWHNSR2tfSm9tbWZWaThnT0JaaTRwUnJkY3ZlN2RrdktVR01MY1VSMVpRV3R3Z0lDODREeFRXZXU5UWszS0lzRkhOMFBJVUNmVGt4RjJMQjY4QmM4WUw3LVhYSWYxdlRmeWRKcC1KRDhIYmhvbXlScWNxZXBZR1V1eExfSWU3UURsNmdxT1NrY3lacGFzOTBmY2c?oc=5"
+ },
+ {
+  "id": "fd49be08272483",
+  "fuente_id": "securitybrief",
+  "titular": "Eventus Security lands two top 10 spots in MSSP list",
+  "bajada": "The managed security provider stayed in MSSP Alert's global top 100 as it was also named one of the industry's most innovative and emerging firms.",
+  "enlace": "https://securitybrief.com.au/story/eventus-security-lands-two-top-10-spots-in-mssp-list",
+  "fecha": "2026-11-30T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "c401841593c033",
+  "fuente_id": "channellife",
+  "titular": "Breaking the 100-Meter Ethernet Barrier",
+  "bajada": "Growing demand for cameras and IoT devices is pushing standards bodies to define how copper Ethernet can work reliably beyond 100 metres.",
+  "enlace": "https://channellife.com.au/story/breaking-the-100-meter-ethernet-barrier",
+  "fecha": "2026-11-30T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "cc5140c1dd0939",
+  "fuente_id": "channellife",
+  "titular": "Eventus Security lands two top 10 spots in MSSP list",
+  "bajada": "The managed security provider stayed in MSSP Alert's global top 100 as it was also named one of the industry's most innovative and emerging firms.",
+  "enlace": "https://channellife.com.au/story/eventus-security-lands-two-top-10-spots-in-mssp-list",
+  "fecha": "2026-11-30T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "94fff0959e8bee",
+  "fuente_id": "telconews",
+  "titular": "Breaking the 100-Meter Ethernet Barrier",
+  "bajada": "Growing demand for cameras and IoT devices is pushing standards bodies to define how copper Ethernet can work reliably beyond 100 metres.",
+  "enlace": "https://telconews.com.au/story/breaking-the-100-meter-ethernet-barrier",
+  "fecha": "2026-11-30T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "9610cfb3d2cbdb",
+  "fuente_id": "the-register",
+  "titular": "2 petaflops down, 50 to go as Square Kilometre Array preps for 'Cycle Zero'",
+  "bajada": "Head of computing outlines how the project plans to turn on its data firehose in 2030",
+  "enlace": "https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246",
+  "fecha": "2026-11-30T02:53:36+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "35d3efe6b0e18b",
+  "fuente_id": "channellife",
+  "titular": "Infoveave targets Japan as Australia expansion gathers pace",
+  "bajada": "Australia remains Infoveave's key overseas market as the company deepens its partner-led push into Asia-Pacific, with Japan in its sights.",
+  "enlace": "https://channellife.com.au/story/infoveave-targets-japan-as-australia-expansion-gathers-pace",
+  "fecha": "2026-11-30T02:45:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "ec55a51a182b4f",
+  "fuente_id": "cfotech",
+  "titular": "Infoveave targets Japan as Australia expansion gathers pace",
+  "bajada": "Australia remains Infoveave's key overseas market as the company deepens its partner-led push into Asia-Pacific, with Japan in its sights.",
+  "enlace": "https://cfotech.com.au/story/infoveave-targets-japan-as-australia-expansion-gathers-pace",
+  "fecha": "2026-11-30T02:45:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "d1786e64c6988f",
+  "fuente_id": "wsj",
+  "titular": "Asian Stocks Rise as Chips Fuel Tech Rally",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=rss_markets_main",
+  "fecha": "2026-11-30T02:42:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "19a7eb50214e18",
+  "fuente_id": "wsj",
+  "titular": "Asian Stocks Rise as Chips Fuel Tech Rally",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-11-30T02:42:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "4bf4b63e38d536",
+  "fuente_id": "abc-economia",
+  "titular": "Hacienda se llevará un 25% de la subida de las pensiones",
+  "bajada": "En el camino que hay entre el anuncio de la revalorización de las pensiones en plena campaña electoral hasta el momento en el que los jubilados cobren su primera prestación de 2027, estos se habrán quedado sin una cuarta parte de su prestación, que acabará en manos de Hacienda…",
+  "enlace": "https://www.abc.es/economia/cuentas-corrientes/hacienda-comera-subida-pensiones-20261130032019-nt.html",
+  "fecha": "2026-11-30T02:20:19+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "e11e1d7ecaf120",
+  "fuente_id": "yahoo-finance",
+  "titular": "Operational Risk to Australian Financial System Rising, RBA Says",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXVlQy0tUE16QlFxdUZaSmV2ZEVLVUQxaGVLeEZ5SldSZzBjdDhrVFBhaUFHTFhScVQ0eVNJYkZhcnFkZkVSX3ZpWWNoam1JRGFFb2JEZE9nelYtbzlYR1o4SWFzb1RRVGFWZFJ4RmdURDdKQXNGS1RTVlJOZnZjdGJBRXE3WW50dHZVUGNlZGljYUxTTVZ5dGtyN1Q3UmNKSUh4WEVMRmNYRTAtMXc?oc=5",
+  "fecha": "2026-11-30T02:20:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "0f8cfe9739e40a",
+  "fuente_id": "abc-economia",
+  "titular": "El Gobierno que no elegimos",
+  "bajada": "Los españoles pueden elegir a sus gobernantes, pero cada vez pueden elegir menos lo que estos hacen con su dinero. Una parte creciente del presupuesto público está determinada por decisiones que se adoptaron hace años, compromisos internacionales y fenómenos demográficos sobre…",
+  "enlace": "https://www.abc.es/economia/john-muller-gobierno-elegimos-20261128031535-nt.html",
+  "fecha": "2026-11-30T02:15:35+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "ee4cfd9a98ac3c",
+  "fuente_id": "el-universal",
+  "titular": "Medellín pegó sobre el final ante Once Caldas y dejó al rojo vivo la pelea en el grupo A",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/11/29/medellin-pego-sobre-el-final-ante-once-caldas-y-dejo-al-rojo-vivo-la-pelea-en-el-grupo-a/",
+  "fecha": "2026-11-30T02:01:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSGNWazRtXzg2c3U0THBmbXBMVTNuVkVuNWYtYzAySFNRdXl4OHFIeHlqdFJsUVUyVUJ0eEY5eGsxc2pzQ2xWeURMU3RHNWJqeWJ4ZTZKTE4tVXIwX0NlWHBNMUw5S2Y3OTRwTThkMXlJQ2xhdmNrLXJOTl94bEx1NlZtQVBXWmVoNWhCN2kteGdOc0s4V1QzMGw3RmpMNFBJbFRpQnpUV1dueEJCc0I0SFRnNUh3LUlWa3BxX1NlcmU4VVkxWnBNNU10NnJvREtKMGxfd2Y2WQ?oc=5"
+ },
+ {
+  "id": "c83e3a5ecd7b41",
+  "fuente_id": "securitybrief",
+  "titular": "Your AI code reviewer may have already seen the answers",
+  "bajada": "Benchmarks on public vulnerable apps can flatter AI reviewers, even as a private test found recall as low as 32.5% on unseen bugs.",
+  "enlace": "https://securitybrief.com.au/story/your-ai-code-reviewer-may-have-already-seen-the-answers",
+  "fecha": "2026-11-30T02:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "7796fe27ff4bea",
+  "fuente_id": "securitybrief",
+  "titular": "Firms are saying 'no' to ransom demands. Here is what Singapore's businesses must learn from that",
+  "bajada": "Smaller firms face higher extortion as ransomware gangs shift from big payouts to stealing data and targeting vulnerable supply chains.",
+  "enlace": "https://securitybrief.com.au/story/firms-are-saying-no-to-ransom-demands-here-is-what-singapore-s-businesses-must-learn-from-that",
+  "fecha": "2026-11-30T02:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "d2ed97b78e08c9",
+  "fuente_id": "wsj",
+  "titular": "Xi Jinping Has Made His Government Afraid to Govern",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d?mod=rss_worldnews",
+  "fecha": "2026-11-30T02:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "6ccfed2d1e3de6",
+  "fuente_id": "business-wire",
+  "titular": "Korea’s Ministry of Oceans and Fisheries Successfully Concludes K-Seafood Promotion Campaign with ZEROBASEONE",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUzlCb0cxYnozanp6MVJZY2w2VzlTeE1ydkhKa0wzTDllTEFGblE3ZUVkZ2R4ZGNkM2dMcDdTa25lajhyNEx0NUthb0dmWnVUYnF4T080M1FwcllCczBhQU1GVklrUXhYOTRCalZYR2FyZXU0ekFiZVpHZDloVGhVN0tXaFVXRGxGQlVpeFg5cDJsQ3lRMXNMV3JoSWlCQWo0RUNXeDVDTW1HYWpTSDdxOXZReTkzaEV0RWpOQUYyX0tGU2lXZWxtSGFnVGItMV9QV01VdXdwUnVMZTR5ZWhIMzBPa21RRjhmWjg2bDNpejdPLVAxZVdFNw?oc=5",
+  "fecha": "2026-11-30T02:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "9b9b1898eee210",
+  "fuente_id": "la-republica",
+  "titular": "Espectadores de servicios de streaming del Reino Unido pagarán tasa de licencia de la BBC",
+  "bajada": "Esta también se aplicaría a los usuarios de Disney+, Discovery+, HBO Max y otros servicios, quienes tendrían que pagar una tarifa adicional",
+  "enlace": "https://www.larepublica.co/globoeconomia/espectadores-de-servicios-de-streaming-del-reino-unido-pagaran-tasa-de-licencia-de-la-bbc-4536544",
+  "fecha": "2026-11-30T01:57:14+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "24cd99ed156e00",
+  "fuente_id": "yahoo-finance",
+  "titular": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
+  "fecha": "2026-11-30T01:51:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "4d221a3ffb5d86",
+  "fuente_id": "wsj",
+  "titular": "The Week That Will Show Washington’s AI Party Is Over",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-11-30T01:35:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "3899552831275f",
+  "fuente_id": "bbc-mundo",
+  "titular": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
+  "bajada": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos.",
+  "enlace": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-11-30T01:22:40+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "bcc72b2c2973fb",
+  "fuente_id": "abc-economia",
+  "titular": "La 'tasa Shein' acelera el desembarco logístico en Europa de los gigantes chinos del 'ecommerce'",
+  "bajada": "Un consumidor español se sienta ante el ordenador dispuesto a aprovechar las ofertas del Black Friday. Un reloj despertador por dos euros y medio, un vestido por cinco, un cargador de móvil por poco más de un euro... La navegación por algunas de las grandes plataformas chinas de…",
+  "enlace": "https://www.abc.es/economia/tasa-shein-acelera-desembarco-logistico-europa-gigantes-20261129021117-nt.html",
+  "fecha": "2026-11-30T01:20:43+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "a9784300171e4e",
+  "fuente_id": "bbc-mundo",
+  "titular": "Quién es Santiago Abascal y cómo transformó a Vox de partido marginal a una fuerza decisiva para que la derecha gobierne en España",
+  "bajada": "Santiago Abascal creció amenazado por ETA y fundó Vox hace poco más de una década. Ahora tiene la llave para sacar a Pedro Sánchez del gobierno de España.",
+  "enlace": "https://www.bbc.com/mundo/articles/cmpdw2vx67d6o?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-11-30T01:00:12+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "72c8241b75f5d0",
+  "fuente_id": "the-manufacturer",
+  "titular": "Finance guide published to unlock growth for UK defence firms",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEN4MG4weDFJblFodzF6MmUyN0t3d3NENHhUOUY3ZGNRTWNSNDVob0cwTFFqV19WdlcxSFR6NGduM29IWGFza29RTWRPVmQwa19ROEpQODVmaGFQYjkzLXNWY3dNMDRCR1B5YjhwN2dZejhrM1pYeU1xeElQeHlMZTB2a0VvSnotQm5ZdndaRl9TcVBJVkx1M1NOWkJGSTAzWFUyM3FB?oc=5",
+  "fecha": "2026-11-30T00:51:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "3501f9fe9385b8",
+  "fuente_id": "the-manufacturer",
+  "titular": "Made Smarter and UEA join forces to develop manufacturing’s digital leaders",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYU9HX2RIb202ZXVEUjluN0pfU2R5SkFva05xSEc4TXRPUE54UTJEU2RNM1h1RFBJSF8wc05mY2tLWnFrSTVNTjJaRzlITDJNbjJWV082TTFtZmpoN3N2TmZneWFuSGJMbUJhMzQtdXlBSGgwUnRlY1BOZFl0N3JNMjRBcGFoQ1liYnJ4Qlowa01ZbkFhRnNEcDJ3MVdVX3JaMWNzaVI1RHhQeUx5Z19QVWhyNFo2azQ?oc=5",
+  "fecha": "2026-11-30T00:37:06+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "450a3a7006275c",
+  "fuente_id": "the-manufacturer",
+  "titular": "Daily Manufacturing News Digest – the industry stories you should be aware of today",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlZ3SmE5WEh5a2hBeWlSTGdfWWxPQnVFRlhFeWlXaEhjZVFFV0F6TS12cEVpaG1NTHlOc194eEprXzB6eVRRNVRHMTNZY1RIcXZieHQxS05sS1gxQTBHNG5VcHVFTUFCOVRwWFRraDN5NmtYUzhJczJuRFRlWkQtdnY5QnBGVlFOcWhvSzg3OUxZcENqY0s4QXI4U3Y1bWt6d3EzZmFaVjF5ck1mU1lackdYOW9Vb2FNdU0xdVF1cF90bWhxWFI0cTFn?oc=5",
+  "fecha": "2026-11-30T00:30:26+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "62d20009b58cd5",
+  "fuente_id": "business-wire",
+  "titular": "Faraday Future Announces FF OmniMind Ranks No. 1 Overall in RoboColiseum Season II, Advances California School District Partnership, and Reaches Key Milestone Toward Majority Ownership of FFR",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPa3Q3RUVPaVdPMzZJcHlNZjhRSUVldUpOaVhJMjRyYWVFYjVoS1Zzdjg3cmgwVWFqdk5MdGFtemJzeDVOSkoxOUhTX01ROFN4UUViNUtwam5MMjJQa1lRN1FneWxyX0ZZb09CSmk2dEppZng1X0tURUQzRVZ5Qm1NZGc3N3ZJVlllYkxfaUQzcnIwcEttNHpZVVlZbEMtU0hONk41ZzhrQ0d2M090WXJfUFZZQXlaUWM1YnNCalBsemxBcm5FX0gtUmFPOGlTdktGTC1FU0NxZE04QjJYR0xmWFRnRmF6MEdiUm1oQ0djRjJ0S0hDR29RQ3NHRFlkdndVUHk3bmhZWHYyamNSSGtWdkJGUjlFaG9YWUlGRzFLN1pSV2VDT2drNUJkVWpFSy1XMkZseDRGaEcyVU9OMWdMb29FTUVRZjBQcS1UYkItRHpGSTR4WGtJLTNkVzh5TGZIWFlueQ?oc=5",
+  "fecha": "2026-11-30T00:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "a3f96184945dea",
+  "fuente_id": "bbc-mundo",
+  "titular": "VIDEO: Así te contamos las elecciones en España en BBC Mundo",
+  "bajada": "Especial en vivo de BBC Mundo dedicado a las elecciones generales en España.",
+  "enlace": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-11-30T00:25:56+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "0b1634b214fafe",
+  "fuente_id": "bbc-mundo",
+  "titular": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
+  "bajada": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país.",
+  "enlace": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-11-30T00:13:52+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "38456fd2d0c077",
+  "fuente_id": "the-register",
+  "titular": "Chinese giants use only local tech on best open-weight model to date",
+  "bajada": "PLUS: Malaysia bans Megaspeed; Australia passes ‘Digital duty of care’ law; Japan’s space agency backdoored; And more!",
+  "enlace": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+  "fecha": "2026-11-30T00:09:45+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "3cf0d1c669a7be",
+  "fuente_id": "wsj",
+  "titular": "AI Stocks Look Cheap, but Skeptics Say It’s a Mirage",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?mod=rss_markets_main",
+  "fecha": "2026-11-30T00:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "c88ff4729d4387",
+  "fuente_id": "portafolio",
+  "titular": "Ni siquiera alcanza",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/opinion/editorial/ni-siquiera-alcanza-507353",
+  "fecha": "2026-11-29T23:28:32+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "0502acb1322d55",
+  "fuente_id": "agronegocios",
+  "titular": "Rusia prohibirá las exportaciones de trigo, un alimento clave, para proteger el suministro",
+  "bajada": "La restricción durará seis meses y entrará en vigor un día después de la publicación oficial del decreto, informó el gobierno el viernes",
+  "enlace": "https://www.agronegocios.co/agricultura/rusia-prohibira-las-exportaciones-de-trigo-un-alimento-clave-para-proteger-el-suministro-4536476",
+  "fecha": "2026-11-29T23:28:06+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "f1734e07902988",
+  "fuente_id": "agronegocios",
+  "titular": "Brasil alcanza 89,4% de la siembra de soja para la campaña 2026/27 y supera el promedio histórico",
+  "bajada": "El avance supera el registro de 2025 que llego a 86,97% y deja pendientes solo los extremos norte y sur",
+  "enlace": "https://www.agronegocios.co/agricultura/siembra-de-soja-en-brasil-avanza-a-89-43-de-la-superficie-segun-patria-agronegocios-4536466",
+  "fecha": "2026-11-29T23:12:18+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "049ae9acabe78d",
+  "fuente_id": "portafolio",
+  "titular": "¿Qué pasa con Anthropic y Nvidia en bolsa? Claves para invertir y reseña del iPad mini 2026",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/tecnologia/que-pasa-con-anthropic-y-nvidia-en-bolsa-claves-para-invertir-y-resena-del-ipad-mini-507363",
+  "fecha": "2026-11-29T23:09:48+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "c2001ce5293342",
+  "fuente_id": "abc-economia",
+  "titular": "Las aduanas digitales ponen a prueba a la empresa española",
+  "bajada": "La UE ha puesto en marcha la mayor reforma de su sistema aduanero en décadas. Ya en vigor, se implantará progresivamente hasta 2034 y esta transformación va a cambiar la manera en que las empresas importan y exportan mercancías. Además, obligará a miles de compañías a revisar…",
+  "enlace": "https://www.abc.es/economia/aduanas-digitales-ponen-prueba-empresa-espanola-20261130000401-nt.html",
+  "fecha": "2026-11-29T23:04:01+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "56575b657458cf",
+  "fuente_id": "abc-economia",
+  "titular": "La transformación a medio cocinar de la IA en las empresas españolas",
+  "bajada": "La inteligencia artificial se ha consolidado como uno de los mayores motores de transformación económica. Su capacidad para analizar ingentes volúmenes de datos, automatizar procesos y mejorar la toma de decisiones hace que su adopción se convierta cada vez más en una cuestión…",
+  "enlace": "https://www.abc.es/economia/transformacion-medio-cocinar-ia-empresas-espanolas-20261130000201-nt.html",
+  "fecha": "2026-11-29T23:02:01+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "cc4a4c75a5e446",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd0xOdU5oYklDYVdOb0xyODNMa1NBS1k0SHlRX3NhdXVfYkh1YXBxVWRDdUI0NHlCVU5Ua1daSk5rTWhUZWNmR2dWY0ZUdW9iUlNIWnJTS2hjRGhxUmMwTHROSlR3WHJEQzYzLVFqLUc4b3hCWFY5YTlXdnAtcUlSdVZNcFdMS19CY3NaNGZB?oc=5",
+  "fecha": "2026-11-29T23:01:01+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "97420a6ceae69b",
+  "fuente_id": "bbc-mundo",
+  "titular": "Alberto Núñez Feijóo, el político moderado que ganó las elecciones en España y necesita a la ultraderecha de Vox para ser presidente del gobierno",
+  "bajada": "Feijóo se ha presentado toda su carrera como un gestor moderado, pero para obtener los votos suficientes en el Congreso de los Diputados para ser investido presidente tendrá que pactar con la ultraderecha de Vox.",
+  "enlace": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-11-29T22:50:15+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "a6a972ba890b92",
+  "fuente_id": "yahoo-finance",
+  "titular": "Social Security payment schedule for December: Some will get two SSI payments",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORVdBUjVmTXhOUzZHTzZqaTRmbmNWeXNjSDJNb29IMkFVa2NiVTF2MUpNSGJYTHhjMDZnX0tuQmU5VW5uamdYN1RYaGp5am4tcmFtd2szX3VFTTloa1c0M0ZiYm02aGNyZVZlWFZMYl9vVm5CdVNCWVkyWld0U0ZFclFxOWxLT0EwSWVJbnlHZ2d3VHlTakVPS3hFNjlpS1VqelpVUmdjODNvZk56R2dwdzd3alZkTUMyb3p3R3F2R3J5V1BoZXlBamRONmxxWlFPb3k4X3p5UmpLS0NCS1FHRC1JWEY?oc=5",
+  "fecha": "2026-11-29T22:37:23+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "992c1a4b221084",
+  "fuente_id": "cfotech",
+  "titular": "The biggest risk in enterprise technology renewals is not the price increase",
+  "bajada": "Many firms could trim software spend by challenging what they renew, not just haggling over price, as AI pricing adds new risks.",
+  "enlace": "https://cfotech.com.au/story/the-biggest-risk-in-enterprise-technology-renewals-is-not-the-price-increase",
+  "fecha": "2026-11-29T22:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "d4d674002eb78c",
+  "fuente_id": "la-republica",
+  "titular": "Denuncian ante la ONU al menos 10 muertes por desnutrición en cárceles de Panamá",
+  "bajada": "En la solicitud, las organizaciones piden una intervención urgente y una visita del relator al país, al tiempo que advierten que la falta de transparencia",
+  "enlace": "https://www.larepublica.co/globoeconomia/organizaciones-denuncian-ante-la-onu-al-menos-10-muertes-por-desnutricion-en-carceles-de-panama-4536423",
+  "fecha": "2026-11-29T22:29:41+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "f3db5d98c0ac4a",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Reading the Tea Leaves in a Free Taiwan",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/reading-the-tea-leaves-in-a-free-taiwan-election-results-china-677abd7f?mod=rss_worldnews",
+  "fecha": "2026-11-29T22:28:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "85ca6751cf1019",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Spain Rejects the Sánchez Socialists",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/spain-rejects-the-sanchez-socialists-snap-election-48a80a31?mod=rss_worldnews",
+  "fecha": "2026-11-29T22:27:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "d01204ebb70da5",
+  "fuente_id": "la-republica",
+  "titular": "El PP gana las elecciones en España y podrá gobernar con Vox con 187 diputados",
+  "bajada": "En total, estas formaciones suman ya 187 escaños, por encima de los 176 necesarios para poder gobernar en España",
+  "enlace": "https://www.larepublica.co/globoeconomia/el-pp-gana-las-elecciones-en-espana-y-podra-gobernar-con-vox-con-187-diputados-4536426",
+  "fecha": "2026-11-29T22:06:12+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "6c2bcda50c5031",
+  "fuente_id": "yahoo-finance",
+  "titular": "Microchip Technology to Spin Off, List Data Center-Focused Unit",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTHJuNFlQdWZ1WURvQTFGVVVKTzIybHhqbEEwRHkxV3VDWjJGNi0xeEpzbEFnSVo1M3FkVmhCd1NtSUtFSXBUS1pjUTc3Y2tCY0RqSVdiWkxCcEM2YnhyU0J2Y1VJUFVCYWRta0RpS2hwWXpGMGNjYW05a3UwQ3NnVGhIdVFSYThxZG5NYmN2OWo3Yy1Jd0g4LTZUYw?oc=5",
+  "fecha": "2026-11-29T22:01:23+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "09806cc6dc9c76",
+  "fuente_id": "securitybrief",
+  "titular": "We pushed Australians online. Who's helping protect them?",
+  "bajada": "As scams and fraud rise, banks, telcos and governments are under pressure to offer customers more than access to digital services alone.",
+  "enlace": "https://securitybrief.com.au/story/we-pushed-australians-online-who-s-helping-protect-them",
+  "fecha": "2026-11-29T22:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "53e5d0556433b4",
+  "fuente_id": "cfotech",
+  "titular": "We pushed Australians online. Who's helping protect them?",
+  "bajada": "As scams and fraud rise, banks, telcos and governments are under pressure to offer customers more than access to digital services alone.",
+  "enlace": "https://cfotech.com.au/story/we-pushed-australians-online-who-s-helping-protect-them",
+  "fecha": "2026-11-29T22:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "17fb0280828e27",
+  "fuente_id": "cfotech",
+  "titular": "Australia's AI boom is creating new career opportunities, but women risk missing out",
+  "bajada": "Women could be shut out of Australia's fastest-growing tech jobs unless employers and investors act on the sector's leadership gap.",
+  "enlace": "https://cfotech.com.au/story/australia-s-ai-boom-is-creating-new-career-opportunities-but-women-risk-missing-out",
+  "fecha": "2026-11-29T22:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "a01fec4bb88393",
+  "fuente_id": "telconews",
+  "titular": "We pushed Australians online. Who's helping protect them?",
+  "bajada": "As scams and fraud rise, banks, telcos and governments are under pressure to offer customers more than access to digital services alone.",
+  "enlace": "https://telconews.com.au/story/we-pushed-australians-online-who-s-helping-protect-them",
+  "fecha": "2026-11-29T22:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "6909b5ab398998",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1FSW45N3ZCUU1mNXV5S2gzZTBEM2lQNUtuSG0xQ2JteGFveHVxdS05X0M3TVNndDRMVE5NS1F1MlRGS0ZjUnc?oc=5",
+  "fecha": "2026-11-29T21:49:49+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-24T20:58:27+00:00"
+ },
+ {
+  "id": "3d178a74846f2f",
+  "fuente_id": "cfotech",
+  "titular": "We Will Never Move This Slowly Again",
+  "bajada": "Parents are already using AI to research symptoms after hours, forcing clinicians to confront risks of wrong context and fragmented care.",
+  "enlace": "https://cfotech.com.au/story/we-will-never-move-this-slowly-again",
+  "fecha": "2026-11-29T21:45:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "30b897a3618882",
+  "fuente_id": "el-universal",
+  "titular": "Se va la luz este lunes 30 de noviembre en estos municipios del Atlántico",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/regional/atlantico/2026/11/29/se-va-la-luz-este-lunes-30-de-noviembre-en-estos-municipios-del-atlantico/",
+  "fecha": "2026-11-29T21:42:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUJzMUlEQkVMQjNmbTYzNENBY3AzSm9LZFRBUVMyQm04dlBPYkQzYW5ZTTUxUGg4Z1FMVHBqcHF4T2xuV0REUWt5Z19fSnZFRk1zUGFXdnlycWZNUjVRZ2lEWkRaNndZeWxYN0hkSDJTNm4zSmFxa29SUldRNF8ta0I5XzRXOU5kcm0wOTJicTMxeGRGY191SG9mZFNmWllPUV9pOWw1REJOeVY3VlhWRWhITjg5aDlPbDZFZmpIZlBxS0tBQ0IzcFBzOUY1ZjFh?oc=5"
+ },
+ {
+  "id": "a46951710ff607",
+  "fuente_id": "wsj",
+  "titular": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=rss_markets_main",
+  "fecha": "2026-11-29T21:38:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "dfd98e82a8044f",
+  "fuente_id": "wsj",
+  "titular": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-11-29T21:38:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "223dd77a22f31c",
+  "fuente_id": "securitybrief",
+  "titular": "Supply chain security needs to start before the technology is sold",
+  "bajada": "Businesses need proof of supplier security before buying technology, as growing vendor chains make cyber risk harder to spot and manage.",
+  "enlace": "https://securitybrief.com.au/story/supply-chain-security-needs-to-start-before-the-technology-is-sold",
+  "fecha": "2026-11-29T21:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "f3024243c3d7e2",
+  "fuente_id": "portafolio",
+  "titular": "Innovación: Patentan reactor colombiano que usa luz solar para eliminar contaminantes persistentes del agua",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/negocios/comercio/innovacion-patentan-reactor-colombiano-que-usa-luz-solar-para-eliminar-contaminantes-persistentes-del-agua-507359",
+  "fecha": "2026-11-29T21:25:44+00:00",
+  "via": "portada",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "eec38533092f15",
+  "fuente_id": "onu-colombia",
+  "titular": "- Naciones Unidas en Colombia",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR05QdHdnMVJBZ2ZBUmNvX2pZUDdMeGZpMUcwa3hmNHFROUJaWTJDa2I1TjZGVVJDM2RzdVY1aml5UFdvZndTTEh5QkVTSHRXN08wZkNJSk1jNzJkZjluQTF2allWb1o4UEQxWlIzcFBNbnVCQ0lPMUprd0dwSEVjZDM2SVhvLUdiS0ZsMjQ2QU81Qktz?oc=5",
+  "fecha": "2026-11-29T21:22:43+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "e9e3f9dd4db1bf",
+  "fuente_id": "la-republica",
+  "titular": "Delegación de la Asamblea Nacional analiza la deuda externa y el plan Venezuela Renace",
+  "bajada": "La delegación se reunió para evaluar el alcance de la deuda externa y las implicaciones del programa oficial Venezuela Renace, del gobierno de Delcy Rodríguez",
+  "enlace": "https://www.larepublica.co/globoeconomia/delegacion-de-la-asamblea-nacional-analiza-la-deuda-externa-y-el-plan-venezuela-renace-4536416",
+  "fecha": "2026-11-29T21:18:36+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "637dd68c3bc77c",
+  "fuente_id": "securitybrief",
+  "titular": "We know death by slideshow doesn't teach anyone. So why do we use it to protect our data?",
+  "bajada": "Phishing remains the main route into breaches, yet most staff training still leaves people no better prepared to spot a convincing scam.",
+  "enlace": "https://securitybrief.com.au/story/we-know-death-by-slideshow-doesn-t-teach-anyone-so-why-do-we-use-it-to-protect-our-data",
+  "fecha": "2026-11-29T21:15:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "06396fa0fd1d32",
+  "fuente_id": "cfotech",
+  "titular": "Beyond the AI hype: Making AI work in healthcare",
+  "bajada": "Practical gains, not flashy pilots, will decide whether AI eases workloads and improves accuracy in overstretched healthcare systems.",
+  "enlace": "https://cfotech.com.au/story/beyond-the-ai-hype-making-ai-work-in-healthcare",
+  "fecha": "2026-11-29T21:15:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "4de018162ababb",
+  "fuente_id": "cfotech",
+  "titular": "Big promises are dead. Companies need to get into the weeds if they want their projects to grow",
+  "bajada": "Trust is now won by evidence and local detail, as communities reject glossy net-zero pledges and demand proof before backing major projects.",
+  "enlace": "https://cfotech.com.au/story/big-promises-are-dead-companies-need-to-get-into-the-weeds-if-they-want-their-projects-to-grow",
+  "fecha": "2026-11-29T21:15:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "f021dbd6adaade",
+  "fuente_id": "securitybrief",
+  "titular": "Cyber Monday's wake-Up call: Preparing retail data and AI for the future",
+  "bajada": "Retailers face higher fraud, outages and lost sales unless they harden data systems before Cyber Monday's traffic surge.",
+  "enlace": "https://securitybrief.com.au/story/cyber-monday-s-wake-up-call-preparing-retail-data-and-ai-for-the-future",
+  "fecha": "2026-11-29T21:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "611ab3aa53d5b9",
+  "fuente_id": "cfotech",
+  "titular": "Australia's Student Visa Crackdown Is a University Budget Problem in Disguise",
+  "bajada": "Universities face tighter margins as international commencements run 8% below plan and visa fees climb from A$2,000 to A$2,500.",
+  "enlace": "https://cfotech.com.au/story/australia-s-student-visa-crackdown-is-a-university-budget-problem-in-disguise",
+  "fecha": "2026-11-29T21:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "1872abd1871d69",
+  "fuente_id": "portafolio",
+  "titular": "Nvidia, un caso insólito",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/opinion/analisis/nvidia-un-caso-insolito-507357",
+  "fecha": "2026-11-29T20:36:50+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "51e9db7411eeb7",
+  "fuente_id": "portafolio",
+  "titular": "Ueno Bank de Paraguay: la historia se repite",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/opinion/analisis/ueno-bank-de-paraguay-la-historia-se-repite-507356",
+  "fecha": "2026-11-29T20:34:58+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "ec76d9584355e2",
+  "fuente_id": "automation-com",
+  "titular": "Ask the Automation Pros: What Are Some Automation System Commissioning Best Practices?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkt2UnBkRU5Kek9keHBYMW5MN2Z2b0R0STZZc0VEMTQ4aklkazhvSFlnbkh0bXRsb3BidERBWnZkNENUYmpsS3dpeUh4V3ViMGFlWGpCcDBWQ3JzMzluNFVBNTZwU3JjOUc2ZUlFLU5CX19oaXgtbFphSlBqWktXbXhCQmJYckpXQ2NvZW9wYWVINTQxZHVfMVlkVXNTX1MydTExV1VJU0xZTUttSnRQT25ZRTRWTDRLb003dg?oc=5",
+  "fecha": "2026-11-29T20:33:26+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "b6cc5d23be63d6",
+  "fuente_id": "portafolio",
+  "titular": "Del lado del usuario",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/opinion/analisis/del-lado-del-usuario-507355",
+  "fecha": "2026-11-29T20:31:17+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "d994fa1f94cf02",
+  "fuente_id": "portafolio",
+  "titular": "Ajuste doloroso pero necesario",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/opinion/analisis/ajuste-doloroso-pero-necesario-507354",
+  "fecha": "2026-11-29T20:29:03+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "9acb317da0128e",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f?mod=rss_markets_main",
+  "fecha": "2026-11-29T20:27:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "f43ef53f4121f8",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Is Mexico Serious About Fighting Cartels?",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/is-mexico-serious-about-fighting-cartels-ef1245b2?mod=rss_worldnews",
+  "fecha": "2026-11-29T20:26:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "7b7837f65ff0cc",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Jensen Huang Bails Out Zohran Mamdani",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/jensen-huang-bails-out-zohran-mamdani-6ea0aa7d?mod=rss_markets_main",
+  "fecha": "2026-11-29T20:23:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "80459042e94184",
+  "fuente_id": "portafolio",
+  "titular": "Investigación e innovación con propósito, la responsabilidad de todo el sector salud",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/opinion/analisis/investigacion-e-innovacion-con-proposito-la-responsabilidad-de-todo-el-sector-salud-507352",
+  "fecha": "2026-11-29T20:18:32+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "7d6a0876a08109",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Capping Credit-Card Interest Rates Will Hurt the Poor Most",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/capping-credit-card-interest-rates-will-hurt-the-poor-most-63368a84?mod=rss_markets_main",
+  "fecha": "2026-11-29T20:18:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "4ac5fa8eb78a13",
+  "fuente_id": "la-republica",
+  "titular": "Fuertes lluvias por fenómeno de El Niño obligan a reubicar centros electorales en Ecuador",
+  "bajada": "La amenaza climática del fenómeno El Niño llevó al organismo electoral a adelantar las elecciones locales inicialmente previstas para febrero de 2027",
+  "enlace": "https://www.larepublica.co/globoeconomia/fuertes-lluvias-por-fenomeno-de-el-nino-obligan-a-reubicar-centros-electorales-en-ecuador-4536405",
+  "fecha": "2026-11-29T20:16:58+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "46905cf7b2485e",
+  "fuente_id": "la-republica",
+  "titular": "Los \"Usaid Files\" revela más de US$19 millones para Colombia en influencia mediática",
+  "bajada": "Hasta ahora, se menciona que hubo ejecución con entidades como La Silla Vacía y Transparencia por Colombia",
+  "enlace": "https://www.larepublica.co/globoeconomia/usaid-files-revela-us-19-millones-para-colombia-en-influencia-mediatica-4536372",
+  "fecha": "2026-11-29T20:15:14+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "21c579456be79d",
+  "fuente_id": "portafolio",
+  "titular": "Google ajusta su negocio en Colombia ante el avance de la inteligencia artificial",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/tecnologia/google-ajusta-su-negocio-en-colombia-ante-el-avance-de-la-inteligencia-artificial-507277",
+  "fecha": "2026-11-29T20:13:16+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "0e31a687883250",
+  "fuente_id": "portafolio",
+  "titular": "'El tren se convierte en ferroducto': Transferport propone expandir La Dorada–Chiriguaná y financiarla con la carga",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/infraestructura/el-tren-se-convierte-en-ferroducto-transferport-propone-expandir-la-dorada-chiriguana-y-financiarla-con-la-carga-507216",
+  "fecha": "2026-11-29T20:11:27+00:00",
+  "via": "portada",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "099fa57acce59b",
+  "fuente_id": "portafolio",
+  "titular": "Subida de 23% en salario mínimo tensa posiciones entre empresarios y trabajadores de cara a la negociación de 2027",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/subida-de-23-en-salario-minimo-tensa-posiciones-entre-empresarios-y-trabajadores-de-cara-a-la-negociacion-de-507294",
+  "fecha": "2026-11-29T20:08:03+00:00",
+  "via": "portada",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "f72405253ce9bf",
+  "fuente_id": "portafolio",
+  "titular": "La carrera contrarreloj de la ciberseguridad impulsada por IA",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/tecnologia/la-carrera-contrarreloj-de-la-ciberseguridad-impulsada-por-ia-507350",
+  "fecha": "2026-11-29T20:06:41+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "94dc9fb1044d2a",
+  "fuente_id": "yahoo-finance",
+  "titular": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2Q3blJORENUTVFrWG0wb1dySVJOVWYxOWJabGhXTERDdmJtS1EwallVcjM3NWJ6c1VDempSRFlIMTVsb2FlenRLTXBsazVSXzQzWDFtN080LU9XdDFqWjQ1d29BbXY1UG40N0U0SlYxWi1TSUZ1SUtXVmZKc0lEVkdkNEoxMEZnaURRTVc2VmR0cTFJQjNz?oc=5",
+  "fecha": "2026-11-29T20:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "3e7550ba674544",
+  "fuente_id": "la-republica",
+  "titular": "Los activos brasileños suben luego del nombramiento del ministro de Hacienda",
+  "bajada": "Luiz Carlos Trabuco asumirá en un momento particularmente difícil para las finanzas públicas de Brasil, con un déficit presupuestario cercano a 10% del producto interno bruto",
+  "enlace": "https://www.larepublica.co/globoeconomia/los-activos-brasilenos-suben-luego-del-nombramiento-del-ministro-de-hacienda-4536367",
+  "fecha": "2026-11-29T19:55:42+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "273338502b1982",
+  "fuente_id": "cnbc",
+  "titular": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+  "bajada": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+  "enlace": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+  "fecha": "2026-11-29T19:55:37+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "98a42372e962fe",
+  "fuente_id": "la-republica",
+  "titular": "El Ministro del Trabajo chileno anunció paquete de medidas para reactivar el empleo",
+  "bajada": "El Gobierno adelantó que ya preparan una serie de medidas orientadas en fomentar la creación de empleo y una mayor estabilidad laboral en el marco de un desempleo a nivel nacional que alcanzó el 10%",
+  "enlace": "https://www.larepublica.co/globoeconomia/el-ministro-del-trabajo-chileno-anuncio-paquete-de-medidas-para-reactivar-el-empleo-4536399",
+  "fecha": "2026-11-29T19:48:45+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
   "id": "0ac2b98ecea477",
   "fuente_id": "dane",
   "titular": "Calendario del Dane: Mercado laboral (GEIH), 30 de noviembre a las 10:00 a. m.",
@@ -8,6 +1032,46 @@
   "fecha": "2026-11-29T19:46:55+00:00",
   "via": "calendario",
   "primera_vista": "2026-11-26T19:57:15+00:00"
+ },
+ {
+  "id": "503bc98c6d910b",
+  "fuente_id": "la-republica",
+  "titular": "Plra lleva propuesta de 10 ejes a las negociaciones opositoras para las elecciones de 2028",
+  "bajada": "El partido paraguayo busca establecer una hoja de ruta para el periodo 2028-2033 y sumar sus planteamientos a la discusión sobre una candidatura presidencial conjunta",
+  "enlace": "https://www.larepublica.co/globoeconomia/plra-lleva-propuesta-de-10-ejes-a-las-negociaciones-opositoras-para-las-elecciones-de-2028-4536382",
+  "fecha": "2026-11-29T19:39:32+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "05ced07496f226",
+  "fuente_id": "portafolio",
+  "titular": "Energía: Colombia entra a lo más crítico de El Niño con embalses sin cumplir meta y alto riesgo de apagón en 2027",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/energia/energia-colombia-entra-a-lo-mas-critico-de-el-nino-con-embalses-sin-cumplir-meta-y-alto-riesgo-de-apagon-en-507291",
+  "fecha": "2026-11-29T19:36:08+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "f8b27c183aae19",
+  "fuente_id": "wsj",
+  "titular": "Venezuelans Sour on Trump’s Post-Maduro Strategy",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/americas/venezuelans-sour-on-trumps-post-maduro-strategy-208de8a5?mod=rss_worldnews",
+  "fecha": "2026-11-29T19:34:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "cf94b919daf0ed",
+  "fuente_id": "la-republica",
+  "titular": "México requiere proyectos concretos y presupuesto para adaptarse al cambio climático",
+  "bajada": "Especialistas advierten que la implementación de la Adaptamx 1.0 presentada por el gobierno mexicano en la COP31, exige una cartera de proyectos regionales y financiamiento sostenido",
+  "enlace": "https://www.larepublica.co/globoeconomia/mexico-requiere-proyectos-concretos-y-presupuesto-para-adaptarse-al-cambio-climatico-4536383",
+  "fecha": "2026-11-29T19:31:36+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
   "id": "bc8c91ebbc3625",
@@ -28,6 +1092,17 @@
   "fecha": "2026-11-29T18:55:50+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "e197a9c51c653d",
+  "fuente_id": "el-universal",
+  "titular": "Cayeron goles por todos lados, Arsenal y Manchester City jugaron partidazo en Premier",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/11/29/cayeron-goles-por-todos-lados-arsenal-y-manchester-city-jugaron-partidazo-en-premier/",
+  "fecha": "2026-11-29T18:49:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWhOcm93SkI3cWlCY1otUEtaMHNlYjd1TGpRS0tGMmlmOUZhOXdlZW0yVEcwbTB4TDNoejFIUTh3OHFLcVpPZ2tPeE1aRnk5V2o1MTIzQ3VIVmJYSXR6NUJ1TmE2Q1dWazY1NjlzNEI0ZVFZd3JGdjJVbUxvNjZja2FWT2V2QkxZdlVseGZoZTcwc2ZzREUwM2tQcHlYTXE4NUZmbFJyOGJoa3hjNm5UNEZCMnBxajRhaWlzWHQ1aG5WSGRGUkwzWHZTNjlONUtfQ3c?oc=5"
  },
  {
   "id": "c550ff1b9214e0",
@@ -98,6 +1173,16 @@
   "fecha": "2026-11-29T18:38:49+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "b2cb3086d00927",
+  "fuente_id": "yahoo-finance",
+  "titular": "Trump-backed crypto token takes another dive",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWW9IajNsSzlEeFNydmswYi1vNzROV3BNVnpyVE1YWUJZLXAtZW9rcURSV3Y3TW1EYW5OeFQxUU5RdFl1VmxudlhsQktScV9ldDktM0hfNFp6Y25CLTlKVWdYT1ZwOXpmNTlWSXRyZzIxejZhdHZCMXJkMEN4TllwQVY5MkswV3U3TjV3Tjc5dkhSSzg5R2pIeXRQTEQ?oc=5",
+  "fecha": "2026-11-29T18:38:49+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
   "id": "f8959cad823b27",
@@ -198,6 +1283,16 @@
   "fecha": "2026-11-29T18:00:55+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "6a8abdad5c629b",
+  "fuente_id": "yahoo-finance",
+  "titular": "Rate Hike Bets, Nvidia Testimony and Other Key Things to Watch this Week",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU090bFNSVUJGb0FJYnp3VDQzZmh0YnhlMlFEUWxOaG8wU2JiYjkwWmNFcjdNX2pnVlZYcTNYVjk5Z0wtSW1VaHhJS1pvRjB6a200Tk5iMWxMV2NEelRNZVREX25QelVuOG5wRThVZTZkU2l0ei15UGpUaTQzY25DMC1nUFRudEN5S3FabWd6RmNZNjBzVFl3TDdueEU?oc=5",
+  "fecha": "2026-11-29T18:00:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
   "id": "6bbe5268dac65f",
@@ -370,6 +1465,27 @@
   "primera_vista": "2026-11-29T18:58:43+00:00"
  },
  {
+  "id": "d62370406c0629",
+  "fuente_id": "yahoo-finance",
+  "titular": "Trump’s crypto collapses as billionaire former backer turns on project",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcENjSHNOOVZLTTdmalladmdpcHA0SGxTTnJQSy1vdXVsMk45N1JiR2pkZUhaaWlpY25OZk9xMFQ0M1o3VlNaakZYc0NMTG9mdG1oOGp0ZFFmN3JMTWx0MVhwMHVreFB2Q3NqaUhscUczR1RwUVZWMHEzd0l1U0R6cUFKTmxKcHo1NGI3aVFiNTNqZk5QZUotWjhXS2tjdEY5cGFiZ3B4UzYxQQ?oc=5",
+  "fecha": "2026-11-29T17:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "8a9200e4c9037a",
+  "fuente_id": "el-universal",
+  "titular": "Kimi Antonelli y Max Verstappen celebraron tras el Gran Premio de Catar",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/11/29/kimi-antonelli-y-max-verstappen-celebraron-tras-el-gran-premio-de-catar/",
+  "fecha": "2026-11-29T17:29:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUp5cHdnLTFFcmhzTGdDX2lDNWQ4X3NEbEVtbWlKX0h5amR4eWFIcU5KWUdKZmZONk9qdTdmLXlBU3R1TzRxMDZEZkMtNVp4bHFDS1pMRTZYR0stRkV4aERtSG9veG1GVnZOX3RkenNMQ1dHRzJnRkJYSHU4ZjRiWjdZTml2cXNqRjJucEVXaDZYRFBXUVkwUkd6ZFgwN3lNVFZ2WmhQZkJrRXdXMEsxZUNFN3Zyc0dTbU43dC12YXQ?oc=5"
+ },
+ {
   "id": "1517e96356a290",
   "fuente_id": "portafolio",
   "titular": "Impuestos saludables en Colombia han recaudado $8,17 billones en tres años, pero ¿qué tanto cambió el consumo?",
@@ -410,6 +1526,16 @@
   "primera_vista": "2026-11-29T18:58:43+00:00"
  },
  {
+  "id": "45d46bec2bdfeb",
+  "fuente_id": "mongabay",
+  "titular": "Cómo identificar a cinco gatos silvestres pequeños y olvidados | Mongabay Explica",
+  "bajada": "En América Latina habitan pequeños gatos silvestres de los que todavía se sabe muy poco. Son animales difíciles de observar en su entorno natural y pocos científicos cuentan con los recursos necesarios para estudiarlos. Aunque su presencia es fundamental para el equilibrio de…",
+  "enlace": "https://es.mongabay.com/video/2026/11/como-identificar-a-cinco-gatos-silvestres-pequenos-y-olvidados-mongabay-explica/",
+  "fecha": "2026-11-29T17:17:06+00:00",
+  "via": "rss",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
   "id": "dbef1c07bd9abb",
   "fuente_id": "investing-com",
   "titular": "Workers United group sells $3.8M in Amalgamated Financial stock",
@@ -428,6 +1554,17 @@
   "fecha": "2026-11-29T17:15:38+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "7824203412a143",
+  "fuente_id": "el-universal",
+  "titular": "Piden al Gobierno nacional hacer realidad la conexión regional por tren Riohacha-Montería",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/regional/atlantico/2026/11/29/piden-al-gobierno-nacional-hacer-realidad-la-conexion-regional-por-tren-riohacha-monteria/",
+  "fecha": "2026-11-29T17:14:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTjk4UWNJYURaakRCRG1xak1uZEF0UGdhTjF1LU9fUWR6WmsxZlhTbGw4RUhvMjJ2SV9XeGdOLXRCcDY3d0xyU2t5eG43LUNnU2xVTDgyTmhNUS00WFFPT0Z5MEVhR3ZOeUgwaUtnQVVxREstZGI2bWVsNFl6WnRhTXZkeTBuYk9jTGI4WHpsaEpjSlBOTUxFZ0ZVd21ILXFidE1RQlZDclhPaWVna003WWV2WlE0endTT25sem9tWTRzRXNfOE10T0h6NDlqdHoyYTNYYmh4anFzY1Z5Ml9meFdLb2I2UQ?oc=5"
  },
  {
   "id": "0eb17cbea36efe",
@@ -449,6 +1586,17 @@
   "via": "google_news",
   "primera_vista": "2026-11-29T18:58:43+00:00",
   "enlace_google_news": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2VvUDdzNlV1ZXc2cm9EWUJ3LXdjX1JWYXdJR3R4cDEyS29sMzZWYmp6LTNjaFJQZ2VfUl9PRjk3SWxxRjFNSFgxZUlaRjkySEZGZnRQNjI3QU50VHE5cHdsMXQ3QXRCNnVyOVY3TVl6VVNzXy1NNDRKbmtzSHFWYWlhZ29iY1llOUtRNnJNc21EZ0NWcS1HcWxVRjI0VGQ2TERhdUowekVHbXhkSnl2NFlEU3ltSTloaXlRNXNueTZXMmRqTnc?oc=5"
+ },
+ {
+  "id": "d6d6e175b3fd58",
+  "fuente_id": "el-universal",
+  "titular": "Barcelona se aleja en la cima de LaLiga: vea los golazos del equipo azulgrana",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/11/29/barcelona-se-aleja-en-la-cima-de-laliga-vea-los-golazos-del-equipo-azulgrana/",
+  "fecha": "2026-11-29T17:11:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcmxBMy1MWDRic2JMbHZwZHZKRXpOYmExM3RvenA5TTFlN2twVGRWaXRFWDVJRHo4WE1UT3QzUWg0c2JLTEFTelFSVjBQX3U5N2lmNFM5WGxJTWp3Y2hBbjVDVzlCWDFtT29vTkxNdkg2NzJVRjYtVVJFQS1NOVJFdVFmT2tOcjNNd0REU2V1ZDNCaGVkRnN3cTlHdnRfdVFpNHQtY3l3SGo3b182WE9Kay1GVWFQQ196UnNhQm1SdWpMVWhtZkhR?oc=5"
  },
  {
   "id": "c946b4ab5d6371",
@@ -509,6 +1657,16 @@
   "fecha": "2026-11-29T17:03:43+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "80344cbc54161e",
+  "fuente_id": "yahoo-finance",
+  "titular": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTk4aVFldG40VFVIejZ3NXFxREJ1bWRSOVVoY2dURnNwNS1ybHZjTVBhVHdlQzBmTl92aFViLU1xS1VTejd2dllRNFFBTkpSaW9HVlFDcTIxc2R4bXIwd19JWDMzSmVDRlBsbTNtdE90Q09XeWhyMUNPZ0FmY3JONjY1QTNhSkJIZVpJWGhhM09zcEEtaGhnNkVGQ0VTbkNDVGdV?oc=5",
+  "fecha": "2026-11-29T17:01:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
   "id": "6822a8c75a5366",
@@ -631,6 +1789,17 @@
   "primera_vista": "2026-11-29T18:58:43+00:00"
  },
  {
+  "id": "5b6c6d88e2843e",
+  "fuente_id": "el-universal",
+  "titular": "Video: así fue el atraco masivo en reconocido negocio de pizzas en El Campestre",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/sucesos/2026/11/29/video-asi-fue-el-atraco-masivo-en-reconocido-negocio-de-pizzas-en-el-campestre/",
+  "fecha": "2026-11-29T16:38:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUFlVUgwX2lBRks5aHM0cmw2ZS11WmtjbmRXR1MxeVoyVngxWk9FczJYU2w5YnVDdnBHMnFjZE0zdS1XUVJual9WdXpqQ2NDNlVuaTY1Nlhpek1yNFdsTjdKOUI4Vjh4R2RHbEthR2JVVlppc1NOMEVVTTkwc29peHRRVUxOSUZKLWFvTHI3RERhUjNUcXRhVng2WGFxeVhKZVBEX1RhYWd6bXJTS3RIRS14NzM3YmRjbmk1Z3FoSGo4UzdMSEprdw?oc=5"
+ },
+ {
   "id": "4226e9b7a98e64",
   "fuente_id": "el-universal",
   "titular": "Colombia está en riesgo de racionamiento de energía: MinMinas anunció medida",
@@ -720,6 +1889,17 @@
   "fecha": "2026-11-29T16:20:42+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "e26b379d4df19b",
+  "fuente_id": "el-universal",
+  "titular": "Rueda la Copa Mar y Fútbol, un torneo de alto nivel que impulsa el turismo deportivo en Cartagena",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/11/29/rueda-la-copa-mar-y-futbol-un-torneo-de-alto-nivel-que-impulsa-el-turismo-deportivo-en-cartagena/",
+  "fecha": "2026-11-29T16:20:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGFkSzEybTBXMm45SU8xZ1dpWlFyWVhCX2ZEV29WNWZlaXgtLVVFRlNfTXpRcVNnOWlxYzFUUV9jRi1GMjU2RVFxczZRTTlzMVZVVlZKbTdheU8wUWZuN2xCUG5JTW1xR3FYbkdueGJRbFNKc0VncGt0Nzd0QWl0QWdBU25FWVdIRGRFQjdTQXpwekVkZTRCVERXbWtoRy0zS2l4QXY2TnlQY1VKY0hOZm1vSVhSSVZRR0dmZkZXdzd3V2EwZnJDVExfczJEa0pQWHVSZjFHc01pd1pEb0FqVGJn?oc=5"
  },
  {
   "id": "959a097efce6ca",
@@ -830,6 +2010,16 @@
   "fecha": "2026-11-29T15:56:04+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "a3bf9217ae06ae",
+  "fuente_id": "yahoo-finance",
+  "titular": "Trump Family’s Crypto Token Suffers Brutal Overnight Crash",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUHNoSTI3aVhnUnlHTDlsZ0V1QUZsNi1ETUdTQTA5NlFBdUdpS1hlbVFGd2d0aVh5S3dqbC05UDRjV2RlUm55Q2xZM3EzX1pEcEU0amxuSHpjYko4c3dhMGdQMXNIM0gyTXU4blVrVEV0V2dZLWdxNERNZnZtUjlIRkZKc1JDRUVVdmtFU1NKaTZDYVNjQnY2dmxpZWpZVGM?oc=5",
+  "fecha": "2026-11-29T15:55:22+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
   "id": "53a4d009fd13c1",
@@ -1042,6 +2232,17 @@
   "fecha": "2026-11-29T15:03:53+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "006dd7e7b91279",
+  "fuente_id": "el-universal",
+  "titular": "Pastor dominicano hizo vivir una pesadilla a joven en una iglesia: así cayó en el aeropuerto",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/sucesos/2026/11/29/pastor-dominicano-hizo-vivir-una-pesadilla-a-joven-en-una-iglesia-asi-cayo-en-el-aeropuerto/",
+  "fecha": "2026-11-29T15:03:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRGFLMWZnU2wyLVJ1WURGS0M0dTd5SGdieVpLYjRHNmRHcnhSNDJHeDEzdjRPMXhfUVU0LTg0UmZaTVljRmF5VXFVYnNBU25xR3pFaDhtcHNHNHg3dTlLcE1IekNtbEZMVGJqVXpDaWFkMWxBVXlrS1F0Y2p1dXlkaEpibkNEQjRZekI1ZXdkZDFxSVR5QzBDaV9zQ2N0R296SjhJeW9wWVJmU055TmxCdGlCMDlNc0ZYMm43TjV2djNQMzdoODRBM2ZUSFdWVGo1T0liak4wWFo1dw?oc=5"
  },
  {
   "id": "3f6d476bd6cbfc",
@@ -1354,6 +2555,16 @@
   "fecha": "2026-11-29T13:45:00+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "625c863a3a2e8a",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84ZG43ZzZMcDZzT3U3azBINW12VVZodWJUSHN1cVBwbDBtSnRRdUpVU3hIdmo2QkUtYW5WMk5OZ2dKXzRmTkt5WDlMNnRwRUdnTnE0?oc=5",
+  "fecha": "2026-11-29T13:40:06+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
   "id": "3f85da3daa9105",
@@ -1889,6 +3100,16 @@
   "primera_vista": "2026-11-29T18:58:43+00:00"
  },
  {
+  "id": "ad5bde0804fdae",
+  "fuente_id": "uicn",
+  "titular": "Power & Nature: A Conference on Accelerating Electrification, Offshore Wind and Grids with Nature and People as Allies",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdUs2RFhuS3U0cng1a1R4MTIwSld3cmhHOXVoTXR2QTY4U0FpcUdZTEFzNHZaZlUwaW5sTjBPenlFMFZBVnpSM09kbHd1Z2k1MWFLREE0bVUxYXlHNGw1YmhrVnROcWhSZFJkQW5FYkRjUGdCMGpiMmNpYV9JSGpicHZTc21PSzJJSG5XM0VpTElPLXk3RGRWc194N3Y5RGk4T1BWMU01ZDJxdnBZdHh6QWNBVmQ1REREU1JvVDF0clJ5c2ZfbHc?oc=5",
+  "fecha": "2026-11-29T09:16:17+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
   "id": "bc51b3494f96b8",
   "fuente_id": "the-register",
   "titular": "BOFH: I've started, so I'll blame someone else",
@@ -1917,6 +3138,16 @@
   "fecha": "2026-11-29T08:48:02+00:00",
   "via": "rss",
   "primera_vista": "2026-11-29T18:58:43+00:00"
+ },
+ {
+  "id": "cc223e2d5a966f",
+  "fuente_id": "yahoo-finance",
+  "titular": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnNfS1dsa01vdUU5SUUtWVN6OXgyYWFkVnYxNThmZmdTMU5fN0hyT2hPeXItTW9TRHRGNlFlTlI4MHo3Sm44aXJXTEthZTdWdjFHQzJtV3lXbi1fLVRmaHlsY2V4dVpGX0FaMDVLM0J6LXNGVTRnZWZWSmo2TDlfTzNraDdtZGhYWUI2WGlYeGpDME9LVHlrTTZR?oc=5",
+  "fecha": "2026-11-29T08:41:35+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
   "id": "1ef3318c055ca1",
