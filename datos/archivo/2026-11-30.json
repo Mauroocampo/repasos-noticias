@@ -962,6 +962,16 @@
   "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
+  "id": "4357c9f16f1873",
+  "fuente_id": "el-universal",
+  "titular": "Todos quieren venir a Cartagena; Ironman 70.3 es un evento de ciudad",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ1dIR0tZVTBZUkVrSEUxUURURHhCRjFZWjFMamswZGFOczVOUGJuX0RkQk8wZU5iUm5jU0phLUpXWHdDMHhSRHpveUwxTlNVU3RjWUxHd0wxb0VJQjRxNFM3SktYMEVlT1I3OGlnb2ltOU5xblRkVEhtT0FxT2NYUVhLLWRLRTlFRDhGVWZDWHZWd0gyaFVaWmJoWmd3eS1lTUFSSkt1MWxrUUlleTJNV3hJRmNRZ29sOVE?oc=5",
+  "fecha": "2026-11-30T22:44:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
   "id": "14d47297359351",
   "fuente_id": "bbc-mundo",
   "titular": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
@@ -1221,6 +1231,16 @@
   "fecha": "2026-11-30T22:04:00+00:00",
   "via": "rss",
   "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "622ec50e75da3d",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] Canadian vehicle imports move away from U.S. amid tariffs, counter-tariffs",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1udVdiSkNBYkl6dXppMUhadTd3TkY3Q2FKZVpfSU1WMHZObnA5X0NSSHE5a0ZCQjFsQTV0MHBwTnJ4N09nT09OLUx1dTlpU0Zic2c?oc=5",
+  "fecha": "2026-11-30T22:04:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
   "id": "2f32f78ae75a82",
@@ -1983,6 +2003,16 @@
   "fecha": "2026-11-30T20:46:23+00:00",
   "via": "rss",
   "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "449ba9091cd6a0",
+  "fuente_id": "business-wire",
+  "titular": "VillageMD Enters into Definitive Agreements to Sell Substantially All Its Operations",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTWdsVzU1dDdZdmZDZEtidGFTZWgtc1RDMmVNLTZZZlBaOTZmOTI0emN1bFpnREljbXJtOFR3RGJid0pVNVhXTXNWMDdxN2liOWxYLVBWU2FTVFp2VFNYUlotRHFKUHZCVmRua1djVFRhRDYtdTBaV1k3REVNVEExVF9nc3k4RXV6S194ZUNMRTZGS2RYTEJWVkpJZnVpUHJOYml5ZjlHWGJXM1RzQmN4T1Y5YVZTXzJHTVk3ZWk4ZjVOOXBScjFVVERXN0tCYy1PMDFka2JFUk8?oc=5",
+  "fecha": "2026-11-30T20:46:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
   "id": "725fc5659afae6",
@@ -5386,6 +5416,26 @@
   "primera_vista": "2026-12-02T08:26:29+00:00"
  },
  {
+  "id": "4238206a35abaa",
+  "fuente_id": "business-wire",
+  "titular": "Macnica Announces Agreement to Acquire iENSO to Accelerate Intelligent Vision and Edge AI Innovation",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRTB3aXdkUTZOMTJ3N19MbnFqT2hfMngzNnJwbkxJVG1NWDZlSDlOUU8xQjVUN24zS1YycTZyZjhYb25rTVhtM0xMbEV1bS1iMHQ3RmJtX3o5bHZFZFB0ODdRSUNPOVhRNVdJei05R29Ya3BtRUwtOURlZGtJQ2ZxSDhVLWRXUHVPN0pmYkVyRDJvWHBGT3ZaYmVNeDMwcE9DV0hYTUFHZF9GMnBYaXREWnRjV3d2RlBqbGkzblczOUo1bmg4d0Y0cGJjdUE2ZEFxQXMzajZCNVM0QmtpcVpSaERTUThRb2ZFZU9NZkZn?oc=5",
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "f8521de249a261",
+  "fuente_id": "business-wire",
+  "titular": "Voya trains advisors to help more Americans use ABLE accounts and address financial caregiving needs",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbkFsQVE0SVYtZ0k2T0FxbG40aElBVFpmQ1ZSeUpzR0d5WVlWZktrSkhJN3R1a1JzcFN6WFhRRlR4YWIxMjlyNXg0OEJodWtDbTEtV2JzblZvUnY5VFJmaEUyT2MzYlY5QnNNOXQ5dWo2RDc5YktMWXd0RjZhV1VBQnBEdWt4Q1Bkd1FFanY3TnZfTm5qdkVUM0hvTlZzcHVZY1BzSjVveGJITzNodG16VmRCWXNfXzR6VlM3UzFiSDVOT1NEZ2ozYnFqZ1RmWnBmcW9JQnIzSFNYVjNzM1ZHc2FCN1JlS2JNR1FfcTZ3?oc=5",
+  "fecha": "2026-11-30T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
   "id": "3b264d1e46ade8",
   "fuente_id": "the-manufacturer",
   "titular": "The Manufacturer, Author at The Manufacturer - Page 1390 of 1390",
@@ -6359,6 +6409,16 @@
   "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
+  "id": "e308ba6ff48152",
+  "fuente_id": "el-universal",
+  "titular": "Video: las inmensas atajadas de Álvaro Montero que clasificaron a Boca Juniors en Argentina",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUW5TYzdqbHY2NURpYU1nR3VZbXBwQ1RuT0ItLWx0VXA5TUZ0WUhEb0VIWnExcm9Pek94NHhLSmZJS1hBd0JsZGJZbnh6ckJFa0s1V0RvbFZLMVBtNExRZUp5b1FaYzVWNmVtb1dkN1NYN1ZQWUVJcnJ0MXhaU3gwUDV1NVFHVzhCX0ZvRVFFODUyRjBWNkh6SEtLQnlzZ2hKRG95bHY3OHpmLUpkWXN4MDJzMUxja2ZQM3VQTGdHemtiWmNWWFlLQ0tUbm9sa0ZaQlVQd2lhT1ZDUQ?oc=5",
+  "fecha": "2026-11-30T13:20:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
   "id": "b2ec430d3e970e",
   "fuente_id": "petri",
   "titular": "Latest Windows Security Updates Trigger NTLM Compatibility Issues",
@@ -6519,6 +6579,16 @@
   "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
+  "id": "e513b7618df813",
+  "fuente_id": "business-wire",
+  "titular": "Net Asset Value(s)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMGVQNVZYc19BVmVFVDI5M2p4ODl1V2ZkM2l3ZVk1UWtfS2l4UTNxQUZ4dXdwRllYR1BYSFRQZ2tFdEVNdlBGbFVveTNxVHNTWk5RajlLenRFMmVpQ1NKOHZfTVlJQ0RwNHB0TERoTXNsamlJT0pOelZHaG1TUlpoeVduYWtXNUxaRm13MlFFLS1wU0lhOEtWNEpneFZlV3dYbnlXdmNmYW1kZlUwUm50Q1hSUlhSakJDU19IeWdIdDFkTmVoVmxwMw?oc=5",
+  "fecha": "2026-11-30T13:04:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
   "id": "7232cee37b766a",
   "fuente_id": "la-republica",
   "titular": "Exdirectores del Dane cuestionan cifra de personas que ganan un mínimo",
@@ -6569,6 +6639,16 @@
   "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
+  "id": "a1463ec3e2a4a0",
+  "fuente_id": "business-wire",
+  "titular": "Bojangles Debuts Double Bacon Bo-Berry Biscuit for a Limited Time",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3ZDYmQ3OGw3TFRuVHMwcmpHTVFlSmVTVEI4QUVLejBYNWZabXE4TjFLcVhzb25tOUVFOHZqQUQ1TGlOdEZGWTRVam1fM2pBbkhVNGotMTFlMHJjcm1QMkk3WmRJUC1CVWNnX0I4VFdoeUZReGJ5U28tR0VyN3RMb0VFR1VxMUx4YjdBd0NoWkNiS25JNHREbFlHUVdCV1J6enJkZjJqOE9pZGJvdFE5T09SZVJ5Nmc2RHE5VG9XWQ?oc=5",
+  "fecha": "2026-11-30T13:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
   "id": "a41ccaf11dce18",
   "fuente_id": "wsj",
   "titular": "U.S.-Sanctioned International Court Puts an Ex-President on Trial",
@@ -6607,6 +6687,16 @@
   "fecha": "2026-11-30T12:54:07+00:00",
   "via": "rss",
   "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "fa293e46cadd72",
+  "fuente_id": "business-wire",
+  "titular": "Net Asset Value(s)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYi1hRWxJdV9HNEFZcjExVVBsTnd6dGFHWUc0Z3ZDdU82ejduUGtrR09keWlLTjlXMXhwYTJ2VV81bEVWUnlTQVRFbWZkZ3gyWlRKZDB1VExsdXRNYWQtMWRNamhCbTZYRVdOblY3cmk0NGJYWFc5WXlhQnhpcFZmYTY1MWlnZUlFdXk4TUVtVWR4VjJ1N25PTlgtLUYza2VXRVFUU1VOcExCMEtlWE5DTVUwYVJiMXRBdW56TlJaLU9VN2VsOWN6Mg?oc=5",
+  "fecha": "2026-11-30T12:53:24+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
   "id": "16a21a3279aa29",
@@ -7111,6 +7201,36 @@
   "primera_vista": "2026-11-30T23:53:25+00:00"
  },
  {
+  "id": "2f1a1dcd237912",
+  "fuente_id": "business-wire",
+  "titular": "CORSAIR and NVIDIA Announce Collaboration to Deliver Enterprise XR and AI Infrastructure",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYnYtdk0xRTFQdmxLWkpBUDlaV1dLZVlJTzgtS19EaUZVNlF3VW0tbUFUalhINzBKU216YzhYSXlLVlJHWnRib2xYdl9XeXJsRHFOSlgwSEhXODh1OE1LcXd6TDc4TXVSUnJkQWFSckh0cGJueFM4bEtNMWVkNUIwd21ZX2YtODZyZndzNTdZM1NkTGFuNmR6aGNROEZpMUNEUkdIdERsdHhnTDVrblFYOTVfX0M0RzkzMEllMjZ5UTg3cElRQnVuVzVtUlIwREhZdXdtT1ZqRkhIZ2d3MEE?oc=5",
+  "fecha": "2026-11-30T12:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "98c093a9857c99",
+  "fuente_id": "onu",
+  "titular": "Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario",
+  "bajada": "El año ha pasado, pero la paz de Gaza sigue en construcción. Israel autorizó la entrada de los primeros efectivos internacionales de la Fuerza de Estabilización con una sola misión, desarmar a Hamás, y firmó el pacto que abre su despliegue. Pero en el Consejo de Seguridad, la…",
+  "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542227",
+  "fecha": "2026-11-30T12:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "d775f866b46456",
+  "fuente_id": "onu",
+  "titular": "Ecuador, Gaza, ébola, trata de personas… Las noticias del lunes",
+  "bajada": "El Niño y la inseguridad agravan el hambre en Ecuador: 2,9 millones de personas afectadas. Israel da luz verde a una fuerza internacional en Gaza mientras continúan los ataques casi a diario. El ébola supera los 6000 muertos en RD Congo y casi la mitad de los infectados fallece…",
+  "enlace": "https://news.un.org/feed/view/es/story/2026/11/1542226",
+  "fecha": "2026-11-30T12:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
   "id": "7838fc26dab39f",
   "fuente_id": "wsj",
   "titular": "Cloud Data Strategy, AI Agents and the Modern CFO",
@@ -7592,6 +7712,16 @@
   "fecha": "2026-11-30T10:57:11+00:00",
   "via": "rss",
   "primera_vista": "2026-11-30T23:53:25+00:00"
+ },
+ {
+  "id": "bc1c3a3fef8bb1",
+  "fuente_id": "climate-home-news",
+  "titular": "After taking on fossil fuels at COP31, Panama fronts Trump’s attack on green shipping",
+  "bajada": "Climate campaigners and a Pacific minister call on Panama to bring its COP31 leadership to crunch IMO talks on cutting emissions from the maritime sector The post After taking on fossil fuels at COP31, Panama fronts Trump’s attack on green shipping appeared first on Climate Home…",
+  "enlace": "https://www.climatechangenews.com/2026/11/30/after-taking-on-fossil-fuels-at-cop31-panama-fronts-trumps-attack-on-green-shipping/",
+  "fecha": "2026-11-30T10:56:16+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
   "id": "346f904a5a3dc7",
@@ -8464,6 +8594,37 @@
   "primera_vista": "2026-12-02T08:26:29+00:00"
  },
  {
+  "id": "4956bcfa65171c",
+  "fuente_id": "bbva",
+  "titular": "Iniciativa Solidaria JGA 2027 - Inversiones en Bolsa, Analistas de Mercados y Financieros",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVldEV0sxYUI4bDU3MTFRNUJydk1ZdVl2bUJLcHpIOXd2WDFaU1lFTmg3cklzdW51aTdJbnEtZnQ0dTFndm1LQ1V6c21BYUc1NnlVZVBMSjYxaWtWSmFQYzZSbVpzWUIxRHFuLUVRcUttNUJfWnF4eDdkS3NKM0RDRDE1X1lUT3JzVHc?oc=5",
+  "fecha": "2026-11-30T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-02T08:26:29+00:00"
+ },
+ {
+  "id": "ccf751013edb53",
+  "fuente_id": "bbva",
+  "titular": "‘Cyber Monday’: qué es y cómo sacarle partido sin sobresaltos",
+  "bajada": "",
+  "enlace": "https://www.bbva.com/es/salud-financiera/cyber-monday-que-es-y-como-sacarle-partido-sin-sobresaltos/",
+  "fecha": "2026-11-30T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRDhaLTFCdDNXbGxEMGkzVl9ZVHFUbkxhTnhZSXpOQmU5Z1pobVhnd2traVQtOEdFd2VRX1dOZGtnTF9oTGdlN19SYW9VNi1fcE1ENXVoLVhlWGsyWi1mdEVpcmZQa01NZkg1UlMta0xjNFAwOGUwdGtJUUNubFBNdUVRaF9DSVhFY3BRaWxhTDV0NU5HT2RhZ1p2WWJBaDZXQlE?oc=5"
+ },
+ {
+  "id": "f30b0012b17efd",
+  "fuente_id": "bbva",
+  "titular": "Inversores Institucionales - Inversiones en Bolsa, Analistas de Mercados y Financieros",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFI4NU12ZThxM1pTeGhnNUVSX2lWWGpNZ0pOZVFWZmJzVHhfTmYtdWdLX0hWQmF0QTZiYm81NndRQ3h6b2hxaGlENWUyemtVcnMtd3hNS3Z1TlJVeVFuQWlzVmRZWDZZVDF1SXpoaG9YNkxYRTNCRFlELVlfZ1EzYVFVZzFBcC1BWkh2S2l4WmJKQWFIV2x1UHNVY3lDazll?oc=5",
+  "fecha": "2026-11-30T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
   "id": "233172a2f8a905",
   "fuente_id": "uicn",
   "titular": "IUCN Species Survival Commission and Universidad Católica de Valencia launch the world’s first Centre for Species Survival dedicated to advancing shark and ray conservation",
@@ -9114,5 +9275,15 @@
   "via": "google_news",
   "primera_vista": "2026-12-02T08:26:29+00:00",
   "enlace_google_news": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SdE9aRnMtU0c0Q2dfMk1iVnpfeHl1cng1OHc4eFRhOUI3QURWNzh3MHhSVkNSUEgyV3pHUU5sUjE2aXhUT015NV9Edzd1LWZ3SV9PMkZkanpmeWRMRFUxM3RoRUppb3VmSlBtNlhlZVE0WFJvTXVfcVJ5UQ?oc=5"
+ },
+ {
+  "id": "60907ff62c7b9e",
+  "fuente_id": "el-universal",
+  "titular": "La carrera de diciembre",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXzgycC1HRW9IMktLbGJLWmxfQ29kXzBNaHBDMXhIV3pNRmlOQ1A3Sk1OZlg4VWpaTkx1V05SRDdPWHUtRDY2ZC1pSU13VktqeWJKR2VzSDFKS2NjNXBiM2dDT00tcDh2dnlhZzlNNUFMTWZXNFZqcnd3Rzd5WUgxNjFQdm5CS3gtbVE?oc=5",
+  "fecha": "2026-11-30T05:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-03T13:04:45+00:00"
  }
 ]
