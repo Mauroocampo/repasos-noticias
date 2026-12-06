@@ -1,5 +1,15 @@
 [
  {
+  "id": "8e89bf83c959de",
+  "fuente_id": "yahoo-finance",
+  "titular": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFNldVY2OWdNdVFZNTRvTnB1Ry12S2F1UllSWWZoY2xXOXlaX0IzUGd3UWZsOUJFd2U2R0EwRHJlWWEydW9vdWhXQUtsMWlXcG9uTlVfeGFnaXNxbWxHQ01aclAzYmJ5ZDV0ZUx6SkktcGxOdXFMbmpXRjZjWkpiLTBzbWtXaXdoZTgtVnJDcktHTGRvdVVldg?oc=5",
+  "fecha": "2026-12-05T04:55:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "979425fd19649b",
   "fuente_id": "the-manufacturer",
   "titular": "News - Page 41 of 50 - The Manufacturer",
@@ -70,6 +80,16 @@
   "primera_vista": "2026-12-05T19:02:02+00:00"
  },
  {
+  "id": "d97ebe718f5634",
+  "fuente_id": "yahoo-finance",
+  "titular": "30-year-old RV giant shuts 3 plants, lays off 353 workers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFVCTE84ajRlTFVwRVgtb0kwYzNzOTNnY3J2Z1RUeWkycWVGVzVmaUZIMVJicWkwVVM5dG51TDM3NW1GLURPaFFfQUZfeklqVl9FMUdLR1ljR21KYmNEVzlBMF9LYXptRW94RVFRRGhYdENKdVJmc3N5S2JJWmNYZllPY1lkUQ?oc=5",
+  "fecha": "2026-12-05T03:47:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "0b2c93e5d64382",
   "fuente_id": "uicn",
   "titular": "2026-032-En.pdf",
@@ -130,6 +150,17 @@
   "primera_vista": "2026-12-05T19:02:02+00:00"
  },
  {
+  "id": "ca4fecce5ab627",
+  "fuente_id": "el-universal",
+  "titular": "Disponibilidad de energía, “en el filo de la navaja” en medio del fenómeno de ‘El Niño’",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/economica/2026/12/05/disponibilidad-de-energia-en-el-filo-de-la-navaja-en-medio-del-fenomeno-de-el-nino/",
+  "fecha": "2026-12-05T03:04:32+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSjRqRlpKRVpVNjNKbWFuT281QWdvOU5HRl8yNWJPS3dHa0EzMlFGQkVDRmZPUmFYUkk4dmJkeEp1dVhqYzd5ZVhZT0VaTEFhQ05EZkEtVTdpR09rcTh6OEcyTGxPck1ab3VIRVVvaHVLZjl2ZFBGVW4zQkhqU2g1bThzcHVhU01JYzJWUm5MdHJ6cTI4SVNzaEhqWDc0TFowelFZQWhtOC1kRkVtMFoyWW1DY21fR20zTXFTOW40Q3U2VTNYYVVSVnNkamN4YVhB?oc=5"
+ },
+ {
   "id": "97bba2136fe6e7",
   "fuente_id": "forbes",
   "titular": "WWE SmackDown Results, Winners And Grades",
@@ -138,6 +169,16 @@
   "fecha": "2026-12-05T03:02:02+00:00",
   "via": "rss",
   "primera_vista": "2026-12-05T19:02:02+00:00"
+ },
+ {
+  "id": "d73a2ebcd03b83",
+  "fuente_id": "uicn",
+  "titular": "Bulletin-NS-vol10-008-009-Fr.pdf",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb0JYRk04UnhURkJhQmNVTE8yc3YxZVhRV1pPazI4NTl3TV9VLXBlSGlTUGdnODJjWXZ6Ni1aM2thdE5QLWpiZ3hDN0lvNjI5Wmcyem94QXREaGlwZ0dWVUNtQ2R3VFdDWlpTdlgwOGxYNEhzLTBtNURGbW4wbzVrS0tGUnhEN0pzNmw0SHdOUmtQWE55eHJmbUJnVQ?oc=5",
+  "fecha": "2026-12-05T03:00:45+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "303361adf726af",
@@ -360,6 +401,36 @@
   "primera_vista": "2026-12-05T19:02:02+00:00"
  },
  {
+  "id": "e0b9a629807b48",
+  "fuente_id": "yahoo-finance",
+  "titular": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWZaN3Y4ZTlnZ09jUFdRdGNja1JRMWliSFplQ2FxQmZsVHpFTi04ZE54RlE3SzQwSzBGTUtsR1VSNUVLQW5qYThXUlpzMnR4akFPVGY5ZGlBXzlkYjcxLUdRZXJDMjN0UnJwbktfYmYtNlE5VVNMYUZZUU41UDhJYWc3RkFuQVRQeW12aHRnLUo0Y1FmZEQwTVNRMHpjYlI0cnAxcVhHMm1FMTBEZnRhWDY2c2dhbmRRZEo3enNiWFpxbzhpQ2p2SDhGM3Rkb0FXYkNYbnBDaw?oc=5",
+  "fecha": "2026-12-05T01:46:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-05T19:02:02+00:00"
+ },
+ {
+  "id": "4959de080c5445",
+  "fuente_id": "yahoo-finance",
+  "titular": "TSMC says it has not increased investment in Arizona factory",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYzRIZ2JFY0ROM09ub2NVVGVFTTYzUEdETlBzUnRGd3ZnR0lsQWRCX29qSmlVOG1qejM0Y3VjS0YydHBhWWlDOTFlRUozNXpzczVSWmNWTzEtSTNuM1JjajN2Nk5QcE5oakJzcDQ4aE1maXVPTE9RNVNzUHVscE8xc0V5OFBiR1hvVW13QzVBNXhsbHQ2TDFxbW55VQ?oc=5",
+  "fecha": "2026-12-05T01:46:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "bdfde82154a20f",
+  "fuente_id": "the-manufacturer",
+  "titular": "News - Page 50 of 50 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVotaVIxNmNvUW5zM2ZBQ1I1NHNrMUV4cmI1TThQalAtbEJOYXN2SlBtZmxpUmRqTWlhT3JOY0Z6OWhvSExDNnBRRk40dDZZN0NxR0h5T21zQkRuSXpjQjRoVHR0RFR2bGRKaEtqeUtVUVc3a3J5ZEJpaVd4eWNEYmNwdjN4QU1I?oc=5",
+  "fecha": "2026-12-05T01:41:44+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "1df613d9bd9b39",
   "fuente_id": "techcrunch",
   "titular": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -441,6 +512,16 @@
   "enlace_google_news": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdjYzY0VaMFhwTG1LYmd5OHRiNURFeTNiYzdycVpwMTFNZmJQT205RHY4OFNNeldMa2Fpck94ZTM4R2xLZkFVNkFuV1JscV9Ia1MzN1hTY0RkZE5xR3NOc3lWVGtOUi1mVV9OZWRBTTg5dTFPQzZSSVpJTWhLN2g2NkNJVmtmTWtpTG5HUjkyTHpYam15Rm1ubDRSRE1uakVsdVJaR0VvZVlQdUtBenpRZVlkRDZGdkhQckdrRjBmOGJ0S2psSXRzYUctV0QwZnVpTWZUVHk2OGZJNnot?oc=5"
  },
  {
+  "id": "8ea1e1279eee92",
+  "fuente_id": "yahoo-finance",
+  "titular": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
+  "fecha": "2026-12-05T00:53:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "153648f7fef1e1",
   "fuente_id": "portafolio",
   "titular": "Ley de Rescate quitaría el subsidio de 50 % del SOAT para motos, aunque la mayoría de ellas no lo tiene vigente",
@@ -520,6 +601,16 @@
   "fecha": "2026-12-05T00:27:06+00:00",
   "via": "rss",
   "primera_vista": "2026-12-05T19:02:02+00:00"
+ },
+ {
+  "id": "ebebb562cf54c5",
+  "fuente_id": "cnbc",
+  "titular": "The Path: A mother's fight to treat Angelman Syndrome",
+  "bajada": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
+  "enlace": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
+  "fecha": "2026-12-05T00:25:32+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "eb4ab514273be6",
@@ -671,6 +762,16 @@
   "fecha": "2026-12-05T00:00:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-05T19:02:02+00:00"
+ },
+ {
+  "id": "e8f29cf8f7fbf4",
+  "fuente_id": "yahoo-finance",
+  "titular": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkVkak1vUTdPeUVwSG9QSXltU3FPd2R4ckNpSllNRFYyQVVfMnE5SG04aTZWcC1sbHRjU1ZYeXpPZWxrTFBUR05ad1Jhakhwclg3Z0JwMTNhYVdyN3V0ZzFtVUxkX0QzLUpFNXk1LVhLOTh4SXVXbEpLeXdDZkRiREt4WFF4N3ZYZGJicE5YQ2FlUGw0cEFXaW4wYVBLaWh4?oc=5",
+  "fecha": "2026-12-05T00:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "06fe0eae6a4dba",
@@ -1027,6 +1128,16 @@
   "primera_vista": "2026-12-05T19:02:02+00:00"
  },
  {
+  "id": "6fa3e7254ed848",
+  "fuente_id": "yahoo-finance",
+  "titular": "NVIDIA delays quarterly filing amid Huang probe and control failures",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRTRxQTFHWlY0SVRRZ2c0RDA4cWhUSVNYUnN4bEhROEdlaHhfQmJTbVdwWEdDY1J5LXFjd2FEYm1MTHgxY0tJbU53WmlpSERiOWN6SkZzVWtJdWotT2phdV96YnFlUzFLTmZuVzFhYVFoTnc0bjc5SjhFb3QtZ3NEUk9PTHFGeXNzbXFHRG42dDJaZHphN2stUHNxZlgtRHFNOUE?oc=5",
+  "fecha": "2026-12-04T22:27:36+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "a51c490f64e287",
   "fuente_id": "wsj",
   "titular": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
@@ -1125,6 +1236,16 @@
   "fecha": "2026-12-04T22:07:35+00:00",
   "via": "rss",
   "primera_vista": "2026-12-05T19:02:02+00:00"
+ },
+ {
+  "id": "029c0f6ef409e0",
+  "fuente_id": "el-universal",
+  "titular": "Luis Díaz jugó y Bayern Múnich causó movimientos en la parte alta de la Bundesliga",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNkZwS3JlUS1GUUxyMXQxb3RPY3l4MHQyQnhBYkFJRnJkc1cyUGJkbnUyemFXS09tMlJ3b2tKMGVtM3BWVHJnbEl3eGhRaFVuSmNkb2lmMUxReDd4R2F1MWZ5aE82NkZHbXl2aXRUZ1ZQUnpOc1ZnX2ZqanMwR3dWLXJEUzA1Ym82YWN1UGN5NTFnajY0YjBvOUZrUV84bWFjMDdzd0FWcFNOTE9qWmlJWVpLVWROMFFHa0VqX1prY0xrUnc2WDc0Qml6MG91dFE?oc=5",
+  "fecha": "2026-12-04T22:05:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "bc4aac0e7e5472",
@@ -1507,6 +1628,16 @@
   "fecha": "2026-12-04T20:56:29+00:00",
   "via": "portada",
   "primera_vista": "2026-12-05T19:02:02+00:00"
+ },
+ {
+  "id": "d91f03570bb581",
+  "fuente_id": "el-universal",
+  "titular": "El que no hace los goles... Envigado se va adelante en el marcador con gol de Valencia",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSzJEWGFKRzR5NHdJWS01YVJ2eXVhTFJCVVBNWnZxOTFJTEpuclNlR2g1bEdZQlpLTWFGOWZoYkR0aTBMVFNLcWU5MmV0WDZ2YUVhQmR3UkFaWmNab1FYYmxWdDNCWHJDVS0yN2hiTWE3b1lyYi1TaE00bng4V0RUNnEyaTRYOC16d2laRUJOVWxEeHZtS29qQ0xJd0NqN1JMOFhTdmxuNFEtNFF1S3A3cUF2ODJyM3hselN6WE9ER042ekd2M1d3eUlBSWlYTUc2VXc?oc=5",
+  "fecha": "2026-12-04T20:56:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "da4f639f796851",
@@ -2012,6 +2143,16 @@
   "primera_vista": "2026-12-04T19:34:14+00:00"
  },
  {
+  "id": "b9ee4ffb6ee66a",
+  "fuente_id": "el-universal",
+  "titular": "Norris y Verstappen toman el mando en Abu Dabi antes de una clasificación decisiva",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTkkxSDVEdHVsWnUwWF9BWEFmY2FUWk4xbmlaSFJJSzI3bFhLVWlJZ2I4cW9kd3pNc3Q2Y19pY3kwalVURzFnM0xpWjFNNUxWUFhJNVpMSm1QNUpHLVdDOHdLcktZOXJpaGxCUkQ1VWJ1NEdWTUNoNzl6R2dXZTVIYl9WX29sTDdKLUF2Qm9pYUJKU1otRzBIZVpPaHlEZ2x1QUY0ME9XTy1fa3Rkby1DWXlFaFNiNFlLWXBFQ1gtM3lraDhrQ0RxR0JPZGdSZVE?oc=5",
+  "fecha": "2026-12-04T19:34:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "ed2203d1c47533",
   "fuente_id": "wsj",
   "titular": "Low-Flying Aircraft Enters Cuban Airspace, Drops Leaflets in ‘Operation Meatstick’",
@@ -2040,6 +2181,16 @@
   "fecha": "2026-12-04T19:25:57+00:00",
   "via": "rss",
   "primera_vista": "2026-12-04T19:34:14+00:00"
+ },
+ {
+  "id": "c08cc7c4d753e9",
+  "fuente_id": "yahoo-finance",
+  "titular": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmhRcUxZc1phY3BWS2dOdVhQU0htSDFWUUVXTkgzWmQ1cjVtWTdhdWVjRm9ITWdNQXF1UlVYd01lazR2M051VkJPdUpqTXdvQ2NyUl9XWkFwRkpwd21iX2Q3TTRrRURIUVJHSUxNdFlrd3paUWpBV1lyT21MOGYwcDJhbHNYRU5DVWtCVU1Mc0M2VUhl?oc=5",
+  "fecha": "2026-12-04T19:25:19+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "256ec77e89d7b6",
@@ -2481,6 +2632,26 @@
   "fecha": "2026-12-04T18:37:28+00:00",
   "via": "rss",
   "primera_vista": "2026-12-04T19:34:14+00:00"
+ },
+ {
+  "id": "25f8290812e61c",
+  "fuente_id": "yahoo-finance",
+  "titular": "EU reportedly to open formal probes into OpenAI and Anthropic",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0lPRkZDME9IT2tWTWIyV0VJSDhLUURLbXFXZDBOd29qNnhsZzhicS1yR0lTSUVrQjhHUzZCRktsMzZRSGJsekpsYUY4TXh2MVd6V0ZrandJZFhlYm5tWklLQ2VwM2gyRkNFTDdYUFlGN1NlVlBkVWxQOHBCR3NnQzE0YWZtN01oTnBiU3oxc2ZPUXJtdVJtYjd4ZVk?oc=5",
+  "fecha": "2026-12-04T18:37:16+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "8196cd30b77f0b",
+  "fuente_id": "yahoo-finance",
+  "titular": "Nebius Stocks Tumble 11.89% as Neocloud Selloff Deepens on OpenAI Report",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWElFX04tWV9OV0VvUlRhNXBkOG1LamhXamtXQ2h0OE1tV3VPeFFtVGtiTVVrLUE4NlFQejdmd0l1cEN0dmZRTDNqTVV2d0NnUWs4SFQzejU5MXRKcjAyVXdzTThNdTdJdlNPMGFHaTI2NDVIRzNHVV9ldmZoaFg5bUJTMkF2aWY4WWYzMmx1MXc2dVVMdGc?oc=5",
+  "fecha": "2026-12-04T18:35:58+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "a81f49eaf71600",
@@ -3405,6 +3576,16 @@
   "primera_vista": "2026-12-04T19:34:14+00:00"
  },
  {
+  "id": "e9806b423d4fd3",
+  "fuente_id": "business-wire",
+  "titular": "Freedom Holding Corp. Statement in Response to SEC Action",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQndRMHpjZjVhamRDQzU1UXFUNmxpbVBWWGtRMVhWY2JKV2tuYTRyYmRlZE43Y2lKeTFoTktraG9ydC1jUHRzNUZ2aldWRUthQTJ3RHNQektUaDdBNEh1aFRSLUl1QUlYNHE5VUpOdy1pQTNlY0dDZmEydG9YMDNtR1pBTEgzUDlEanRHLXNWeTFyYTdLeFRpdVB4X1g2OFk0TDdrVU1pV1R5b1A2dk1YV1E1cHo?oc=5",
+  "fecha": "2026-12-04T16:55:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "b18b7eede2415a",
   "fuente_id": "el-heraldo",
   "titular": "Nueva directora de la Uspec tiene la misión de impulsar las megacárceles del Atlántico y el resto del país",
@@ -4306,6 +4487,26 @@
   "primera_vista": "2026-12-04T19:34:14+00:00"
  },
  {
+  "id": "bf3b52d9f334e3",
+  "fuente_id": "yahoo-finance",
+  "titular": "What is SpaceX's Starmind, Elon Musk's plan to put data centers in space?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQazE0MDdNajdPY3Z1N1RMaENvYXp5UUNRbjNNZ3pKVmxPczdpalZDalo5SlQwMUhQdUZKbE8xXzA1cTVrVmN2QjBSNGEtV1dOSjJEOWp5ZFA0Wlc4QzNxS3drWk5WRDBmNDVsSWVJNVQ3M2xEWjF4ZmNvOUFQLWVYT1hKVmhPQTM2c2NMVmNGQ0RLNThja3dINjlvRTFtaHlicU5UNXUzRVBrQkxid2hTQWJRLWhiWUh6REpWTkxGZGgya3lTZUd2LQ?oc=5",
+  "fecha": "2026-12-04T15:23:08+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "a66e1062592ef7",
+  "fuente_id": "yahoo-finance",
+  "titular": "Friday rundown: Weak jobs report and tech sector getting hit",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdG54M1dWRXV6ZFVBNDJ0MDgwcm4xRE9oeTFnZGhSWmd3RGhrVjRSZ1dqeFNFQ3lYN2RHakl4cGJ6eUZ1eFFabGo1OTNuby0wMDFFdE5obDNrQzMzS284VUo2T182VFVrVFJYLTB1T0RCdE1wNkVBcE5EY3l2b3RuY196RVA3eVRMRUZZX21BMURnWjd3V3FNSzFxYTVicHRIVmI5SkMycDYtZw?oc=5",
+  "fecha": "2026-12-04T15:22:52+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "c454daee4149ad",
   "fuente_id": "el-heraldo",
   "titular": "Día de las Velitas 2026: esta es la razón por la que los colombianos iluminan sus casas cada 7 de diciembre",
@@ -4768,6 +4969,16 @@
   "primera_vista": "2026-12-04T19:34:14+00:00"
  },
  {
+  "id": "4b40d91c754695",
+  "fuente_id": "business-wire",
+  "titular": "Covenant Raises $500M Series C at $4B Valuation to Deliver Anthem, Its Deep Precision Strike System, by the Thousands",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVWhWc3JMdG14MG5hN0FpQ3BPRjlGRThHZzFsYlBtZ1hQWHdtb01VRHowbUJfQWloMm5kMEw0eWlSVXNwTFRZcmdYSDNUNi1xRmxXSFEtVGJNS3ZlTFIwNjI3c3M5Y05DT2xIU2hicGRVc2ttM2x2dk9JckZuM3otd2d1eVFtc3UtMVVUNmRVN3Z6bFR5alRXOFIyY1ZySHdnQ1NhVS1tN2pXektvY2ZGOXFjQTFrWDM0U1M4UUlWVnNUeVpjY3NrdC1IZ2Y1eF9qdHBuT0lXVTg3N2Y4WHplczJEOGlPM0Q0VkJ0SVRySklTdGg4QUdKN0pwdEFSWFpYZ3A5RVRjQQ?oc=5",
+  "fecha": "2026-12-04T14:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "86b9f464c9842a",
   "fuente_id": "techcrunch",
   "titular": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
@@ -4846,6 +5057,16 @@
   "fecha": "2026-12-04T14:22:14+00:00",
   "via": "rss",
   "primera_vista": "2026-12-04T19:34:14+00:00"
+ },
+ {
+  "id": "25ad0a24d73025",
+  "fuente_id": "business-wire",
+  "titular": "Orbia Announces Agreement to Sell Its Stake in Netafim",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaFdqaVlPUHhiZUtGT2F6ZnlpT3dsTjhRZU5tUDJ3REJxQ3dFanRCT0pUT2VsbXBWSnU3X0J0eUw2SDFDc3YxQTc3bWFTalM3bVFnLWYyUWlhMnYxZzRidVlwS3ZFSmpVaG4zNHVvbFRRWVItQ0F6TjV1MzBTaWpkRDRfZE9fUjVaYmlWSnhqREpTM3FPX0JBeFMtM0R4c3VQcEJjdUJCWW1DcmN3V1FnQw?oc=5",
+  "fecha": "2026-12-04T14:22:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "22671575525b6e",
@@ -5210,6 +5431,16 @@
   "primera_vista": "2026-12-04T19:34:14+00:00"
  },
  {
+  "id": "a91ab3a53f0c5e",
+  "fuente_id": "business-wire",
+  "titular": "Andersen Group Inc. Expands Presence in India with New Tax Firm",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQblRiSVJRcGNTbEo2V2pvWVJMcFBTY1pja1l3QndnYlBTdy10LTB1ZjdGd0hKZ0VJTGNoQVZNZUZvdFFiTER5SzJ1dDByUk91UkNRWjFYbkRya1pZZTN1WjJsRG1sdkZHSDBfcUw0M1RhSExZaXlCWUVQZEtLbHYwbkRNcENaTWV6Zk03OGNrOGhMdXRWQjRFa0tTLUY0c2czNHpyX0dia1RLeE9TYVNvbHBOMkExUkpNY2hhZA?oc=5",
+  "fecha": "2026-12-04T14:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "7201d2fd882323",
   "fuente_id": "el-heraldo",
   "titular": "Lo que se cayó y lo que sobrevivió en la Ley de Rescate aprobada en primer debate en la madrugada de este viernes",
@@ -5409,6 +5640,16 @@
   "fecha": "2026-12-04T13:31:02+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-05T19:02:02+00:00"
+ },
+ {
+  "id": "c24f35b4ade26b",
+  "fuente_id": "yahoo-finance",
+  "titular": "Fed Expected To Raise Rates In December And Early 2027, Says OECD – Sees US Inflation Returning To Target In 2028",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWw3RjR3MGxrYWlWUjdhTFh1ZUFncElRcENhM0Q3eGo3V2FmTHloa3A3STVocWRIM3lDRUs4OU5VQXVMd19OaGZCYi1QQkJpcmY1Wm94MXBBaUNtNXdpWm9jdi1LbXVLcmJVb011Mk56WlNxVDVacUZrTkhqZTFodkdGZGlEOHBVdU9wWHgxRFRyd1BvY0NYWFRQdjhHbHM?oc=5",
+  "fecha": "2026-12-04T13:29:58+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "f92b96469c79c3",
@@ -6122,6 +6363,16 @@
   "primera_vista": "2026-12-05T19:02:02+00:00"
  },
  {
+  "id": "f793e8dc6a9a5d",
+  "fuente_id": "business-wire",
+  "titular": "TAGRISSO® (osimertinib) plus chemotherapy demonstrated unprecedented landmark survival in EGFR-mutated advanced lung cancer with more than 40% of patients alive at five years​",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPanFGUWd0d3U5aWV4ZGZCbzRwNnA4SFc1dVV0LVd1bnZvLXp6VVhMRkt0WENqY1dFakpaa3pHNnMtUUxveVBZbUhMREEwcERMSmg1MklZZ2dGek9mYlJQWlRyeFNadWQ2eXpzWVljRXRBeTZkZWlMdGVlWk9hRmhUNldIWnFnbjRtc2sxelRacktka25XdlhWMVJfXzFRamVicHZiYkR4Z01iaC1tb1R0NjZTVHJIbHBpRWxId09ocFF2SkNUNXVNVFNPQjhFQ0ZZcTBfZ056RXREWUJjNm90VExSc0ZJV2NDMzcwRUNhQm5OMGduOVhRbnVmaFZXQ2VTalVDLWF0blcwRnM0X3hmYVF4dGZXajNybUhoVWpPOE11eEllbU5vdFlnR29kaFY1S0paYlo2Y3ZGRm1GcXBmVWk4Q2ZraDhvSUJj?oc=5",
+  "fecha": "2026-12-04T12:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
   "id": "5a5fb17e7a8212",
   "fuente_id": "el-heraldo",
   "titular": "Adiós a los beneficios tributarios para vehículos eléctricos e híbridos: ¿qué cambiaría?",
@@ -6441,6 +6692,16 @@
   "fecha": "2026-12-04T11:16:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-04T19:34:14+00:00"
+ },
+ {
+  "id": "13c9b82a58aa54",
+  "fuente_id": "yahoo-finance",
+  "titular": "‘Water or power might be next’: Doomsday preppers finalize plans as outages worsen — Generac CEO warns ‘plan ahead’",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlJ3MGFUZGhZVkx1aTV0SzV5cUg2Z3UxN1RuTnpoNkNoVDBqM01ia2wycE5kZEFhT3dKT05BaWxzeVAxUzBpU0Y4a3BDV3p4Rm9SR0kwd0FCLXlhV19OdFJxSVM4RXNNZmE4UVFqVTh5RXUtbmlWSmpQRi1aaFVYZl9LLS1MWlNMZkRxdXJ5eV9vRFk?oc=5",
+  "fecha": "2026-12-04T11:15:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "04fc8c83f0fc3b",
@@ -7414,6 +7675,16 @@
   "fecha": "2026-12-04T06:50:15+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-04T19:34:14+00:00"
+ },
+ {
+  "id": "d0f20c199c9716",
+  "fuente_id": "yahoo-finance",
+  "titular": "AI spending doubts hammer Wall Street as Nvidia leads tech selloff",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWVNGcjZzUnFIUTVST1ZOWDFrNFpZZkF3a3ZGUjRsdUlXTkNfRTl2dXZVUm5lWFpjVHpvZE1JSTV2X0gyRjNCbG1YUTg3eVU4cmYteW9ENUN6ZHlWTHJQSlYyeUZ5aGY0dG9kd3VHTWJ3dWg4TTgyQ0N6UkpoRHFJUWJ1bEpzbjE0ZU5scWE2emF5TTZp?oc=5",
+  "fecha": "2026-12-04T06:47:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
   "id": "c72461f75fda6f",
