@@ -71,6 +71,16 @@
   "enlace_google_news": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQzg3MnVWaXpDbFRDY1FtYzd3SVF3MVdlbkFZQjZKa21lRzlhTC1HXzk3bGFPbjhrM3pQT0lDMmpXQm5weWpTZzg2MFBHUjMxZjUweGg3WlFhdmVfdWJTX0RaeWluZ0Q5c09rVVhseWNpV1I1RlR4UENLaU5iU3I4UE5iZ3FUMDJfRGVaa3gxR25VOWlMUGVBNFhLX3hVYm1LN3h6TkxSWF9yd0l0MmpWdElENFVJWU54a3Uxc3ItMkdWLTUtVmpWQw?oc=5"
  },
  {
+  "id": "c28f7a174a92ed",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Foxconn Confirms Data Breach as Hackers Demand $15 Million and Threaten Data Leak",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ic0Y2NmZ2WktEbXBlMUdLZHdDUTN3MkhzbFRZYW1nX1hiTmRTWlZkeTE4ZHJJWUR0Q3NIcTBJZWoyNjViRWFPeHhHbmNYd0VJV0xtNHNyRjRWQnJDdDdyZHRjbkk0QTNRU2tj0gFwQVVfeXFMT2d4RldiQndXNldKZTdFWk9ZWHM5T1E5dnFXSnBzejduQ3RTWFFNSDJ3eG5LbDZRTFRiS3pRaGlpMzRuZ3B4RkZqRkJQVlBxUWx4R0tJSkFGWEdBX3dFYnpsNVd4dmRnTkZYbmFXb2FCMw?oc=5",
+  "fecha": "2026-12-03T04:31:14+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "4435ef6fcbb6ce",
   "fuente_id": "it-brief",
   "titular": "AWS & Anthropic bring Claude on-premises for clients",
@@ -359,6 +369,16 @@
   "fecha": "2026-12-03T04:05:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "d0d30ae932d746",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Critical Telnet Flaw Lets Hackers Gain Root Access to Ubuntu and Kali Linux Without Passwords",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ca1JEOF9lZjh5cHlXMTlleVQxd293bHNmNEQyRVFBR0hCYUZTNE9mbFB2OUFuczRaRmJiNGtMS2JzLTgwZ1RJbE5uUE5zVmxmWG90R1hPMnVmeXV4b1hZNUlOLWx1eXpDRVHSAW9BVV95cUxPXzRGcnlUOGh5Z0xONENaZ3BlbzZFX0ZLTGRmN29uMThYSTZLckRXbUNRYXlSQjh5aU5pTVUzbzNLMGwwb0N4NW5CZ0xXSHIyUWJqS01XMlE0WlNJV3Azc0RuNEZJbWN0M2Y2ZHpwMEE?oc=5",
+  "fecha": "2026-12-03T04:04:43+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "54d611c7b8d107",
@@ -660,6 +680,16 @@
   "fecha": "2026-12-03T02:44:30+00:00",
   "via": "rss",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "6b63661eb9d9a4",
+  "fuente_id": "cybersecurity-news",
+  "titular": "OpenSSH Warns Hackers Could Decrypt Today's SSH Traffic Using Future Quantum Computers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fcWtLMDR6TzZua0N6QndLelRWbjY0dnpiazhLY2wtVVJEMTB2Y0tybjZPeEc4Q1AxeUZzeERNdmZ3VlNrbDRTN3NxbmZCOEhZVmJPam51ekt2VURzTzhQTlBNRjR3ZUltN0J2OTNoRzAyQdIBd0FVX3lxTE1Fa2VzUGZRZ09fcnRSNGlrM3hFaWMxU205ZFlrVHp6N0hvbmxWUkpQaFl1czF0X3FCb0RYUkhFbGtnM3VRT3hJYkwyRkg5azlDZWlfc0d4ZTd6d1lyWDd4NXU1cklhMHhINW9rVkplNDZpdUdNcktV?oc=5",
+  "fecha": "2026-12-03T02:42:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "8c463113176185",
@@ -3543,6 +3573,16 @@
   "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
+  "id": "43c279b1fda1ca",
+  "fuente_id": "cyberpress",
+  "titular": "2027 SOC Budget Planning: Where to Cut Costs and Where to Invest",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnVYSGUzN2g5OV94enEwQWpwMmVtRDFOcS1VY0xTR2tiWl83Q2kyTDJHTjJxejNWU3lOMUllNk9PTkc1VVNOWldJZnFNaDlhUVhweDJ0c2dTUnlzdVRUS1JhWUx4SHlZUWZ2X3BDTlJvSXJzMXhCcElVTEVoSEhvcDRkZk5KTmQxOWttRld2M0jSAZABQVVfeXFMTW51WEhlMzdoOTlfeHpxMEFqcDJlbUQxTnEtVWNMU0drYlpfN0NpMkwyR04ycXozVlN5TjFJZTZPT05HNVVTTlpXSWZxTWg5YVFYcHgydHNnU1J5c3VUVEtSYVlMeEh5WVFmdl9wQ05Sb0lyczF4QnBJVUxFaEhIb3A0ZGZOSk5kMTlrbUZXdjNI?oc=5",
+  "fecha": "2026-12-02T18:01:30+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "a515f5184bbbaf",
   "fuente_id": "el-heraldo",
   "titular": "Andesco presenta propuestas de servicios públicos y TIC para Plan de Desarrollo del Gobierno",
@@ -3662,6 +3702,16 @@
   "fecha": "2026-12-02T17:43:26+00:00",
   "via": "rss",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "c7ff1273c9a896",
+  "fuente_id": "cybersecurity-news",
+  "titular": "NSA Urges Immediate Shift to Post-Quantum Cryptography to Protect National Security Systems",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fUnZ1OElsOGQxbFpYY3Q4X1NiRHkwcHJoVVNQLWIwQjA3SXIzS0VjalkwWGVYV1pvcVpVZlFzMVloMlB3TmM5MTdGX3hVQ2Fmb2dKSm5ZWE1zTVdNR1dmeDBsYlMwem5xWWx1c9IBckFVX3lxTFBXRGtoeG4zUm1YU19HYkZHTEpNSlJ2dGt2YUw1WktjNTl0TjFWMzlQRXQ3V1U4a0xOSnRaczBwVmR6Vm5yVl90M0d1cWRlMzB3YTlyRVpkQm81OTJWd1ZiczhjdTZmWkdaMldoOWNjSEhDUQ?oc=5",
+  "fecha": "2026-12-02T17:40:26+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "ca57a9fe22f2f2",
@@ -3855,6 +3905,16 @@
   "primera_vista": "2026-12-04T19:34:14+00:00"
  },
  {
+  "id": "13ed3a9f260fac",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yWU5GSi1DaGM1SlJ6cXBEUG8wTk1LVWlWOEYyX2YwYUQ2ajB1VS1UOTA5cDVoWGJ6ZmxybEJQLWRHX1JoVUNVZmxYMG5sWUxuT0E0ekJoMEN0SU0xekRZcUQyQVlTTk500gFuQVVfeXFMTXNnbVdZcXRwTGpXS1pKRU51WmFLazJ1emo5WmpEeEdIM09FZ2N6WHdDby0wcmhNQnVwUnJRMUI4LVQ1aUk5SDBYMTVmOWNIU001QXhnUW5lN2ZGYTJaQUdweF9EMXhHRTlZUDdTWVE?oc=5",
+  "fecha": "2026-12-02T17:08:57+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "a154fb34999bbe",
   "fuente_id": "el-heraldo",
   "titular": "En Cartagena refuerzan la prevención de lesiones por pólvora durante las fiestas de fin e inicio de año",
@@ -3893,6 +3953,16 @@
   "fecha": "2026-12-02T17:05:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "3be71d10f70acc",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Google Strengthens Android 17 to Protect Phones From Unsafe Wi-Fi and USB Threats",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hbUhTOUZCWXRReEktRWIwLVpKazdJTUtpWWJGcDJPNVU4UFVHY19ERzhwR3RUWGpXdGdBMGJSbDJuWW8yT0w4bjRUdnpRVVp3NXlRRmVrVTlmd202cHJzdFNITVFCOERpRGfSAW9BVV95cUxPNnBuMEg4YjY3eTN4R1Y0Z0FPZzRtYUVZX2QzeU5pZ2laS2RtY3ZYdTJzMEZ5b2R0TGdEcjJkTVJraXc5b0lOZmlOWGtQcG1fT3Q0dGp2cHVUOGlvNTMyNlhXcmswSV9CeG1qQmFSS00?oc=5",
+  "fecha": "2026-12-02T17:04:42+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "046a8de9f5593b",
@@ -4389,6 +4459,16 @@
   "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
+  "id": "e3e1611af61464",
+  "fuente_id": "cybersecurity-news",
+  "titular": "How to Save 450 Analyst Hours per 1,000 Alerts: A Guide to Building a Stronger SOC in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVZNcVFnZGVoVzBva2xiQXRkSFpCVmZzZlVjVWNBYnhxRVJrVjBOUnhpaTRkZDJKYlN2dEZQNG9xZ3ZnaHpNS3BGYWE3amVhQlVhaUxYLWRFa3JZa3c2WWRiS0hXU2NIcnJZcEszM0lEQy1UNGlCQ0w0a3k1U1pUd1RXUkNlUVRjdEVGeHMwZmJ5NzB0MkVZR0hTVlEzbWUtRXpnWFBTR0haWkc5UWplSG5EYkFxTWlPektV0gHAAUFVX3lxTFByOTloNzVHaFI3UTlCUEI1Mk1BRkJBc3N4Uy1vN1NsWFV3NEhhUE1QUG9fSlU1UmF0VWp6V0JVbDd0bi1UWDRPdkhhX18xLVZvM0ZBcHdRMnpzeExPTzd2ZVNxMzRBcktsMy1lQUEyd2ZaNnU3bmsxVGs5anhuS3VWQ0lDTTcyeDJpWE9GQjdzRXZKbnU1MXljMVI3RkJmRXNmWEV1U1A3MlFvTUgxc1E4N01xeV9UZTBYQWE0cmM5MA?oc=5",
+  "fecha": "2026-12-02T16:02:58+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "d541fd173298f3",
   "fuente_id": "la-republica",
   "titular": "Claves para cotizar su seguro de viaje cuando 73% de las asistencias son médicas",
@@ -4447,6 +4527,16 @@
   "fecha": "2026-12-02T16:00:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "7f1ca138e75571",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Node.js Issues Security Alert Over High-Severity Flaws Affecting Three Major Versions",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEbDlPbmJqWC1vUGhOY2x4alJ5ZEJETlIwUXhfN1ZlX2xFczJuNWpEa0ZTWHNhR2hBYzB3dUtjcEFJWHlVbXlYeDl1RnNBcndKcUtvMkRBMDZ1aDhhczdDVGFYaFZZV3AwSW5HQ9IBckFVX3lxTE9GcFBfQmE1WHVINFBVcTNLa2hlVHM2enhlc1VHWmd6ZXdCNWZsclNpOFhmNGpENXBhTzRycXF1MnE4MUdvTk5rTG82VWNJN2RwdXRuMkhyRzZucFJZTGRZMjd3cmlCSlVWVDVOOFlFdkRwZw?oc=5",
+  "fecha": "2026-12-02T15:56:29+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "9adc98e36ca627",
@@ -4597,6 +4687,16 @@
   "fecha": "2026-12-02T15:30:43+00:00",
   "via": "rss",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "9b89dc36e79b65",
+  "fuente_id": "business-wire",
+  "titular": "Oakline Properties Announces Acquisition of Royal Property Management Group",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNclBXNU1JOGtYX2FtR2FkVmhfcmZVZU9EQXkzSFdXeTBjM3NvX3JfYUtQeHVtakQ3WFhacHNXYmRLVVA3YUFnMERDbkx1LTRfS0dKNllnRUROWjlVbEtJWkVtUzQyWVdETTNpeTJWUTh2WmRKT3UxNzV5dC0xenJ6bUc4NXo2VWJTa0t1V1p3SlZfbm84SXBoTC1wRUVJWm5mYlh2NWdEc1ZwYkNVOTFWdjA1eUFNbkNkQURTZXZLSmhXM3dJbTNDMHFqY2s?oc=5",
+  "fecha": "2026-12-02T15:30:43+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "f332a1b6fedc9e",
@@ -4973,6 +5073,16 @@
   "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
+  "id": "391d0e12a89b46",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Critical Gemini CLI Vulnerability Lets Hackers Run Malicious Commands Without Login",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1STTEzenZEX2Q3M0p2Mkl3b0hwVm9jenlMYVNFNnRhMHVQY0VWSm9CenptakRrZFRzNFlfejNpYmFpMGRmNDRyS2QyeE1udEh6YnpMbjBQWS1LZnBtOGFPVVdQam9Ld9IBa0FVX3lxTE1xNDlfd3cwckx2QUQwcVh3Q1pnSWFxcENDYzZxRHk2UlR5LUl5UWVUM1hlNmFacl9rRkJkQlU2U2p2Z291OXdBZHZaZ1d2QkwwUFpNdExYWG5MWXVvUHM3ZzNHTmFpOGhVZGhR?oc=5",
+  "fecha": "2026-12-02T14:34:46+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "475b895f0ae866",
   "fuente_id": "portafolio",
   "titular": "Netflix confirma que en marzo de 2027 llegará su plan con anuncios a Colombia y revela detalles sobre su precio",
@@ -5281,6 +5391,16 @@
   "fecha": "2026-12-02T13:59:24+00:00",
   "via": "rss",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "1c556b6e30ef09",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Google Introduces New Android Protection to Stop Hackers From Exploiting Phone Calls",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84UTZoUjZvNDktSUxIeVhFYndQTlJ0Z0U0WjRwZEFXZ0FiZFQtSGdqX2gxSWdtT2ptTFZSdXNQQjAwaGFVVVZEMzJTMTJtVWtZWHZKc3BtR3JCZi0yLXNOX2N5a2hQdExjdkpuQXhvSmJjZ1J2bHo4T0pVWdIBgAFBVV95cUxOYmtoVWI4Tm1XRXlNRmdnc2pSenpkU09PY3JSMjRyRnphRC1DZUp6dWdKRG9kWnZyTzBRcHB1aGIzcjQyb25obDhxWVA0QmZrMS1RY2xRS042YWxRWWVTemkwaFdLWVhtc2FHWllfWmRRRnNaR0RrU1F1T09OTVEzOA?oc=5",
+  "fecha": "2026-12-02T13:58:35+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "243d570995a62a",
@@ -5605,6 +5725,16 @@
   "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
+  "id": "2989e1043eaab4",
+  "fuente_id": "cybersecurity-news",
+  "titular": "FlyLegit Malware Turns Compromised Devices Into Remote-Controlled Attack Machines",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yd3lDQV9xa3pVZ2hjNEtaeHQtMkVxc2tJc0JoOFhaY0p4UzdBV3lHUjV3YjZ3ZlFiY3pVMi01N1doREN1TFZaSG9XaGNsSnpyWjlTRzJrdkc0UE3SAWBBVV95cUxNVlVXdFFfRVE4eGppUEJBUUdDLWNTQ1MzamNOZnU0RFpqMm11MGhEUnczYk5sS05FUGo1X2g4M0xBa2JWTktXSWtNM2ZpSEQ5ZmpyOUVYU0R0dUJOY2dnYW0?oc=5",
+  "fecha": "2026-12-02T12:54:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "fa150e8879d95b",
   "fuente_id": "la-republica",
   "titular": "Espacio Iberia volverá a abrir nuevamente sus puertas en Bogotá por su Centenario",
@@ -5643,6 +5773,16 @@
   "fecha": "2026-12-02T12:49:11+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "d2ff17e185fb8a",
+  "fuente_id": "cybersecurity-news",
+  "titular": "OpenSSL 4.1.1 Addresses Security Flaws That Could Crash Servers and Expose Data",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pR1FLRWp0Qk84R1RBUW5xcFljX003djdJWGRkYUxxbi02NklseU9jRkhMVTJPQW5XNWhTUGt2cXVod3VUZTA3Ql9ON3NOWG5MaTdtOFF0Q2Rhd0RUMEpWSVQzRS1INE9wX1h1bG1jOFRRWXo5WnZiYdIBfkFVX3lxTE9HTFVYcGxVRk9sNE5DQ3dzOEpueEhPa0xGWlJHTVFpUXBOalNhUFdXQ3lVeDE4YW5Cb0tJWjljZHJ4SXI5R1FZQndSX1k3bHM2OHBMRXctaVFMRUI4YXBLUk5xblluYXJKMF9aV1RzRVlyMUUzMnZuc0Z5NE1adw?oc=5",
+  "fecha": "2026-12-02T12:49:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "5e53773d9fa5a9",
@@ -5795,6 +5935,16 @@
   "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
+  "id": "d9a010c8786c03",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Windows Server LDAP Signing Bypass Flaw CVE-2026-70229 Could Enable Active Directory Takeover",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDZktnT3JHaXRSSVRGQzNCcUpZQy1CVTJlSEstLVhTTEE2ZFVJOWc4QkhSMzF5NXJpYjNad1ZBWHlNNWtHU19CTVFUZER4T2hxVXlFTV9aYUxnMHFfbHllQ1dRZTZMQ2VwaUtKcVgtTkZHYXNfMjkyQ1JR0gF_QVVfeXFMTVI5eHltc3Qwa1ctcEFJajdJZlROTFo1elh1X1hlMFJtVGxoR29sUWIzVVZwa3gyckFUaW5QTzBZdDdOZ194dmQ4LS1UWmhjaEJzTlNSS1Z6VnRIN29rQjVzdExFNVU2S2xRbkF3X2s2TUQtZThqWC11SzAzcnctSQ?oc=5",
+  "fecha": "2026-12-02T12:05:21+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "88386cf17a00a0",
   "fuente_id": "wsj",
   "titular": "Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete",
@@ -5813,6 +5963,16 @@
   "fecha": "2026-12-02T12:05:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "3b91ef9d17f9e8",
+  "fuente_id": "cybersecurity-news",
+  "titular": "18-Year-Old Firmware Flaw Could Let Hackers Take Over Servers Before Windows or Linux Starts",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JQ3RscC1tVERmLVFQYWFBNUo2dnBDczFDSVd4Rk5VbVpicXk1VXVEY0d6SmRiNXlKd0hGVF9zdE9LMmZTZGxVSWhfTXRQeVM1M0d4dHVJVVJLTUxyVmVTSXBmUjgtcExnbm5MYnhiR2xZQjjSAXhBVV95cUxQR1pQNWxwbjZmSnJEWjl1UENhTWJ6M2JRWHA3c0RXZVhocGhvemczRC0tZ3huSVVUV3ZJWWowbXlxWW4ydE83eDloeGdNNzFvY01kT2xGVmJSeVV4LUV3bndRLVV1ZEhSb3NqcjRrZGotcUpibDRlbEg?oc=5",
+  "fecha": "2026-12-02T12:02:57+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "4f037ad59a7c71",
@@ -5935,6 +6095,16 @@
   "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
+  "id": "90f9032ca40236",
+  "fuente_id": "business-wire",
+  "titular": "Material Handling Group Acquires Trupar America, Expanding Its Footprint into Western Pennsylvania",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSlZiMmJpV1lKZmVodGFlM0tJeUpLZWZPbGpYRjFIeHE2UUNoWm5CX21LTjM0bFBfaXdQc1VtaVVaNWd3cTRTU0pONkltakc4RFFXRU14ZERjT2NZZzE0ZjhYTmxzRUdZV2FoYVN3R1c5OU9Lc2dDb2VGUDVUSG9maWhpTTZXaGs4LTlvc0dZWnRNc1Q3ZGdiODNGdUlHM1pHMUhpLUx3Q0xVWGxfX2h1bGxzY2FzR3ZKeDlfT0gwdXUwR2R5ZGM2blpObVI3R1Z1YTlOb0E1bHdYbll2bU1jRVZlX0ItR0tha0E?oc=5",
+  "fecha": "2026-12-02T12:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "731a0b7805f9a1",
   "fuente_id": "portafolio",
   "titular": "El Niño amenaza el suministro eléctrico: embalses están en 74,71 %, lejos de la meta, y crece el riesgo de apagón",
@@ -6034,6 +6204,16 @@
   "fecha": "2026-12-02T11:50:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-03T13:04:45+00:00"
+ },
+ {
+  "id": "4fe7fd25f6f393",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Hackers Could Hijack AI Penetration Testing Agents and Steal Sensitive Client Credentials",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJVjZlWW5XVGdhMmJoMnEzemE2d0VMZGl1VUE1UEFrd2kxUWh0dWI1eVBpYWdFNFpuRXRJV3VCU3NyakhuWUN5cm93UzZUTUdHZ0t0a2JUNjdrUGd3YjJtRVBCZVZic0JtTTk0d19Zb25yTU450gF6QVVfeXFMT2pWOXRvMlV4dlBrQUdmS1E5VVYxYkVXeWNiZFRMVk5pb2U2UGtnTzdwaDdWcVJDSkdjWmtPQkhBM3VhRHBBN0kxU0Z2aExzLXNtSVpNaGgtMmpmWXRQQUt6cjN0STUxQVpQV28tcG9VY3JMMHJVVGVBYkE?oc=5",
+  "fecha": "2026-12-02T11:49:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "bfac2a89b556b5",
@@ -7050,6 +7230,26 @@
   "enlace_google_news": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWVyeTE4cGFXQnRqMmxoTV9qcmk3RHpPMzZUdXpJZ0g5TUIzNnNWemtrSkxfRFVpVnMwVGJ4a2RkSFllNXhWMmVIQjVtS2VCaWozZ1k0NVEyeExITUZkSm9JTVVucUx2dmRJN29ia0VyeW9kc05STW9ESnhvYzdmZWEwR2ttaEd0dVRCWWdxX0l2X29ITFlJV2RHWkUtRTM3X0x3Z2dGRHVVR2ZYbnZKWkNYRDhiMV9OUW9xVnJXeUhWZw?oc=5"
  },
  {
+  "id": "1aa8a600f629f4",
+  "fuente_id": "automation-com",
+  "titular": "Text62525281",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MV2xuU3o5eURmLXN6Sk1zTE4xdnAzVjBqamo1T2k4Y185bWlpSUJxYnBlQkJMejhjVjhkYi1TV2dDT1liZWhMRUk5Zjdpb3FyOERlMGhOcjRFeXgy?oc=5",
+  "fecha": "2026-12-02T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "bede839a85b1ec",
+  "fuente_id": "business-wire",
+  "titular": "CPM Files Lawsuit Against AI Chatbot Company and Google for Abuse of Nine-Year-Old Girl",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd1VZZVFKODd1T0xDb015VlowY0xONXAtWXhSSVRzY0llVE9KUHNsd19UbGRZMGlQcUFTYWY4SVpMQUFvWEVHOGJWYjFYTkZrNUtJUDNKMlZKa2paX1hMMWNWU0tiVW90SmVsNlZkclBfdUFGWTJOQ3U2d0tnV2hpVlVmRWR1aDBiMHRLZEJqRTVfR00wN252dXNrRUR2OHRVUWl5RVZZNXRXUl9DQUptNHZUQTAtQkVIbzVia3JySk8xcGJMSTdRV2ZUSk9kWTQ2STloQjJINlZEVmhs?oc=5",
+  "fecha": "2026-12-02T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "404e993cacb124",
   "fuente_id": "investing-com",
   "titular": "Fubon Financial 3Q26 slides: record profit, all subsidiaries post gains",
@@ -7510,6 +7710,16 @@
   "primera_vista": "2026-12-02T08:26:29+00:00"
  },
  {
+  "id": "cdd8a606d2be9f",
+  "fuente_id": "business-wire",
+  "titular": "SEW.AI and NVIDIA Enter into Strategic Partnership to Accelerate Vertical Agentic AI for Energy, Water, and Billions of People",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTTRKOXRXX241aFlyTE9veTBMWWViaDhHSTV2NE5hQU1CYk5RYWJ2WUxOUWNmQm1pMmJENEdKTV8yUlc3SWpuQTZxUnRyYUlWXzE2Z0dkNHBVRm9lQjhvdmFiRWJ3b21uRUN3UTF3cTkyU3drQVNuLVIySXVNY1Y3Q1o5eG9QRmdrVVBrVFZ1akJDeTItREE1UTkxa3BOWlNzWHZ0V2VhUjAwYlpLb2lOdnJ0SU5qLVYyMTRpdkVQOEdVUGRPeURHdnpYdS1SZ3dOaEU0RG15dEYycXJOcTFqRmJ5RVhUeThuUjBPMVFVT1BQcThrMUNCMGt2SDhVU3Z3VkNudXQ3LXlIMkVJakE?oc=5",
+  "fecha": "2026-12-02T06:05:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "8af8e0737de4f6",
   "fuente_id": "it-brief",
   "titular": "Why Agility, Not Early Adoption, Is Defining SME AI",
@@ -7620,6 +7830,16 @@
   "primera_vista": "2026-12-03T13:04:45+00:00"
  },
  {
+  "id": "14037fda279edc",
+  "fuente_id": "cyberpress",
+  "titular": "Top 10 Best EDR Solutions for Financial Services in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42UVY3Y1FVZW5NZ1M1UnVpWHFsa0xya1UxSzZ2TTBZM0NmNnY5YVRuUzFzVjVIOExDMHR0bF9IVm5YVDB3LUMxMWJUa2pkUnFDRlZudnlyVURRdWlta0l3c2JsY3dpVWtLTDl1aGo2d0lSMTTSAXtBVV95cUxOS2F5TUpuT2VmdDlucElkdkIwM0JQXzBBVThibkRuZEJ3WW5WQ0NmSGpiOGxDU3kzRlJ6QkNQUTFKLXVDQTJ6eVNOd1Q2anpjdlpiZGpZbUFhVTZveFk0VTRtLVl6Q3VUSUpnUWlxb09fcG8xLVNJWkphYVk?oc=5",
+  "fecha": "2026-12-02T05:41:43+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "22712e8f1afc25",
   "fuente_id": "forbes",
   "titular": "MLB Lockout Officially Begins—Here’s What It Means For The 2027 Season",
@@ -7640,6 +7860,26 @@
   "primera_vista": "2026-12-02T08:26:29+00:00"
  },
  {
+  "id": "4642c2fa93d69d",
+  "fuente_id": "cyberpress",
+  "titular": "Top 10 Best EDR Solutions for Healthcare in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wOElCVE1XQllCem1Mb21WLVZIcjg2TkJZd2tlMEt1WjZuc1NIaG11OGJlaEM5YUtfT1BBdEQwelJyUHNWZjlYYlRIZ0cwd2dFR1Nfb3d1SE1TWUc1djZyRjZ1Q3E4bW9oV18yWTUtVUzSAXBBVV95cUxOcDhJQlRNV0JZQnptTG9tVi1WSHI4Nk5CWXdrZTBLdVo2bnNTSGhtdThiZWhDOWFLX09QQXREMHpSclBzVmY5WGJUSGdHMHdnRUdTX293dUhNU1lHNXY2ckY2dUNxOG1vaFdfMlk1LVVM?oc=5",
+  "fecha": "2026-12-02T05:37:54+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "3ef617fa53f4a5",
+  "fuente_id": "cyberpress",
+  "titular": "Australia’s Central Bank Warns AI-Powered Cyberattacks Could Disrupt Banking and Payment Systems",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcEdiVmx2TkFTbHhmYTBEQXV2ODJWd2F6eEZUOEVlREJObWtKUkVjYVU1Yy13YV9aSjBmVzVIaVc3ZURrLUFrQkQ4UmNyWFVsVEo2Ynp5UXVRUVUxUU1BeWtLQmFhaVNtR3VzYlFKbXViUDZLX3ZvLXdKVXlDOGhvdmNNRdIBgwFBVV95cUxQcEdiVmx2TkFTbHhmYTBEQXV2ODJWd2F6eEZUOEVlREJObWtKUkVjYVU1Yy13YV9aSjBmVzVIaVc3ZURrLUFrQkQ4UmNyWFVsVEo2Ynp5UXVRUVUxUU1BeWtLQmFhaVNtR3VzYlFKbXViUDZLX3ZvLXdKVXlDOGhvdmNNRQ?oc=5",
+  "fecha": "2026-12-02T05:36:39+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "15714904dd42dd",
   "fuente_id": "cybersecurity-news",
   "titular": "Top 10 Best Automotive Cybersecurity Companies in 2026 [Ranked & Scored]",
@@ -7648,6 +7888,16 @@
   "fecha": "2026-12-02T05:35:30+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-02T08:26:29+00:00"
+ },
+ {
+  "id": "73bbe4aaabd244",
+  "fuente_id": "cyberpress",
+  "titular": "Top 10 Best EDR Solutions for Startups in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81ZFlLbFF1b1dxNV9Ba0x0cFZaT1BjcU4xaU9EVHhQcTV2aDZoYkt1RXIzMW12bjdwaWczckd2NEhFeVdfZUlGTGNNNkJkRlNnQVlHQTIyYWI1LWJkNXdVbXpNU3RLd9IBZkFVX3lxTE81ZFlLbFF1b1dxNV9Ba0x0cFZaT1BjcU4xaU9EVHhQcTV2aDZoYkt1RXIzMW12bjdwaWczckd2NEhFeVdfZUlGTGNNNkJkRlNnQVlHQTIyYWI1LWJkNXdVbXpNU3RLdw?oc=5",
+  "fecha": "2026-12-02T05:34:46+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "43e9869d0a365d",
@@ -7688,6 +7938,16 @@
   "fecha": "2026-12-02T05:29:24+00:00",
   "via": "rss",
   "primera_vista": "2026-12-02T08:26:29+00:00"
+ },
+ {
+  "id": "4a249144cf3bcf",
+  "fuente_id": "cyberpress",
+  "titular": "Top 10 Best EDR Solutions for Small Businesses in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ibk84bjdGQklicDdJUmQ0MzNNSGVZNENQTF9vUVZQTU5vRmE4ZzJWTHY5eTZnVWdfZkt0X2k5eXdIZUFrVlN0Y0RBZjZVM2RuUUtIVTBvN2dmRDVOa2pVT0JOWThLNVYzc3RQcnVSS0JKa0lrUmZsbdIBeEFVX3lxTE1Ibk84bjdGQklicDdJUmQ0MzNNSGVZNENQTF9vUVZQTU5vRmE4ZzJWTHY5eTZnVWdfZkt0X2k5eXdIZUFrVlN0Y0RBZjZVM2RuUUtIVTBvN2dmRDVOa2pVT0JOWThLNVYzc3RQcnVSS0JKa0lrUmZsbQ?oc=5",
+  "fecha": "2026-12-02T05:26:22+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "d3ae2b68cccb50",

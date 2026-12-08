@@ -1,5 +1,805 @@
 [
  {
+  "id": "89c03e791bbe84",
+  "fuente_id": "bbc-mundo",
+  "titular": "¿Ha fallado el yihadismo global, o el extremismo islámico simplemente está cambiando de forma?",
+  "bajada": "Los grupos yihadistas parecen estar centrándose en problemas locales en lugar de en el terrorismo global. ¿Significa esto un cambio real?",
+  "enlace": "https://www.bbc.com/mundo/articles/cmkgklygx545o?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-12-07T04:43:16+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "6174d072a0309a",
+  "fuente_id": "the-register",
+  "titular": "Linus Torvalds plans to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’",
+  "bajada": "Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it",
+  "enlace": "https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887",
+  "fecha": "2026-12-07T04:40:39+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "e46b817c8ebfe3",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] Professor Yamamoto of Nagoya University: Testing Japan’s Competitiveness with the Feather Inverter Industry-Academia Collaboration Focused on Speed",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQmlJV0pKMHpQNDV6UzJPZnZXeWZ1RlFOSV9CTWlzSU4ta0FtZ2RYc09wOGhOdVdLc2l4Um9mLTB0THRodnpTeDNxV0V2bU5IbXcxaTMwSDlySUQzWWhFOWYxRHJBVThONnVPXzktaXY2LVVZMlJNaUMzaGhmY1hZRQ?oc=5",
+  "fecha": "2026-12-07T04:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "3e4abd7f96d66c",
+  "fuente_id": "abc-economia",
+  "titular": "Cuánto cobra un albañil en España en 2026: sueldo medio al mes y categorías",
+  "bajada": "La construcción es uno de los sectores laborales que mejor marca la situación económica de España. Cuando en la construcción sobra mano de obra es porque, lógicamente, se ha bajado el ritmo de creación de nuevas viviendas o de rehabilitación de las ya existentes. Y al contrario…",
+  "enlace": "https://www.abc.es/economia/cobra-albanil-espana-2026-sueldo-medio-mes-20261207050000-nt.html",
+  "fecha": "2026-12-07T04:00:09+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "ec912637f88c75",
+  "fuente_id": "yahoo-finance",
+  "titular": "Could AI Agents Kill Google Search? Cathie Wood Says Its Core Business Is in 'Harm's Way'",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTFVySjRBckx1d29oRzRCdENWY2NPV2YzM0d3MmlOcXEycWRPUkJ2cjdDV0RpdUlRLWNpYTVEb1JLcm1yU2hyUzNfbGJ4TnlSX0QzaS16ZEJuSkdEeFc5SWpZRXdhWnhfcG9HaDV2WV9QVlFmMzJEZXIwcVJtM2ZBVnY0dDRGbUotY3BEdEZhYl9HSjlWOVE?oc=5",
+  "fecha": "2026-12-07T03:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "1d913f74f737a5",
+  "fuente_id": "the-manufacturer",
+  "titular": "WuXi AppTec begins operations at largest US pharmaceutical manufacturing facility in Delaware",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOFBuWnBpek81aDk2dU5vNlVSWXpnOFMxRnduVklvNFJObnc5TmhlaDZST1hTU3hSbU9hZ0tJQlY2NlRYbHA5cEpWbkt2U2xwdjdjcENCYmtHMngxWXJ2SXkyV3JGLU1jWW9yeG9RQ0xWYWxRclNPbW5qcjJ6dmlwbXVWU2VYbC1CNlV3cHVmQVctWE9ndjRCRkljUUprVHpzdVFjTTRaREk3U2FuOTEyazJCaF9QYnNlUUNzUDdqRjMyWDkzV3lfOGFucUNuOTJt?oc=5",
+  "fecha": "2026-12-07T03:27:28+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "00685f10c59197",
+  "fuente_id": "the-manufacturer",
+  "titular": "Hadrian to invest $300m in Pennsylvania foundry to boost US submarine production",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUW41NlJ3Mko4TW05eGRucDdJS0ZxeXNxQ0FVNUZvVXVwemxvdDlSRjl4ejdmb3BGX0E2cVFfWno5QzVfSndpd0ItUW5WWS1adWlVdjA5cnBYeWN6ZHRNVWZSbFh1V3ZFTXlsWnBDVnA1bVNDWFZsQmsyTWJkUTBqS3RRTXB1X2E4UVcxcFZGc3N2VUxjRldDcDg0YmZPdjFfNzZCeWRON196SzlpQ21CZnRPa1hsZlcxQW9vWjl3?oc=5",
+  "fecha": "2026-12-07T03:27:28+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "d478fa6dc47a84",
+  "fuente_id": "fuels-lubes",
+  "titular": "ATIEL details test changes in ACEA 2027 heavy-duty oil sequences",
+  "bajada": "The Technical Association of the European Lubricants Industry (ATIEL) has welcomed the release of the 2027 ACEA heavy-duty oil sequences, listing the test changes and saying the new F02 category is aligned with the chemical box of ACEA E8, according to a statement dated December…",
+  "enlace": "https://www.fuelsandlubes.com/atiel-details-test-changes-in-acea-2027-heavy-duty-oil-sequences/",
+  "fecha": "2026-12-07T03:15:40+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "82fa9643f8ee24",
+  "fuente_id": "fuels-lubes",
+  "titular": "IMO approves emission factor for sugarcane bioethanol",
+  "bajada": "The International Maritime Organization (IMO) has approved a default greenhouse gas (GHG) emission factor of 21.2 grams of carbon dioxide equivalent per megajoule (gCO₂eq/MJ) for bioethanol made... The post IMO approves emission factor for sugarcane bioethanol appeared first on…",
+  "enlace": "https://www.fuelsandlubes.com/imo-approves-emission-factor-for-sugarcane-bioethanol/",
+  "fecha": "2026-12-07T03:15:27+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "cae9ce0e0eaecf",
+  "fuente_id": "fuels-lubes",
+  "titular": "IHI uses sustainable aviation fuel in engine test runs",
+  "bajada": "IHI Corporation began using sustainable aviation fuel (SAF) for pre-delivery engine test runs at its Mizuho Works in Mizuho Town, Nishitama District, Tokyo, Japan, the company said.... The post IHI uses sustainable aviation fuel in engine test runs appeared first on F&L Asia .",
+  "enlace": "https://www.fuelsandlubes.com/ihi-uses-sustainable-aviation-fuel-in-engine-test-runs/",
+  "fecha": "2026-12-07T03:15:07+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "ca8aca4de81436",
+  "fuente_id": "yahoo-finance",
+  "titular": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOEQtZ2RWak1od0dNSTVweTFNOVRKbDUyYXpmUGJrXzBjdmhLRFRONDFqbVNwdFRVZFNFRkJRdHBCMEdWb1kwOE1zbUhnSEVzcU1iakRQRHJMaXo0U1JESWp2MFQ1d0VYQ2Y2R1BiU09VZkRiOFVzeGRfX0dYYk5velRUN05lQ3BHcjNyaEJxZEZMVmJq?oc=5",
+  "fecha": "2026-12-07T03:14:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "590c4ce382d542",
+  "fuente_id": "the-register",
+  "titular": "VMware sues Rimini Street for alleged license breaches",
+  "bajada": "With vSphere 8 EOL coming next October, making third-party support harder to find makes sense for Virtzilla",
+  "enlace": "https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878",
+  "fecha": "2026-12-07T03:04:15+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "1107d28ec18dc5",
+  "fuente_id": "the-manufacturer",
+  "titular": "Jobs - Page 261 of 267 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdklOQnNKNmFabHlYRDNCZ2x4amNabTJQbDFNMVdtdHhoTWw1NlBhNFJJTmQ2QUNNdDlTT3RtSW5JSG5NNmhXVmcxaDNzVFltdjNMQlppVUtMYU9ORUlBYVptSGd6bkcxd19LcENDSWZLWGIxMU15TW1iOHY2WW1HLUk2QUV2dWxIZzhNT25Qd21IakRsbENzRmR3bnpuRzFuRWhUVXhsT1NYbnJ0UjZqRDJJd2s1U1JjT1VfRlFXdnV4WjdzOG5UYWREcHJVWkZOdmZMX05oM1hrUnhiWXZUZERULUVhYk9BMXhTTGtvWk5taTFKVVdqZEJ1SC1LOWREeHRSdG50RW94M01UY1ByZnFxOFBCWHJMY0ROQ3RSMnk?oc=5",
+  "fecha": "2026-12-07T03:02:11+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "543bf6d43e6df7",
+  "fuente_id": "el-heraldo",
+  "titular": "El legado artesanal que enciende la noche del 7 de diciembre en Barranquilla",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/sociedad/2026/12/07/el-legado-artesanal-que-enciende-la-noche-del-7-de-diciembre-en-barranquilla/",
+  "fecha": "2026-12-07T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "4c96a189b6048f",
+  "fuente_id": "telconews",
+  "titular": "Australians' living standards satisfaction falls, Ipsos says",
+  "bajada": "Rising household bills are eroding confidence, with Ipsos finding net satisfaction with Australians' standard of living down to +3% from +10% a year ago.",
+  "enlace": "https://telconews.com.au/story/australians-living-standards-satisfaction-falls-ipsos-says",
+  "fecha": "2026-12-07T02:59:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "d5cce241e62c0b",
+  "fuente_id": "wsj",
+  "titular": "Warburg Pincus Withdraws $1.5 Billion Offer for Australia’s Ingenia",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/business/deals/warburg-pincus-withdraws-1-5-billion-offer-for-australias-ingenia-51e5e4ba?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-07T02:48:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "be1e23b992dc21",
+  "fuente_id": "yahoo-finance",
+  "titular": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUtaVVFsdnJsOEJwa2M5NWt5UXpEV0hIeEhiWHlNNkZyVEtfYTB6ZUF2V2MzR3Y5YmFtOUpQMUtESUY5UW5KOU9Qa2x0VkhkM3RlZGd1a3pFbGxmeS12eGgxZWNUVVVPLVl0eHZub05relgxU19PUTF2Ui0tRDFBSmxpSjVJN0J4SVhRcHh3?oc=5",
+  "fecha": "2026-12-07T02:23:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "5483c41f4f1e95",
+  "fuente_id": "bloomberg-professional",
+  "titular": "The A$33 billion shift reshaping Australian fixed income through 2032",
+  "bajada": "",
+  "enlace": "https://www.bloomberg.com/professional/insights/financial-services/the-a33-billion-shift-reshaping-australian-fixed-income-through-2032/",
+  "fecha": "2026-12-07T02:21:23+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "9b6c2e9c48d5ed",
+  "fuente_id": "wsj",
+  "titular": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews",
+  "fecha": "2026-12-07T02:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "f0fbdba9450092",
+  "fuente_id": "oms",
+  "titular": "WORLD HEALTH O RGA N IZA丁丨O N COK52JO ÜJ2CUTIV0 17a reunión ORGANISATION MONDIALE DE LA SANTE ii)B17/Min/l4 Rev.l 1 marzo",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRXo1RFBrOV8zQ3pYalFSc2JGV2tHTE40TjZUcDNhaTEyS0Z5OU1mY25OZE56TjFHUmVpSFJqMWkyQndBbEZRWFlfZ19la3IzdlZ0YVVyb3dRblY2VURJTlM4eXJmamdwRlpaMnlpalRYOUkwX0RQelFCNFFHQWtsSUJOTQ?oc=5",
+  "fecha": "2026-12-07T01:49:33+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "4f25ee08e07dcd",
+  "fuente_id": "telconews",
+  "titular": "Logitech says hybrid work here to stay after Victoria U-turn",
+  "bajada": "The Victorian U-turn has left hybrid work as a workplace issue for employers, rather than one to be settled by law, Logitech ANZ says.",
+  "enlace": "https://telconews.com.au/story/logitech-says-hybrid-work-here-to-stay-after-victoria-u-turn",
+  "fecha": "2026-12-07T01:42:39+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "15e165a93ac6c8",
+  "fuente_id": "cybersecurity-news",
+  "titular": "OpenSSH Dropped Ed25519 as Default Key and Upgraded to ECDSA P-384 Curve",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DazVNVk9wSjdDMldzZGcxbWt3bEtIY2Q2WUlqc3RuSHhwR2pOZy1qQkRrcW1uYUJsajJSN0lxbkVOdmo1VWVMc0NCZnVJbllLMzF2TFdZVEJnUklmcHV2dVpndWVkUk0weHFVTnM0SdIBdEFVX3lxTE5nNVdCQWpxV3JDRUN1eEljSFZ4cEtZd1I1ZW8zempMWlI5Z3gyb0VNM3NsVmZESkZrNndfRzZTbTNyLUVwOWVXTWdySzB5ZVpJakRwMjdmZzR4ajhQNGRoZlJ4YU1pRko3SXJnNDZkanZIbzcz?oc=5",
+  "fecha": "2026-12-07T01:41:37+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "0135115affe19d",
+  "fuente_id": "yahoo-finance",
+  "titular": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5",
+  "fecha": "2026-12-07T01:31:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "f79a4da3596f52",
+  "fuente_id": "bbc-mundo",
+  "titular": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
+  "bajada": "Liang Jie Cai, un chef de 42 años e inmigrante chino, viajaba en tren de regreso a casa después del trabajo cuando tres adolescentes lo atacaron en el metro.",
+  "enlace": "https://www.bbc.com/mundo/articles/cq4gnv9zrrzyo?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-12-07T01:19:43+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "24ef942e73140e",
+  "fuente_id": "datacentrenews",
+  "titular": "IonQ wins GBP £12.9 million UK quantum computer deal",
+  "bajada": "The Oxford-built system will be installed for researchers and public bodies, with the deal potentially paving the way for wider UK quantum spending beyond 2030.",
+  "enlace": "https://datacentrenews.uk/story/ionq-wins-gbp-12-9-million-uk-quantum-computer-deal",
+  "fecha": "2026-12-07T01:02:34+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "4716f625b510c1",
+  "fuente_id": "yahoo-finance",
+  "titular": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVI4S0dCTFJoQms4emYyZ3B4S1FaVUl0d2ExSnpkaHVvZ0ZJNC14VXRCNU5OQUl2YXdrSXZiakpKRjc5NENydzhRdVlXLUFJaGw3TTFOV3VsNEVwU2JWYnV2cEVPS3NSRVp5dHpmbU1SOURBRC11b3NGSG80RGgzN2dsX2QxdzZtMGFoRW84YkVCVzFF?oc=5",
+  "fecha": "2026-12-07T01:02:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "d68b4d493c06ba",
+  "fuente_id": "wsj",
+  "titular": "Waymo’s Robotaxi Rollout Is Losing Momentum",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-07T01:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "1fd0131258607f",
+  "fuente_id": "yahoo-finance",
+  "titular": "Bitcoin recovers to $47.6k after AI, encryption fears spark crypto crash",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2RFNC04bTVqdUtPMEpkcmh5dFF5dVJlR3IzZWI2dk1lV0o2XzV6T1kyWUNhY0xwZG1EQW12UjR2TlhSNkNYODFKeEt1anU3VGZsSjhHRTNFeHRySkdoSjE3clJ2OTBEREFHckdmQUg0amZtMlg3cUVMRlpQZEtlVTNiQUpQbUROYWg0OXBVUTdnVHRJU3l1MDh2RQ?oc=5",
+  "fecha": "2026-12-07T00:56:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "b3019b39b53e3b",
+  "fuente_id": "the-manufacturer",
+  "titular": "Skills - Page 364 of 376 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQk1MVGYxd19hNVUybWw1MEJxYW5Ja2RtYk1zN0hlV3FodW9HMG9ySTFHREp6QXQxXzhuN3JtdFhQdUtNb05JQ3NyUURPbTgtcF9fN3VpcmRLc1RkMzVlUzl0WEZoOW5KTkZvWE1TcGlmOUQ3WGVVOHRSOTQxVHl3VGRIZUVFc2QwNzIyTi14WUp4eUJObEVjMV9zMDVhSUJBaFhtWjVrc1NpTHkxZEx4ZDdwLWh1U2REYkFBNUFFbTVZbk95a25YN01YXzc3cFdFUTI0ckFnN3FFcU53Ny1WTmZuMm5hTFZpUXV0OUVraFEyRWZ5SkxOWXhTdmtQc0o3RmVZRDVuc29MMlF1Wk9mTFVlX1pSZzlWQXJva1NGOFRwV1E?oc=5",
+  "fecha": "2026-12-07T00:54:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "ea18f2514fa53f",
+  "fuente_id": "the-manufacturer",
+  "titular": "Daily Manufacturing News Digest – the industry stories you should be aware of today",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMVQtSGdaellVTXhpRVdUVUkyZ0FDUzNWZWd5SHA1bEZGYTF2b2lUWHg4X0Zhd1ZvUVUzRDZOMzFiWGllRl9wVE5QQjBmRXFUUjVrQXJ4aHZHd1JrRDNQbDF5S3QxMkxlekhxWi12VkszT2lUMkV1c013RlZGTGQwOUZvdWR2dWo2RFZVUV9MWFhRb043ZE9sMW5pYWlienlMRU43MjBSZjdBNXVwbmZhdlJFTTAwX3RGWnR3bmVjZmFpaG9tM0l5RUxn?oc=5",
+  "fecha": "2026-12-07T00:36:49+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "cf3483f1b090d8",
+  "fuente_id": "the-register",
+  "titular": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+  "bajada": "PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!",
+  "enlace": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+  "fecha": "2026-12-07T00:32:33+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "99c0e44be53c9e",
+  "fuente_id": "yahoo-finance",
+  "titular": "Amazon Could Scrap NYC Warehouse Plans Over Mamdani's Bill. Bill Ackman: 'This Would Be Bad'",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNHNGbFVQcGNQbHI2ZEtuQlhsckR6Z1NIUUIzXzZLbnZjeW5obm04cDhTS2M5QXkwd1lyT2txTlpBUUpXNDM4R2M2WTlDVmRFM3k1d2tPb3JTRWlLRFZ6ZzI0U2hLaXBVS0ZHZ3VpZ2FhSGRoUkprLWNnU0RKZlFhVURjbU42aGdFWGc0aVhlNk4tUlNEVG1uajdKc2pMZw?oc=5",
+  "fecha": "2026-12-07T00:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "e972b2e5fe4f8b",
+  "fuente_id": "the-manufacturer",
+  "titular": "Renishaw achieves Gold ‘Excellent Employer’ status for engineering apprenticeships",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTzh4Q1FkZFRXSER4TEhSTi0xYWZrT2hMOGJWSTZQaElGVHpGV2JJUklUam1ROVlwY2lPYzVDVm50RldSRVN3aWhBSnRzbGdQTnNfYVk0QVVudlhTdm11eTdtdzA5WTVSXzc5SlhyTWdVWnlvT1hxSnBGRHRBVmFGUFkydXkzb2hDQldHSjlvSUlaZ19VajhlbUFjTjNBb3VzWHJJT3VCaHQtWFlPVGRFSlJqdF9OVG8yWXM4Z1RNSQ?oc=5",
+  "fecha": "2026-12-07T00:23:09+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "88f9bf45b2abd1",
+  "fuente_id": "wsj",
+  "titular": "AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-07T00:01:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "4a6f255225551c",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] Automotive Industry News and Content List 2026 [Updated Daily] December 7, 2026",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ucHNLbzFkX3pFUnVJV0s5OGhmZHhMczV1QUVoVFhSQlBqYWZuRkUyUTZzV3ViZHdITWxrMGNhS0pnRm9kNElfOHU3V3ZiQ3hNcTNNclV4ci1rczI3dG9NS082eU5mT3F3MnEyOWRuY3FwQzdw?oc=5",
+  "fecha": "2026-12-07T00:00:01+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "b659e56d48440f",
+  "fuente_id": "wsj",
+  "titular": "A Wartime Middle East Is Learning the Limits of American Power",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/middle-east/a-wartime-middle-east-is-learning-the-limits-of-american-power-f9f4feb5?mod=rss_worldnews",
+  "fecha": "2026-12-07T00:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "7cd0617ac76574",
+  "fuente_id": "wsj",
+  "titular": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main",
+  "fecha": "2026-12-07T00:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "bc576e95ec0760",
+  "fuente_id": "abc-economia",
+  "titular": "Alivio, anticipo de euforia",
+  "bajada": "Llevo tiempo anticipando que un cambio de Gobierno sería algo muy bueno para la economía y los mercados. Hoy, viendo la sensación de alivio generalizada de los últimos días, estoy todavía más convencido .Si analizamos la secuencia de los últimos meses, hemos pasado de un nivel…",
+  "enlace": "https://www.abc.es/economia/jose-ramon-iturriaga-alivio-anticipo-euforia-20261207005622-nt.html",
+  "fecha": "2026-12-06T23:56:22+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "f961188f7ff895",
+  "fuente_id": "abc-economia",
+  "titular": "La nuclear cerrará el año de nuevo como la energía más estable del sistema",
+  "bajada": "El Gobierno saliente ha tenido una relación de amor-odio con la energía nuclear. En realidad, el Ejecutivo ha puesto la parte de confrontación y el sector atómico se ha limitado a aportar sobre el 20% de la generación eléctrica, siempre enchufada y sin dar problemas. Y…",
+  "enlace": "https://www.abc.es/economia/nuclear-cerrara-ano-nuevo-energia-estable-sistema-20261207005517-nt.html",
+  "fecha": "2026-12-06T23:55:17+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "e9be98f1625c14",
+  "fuente_id": "el-universal",
+  "titular": "Béisbol de Desarrollo: Emanuel Villa se vistió de poder con dos jonrones, pero Pelota Caliente celebró",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMDlJRDhFVnhUQVlwNExrckstTE9TMC1hQk9WSXFfYTZyTEs0QjlYck5zbXcwQmNWLUpRNzZxakpfVTVtRmVvQW9PSGZ4YUh4WnpZR0tRX1Bya3NTc0dxUC1FWUMxQlVTT3BBY0NhclJ0bkktX2lHZ2ZhdFJUcS1vNEQ2QWlMS0pNdGdpajNmb1dFRWFKaDJIZEI0dXVDYTZDMk1oT0RFS05rYWk0N1RtS1RaWTJ5SW5pMlVoNlhRb05UOVA5RlVhR3JNak9jakFCZHpZTHd1YzIxelN5OVVyODJrd1duMk0?oc=5",
+  "fecha": "2026-12-06T23:45:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "97a4af30e7a6b4",
+  "fuente_id": "abc-economia",
+  "titular": "Ayudas de hasta 45.000 euros para digitalizar tu Pyme: requisitos, plazos y qué servicios cubren",
+  "bajada": "Los pequeños negocios españoles, las Pymes , cuentan desde esta semana con una nueva vía de financiación pública para modernizar sus procesos productivos e incorporar innovación sin asumir todo el riesgo económico. El Ministerio de Industria y Turismo ha publicado en el Boletín…",
+  "enlace": "https://www.abc.es/economia/cuentas-corrientes/ayudas-45000-euros-digitalizar-pyme-requisitos-plazos-20261207004417-nt.html",
+  "fecha": "2026-12-06T23:44:17+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "e9e9f3eb060733",
+  "fuente_id": "abc-economia",
+  "titular": "Vuelta al trabajo tras una baja médica: las 7 cosas que tu empresa tiene totalmente prohibido hacerte",
+  "bajada": "Volver a fichar después de semanas o meses en casa por una baja médica suele traer consigo cierta incertidumbre. No es un caso aislado: las incapacidades temporales en España marcan máximos históricos con casi 9,9 millones de procesos iniciados en el último año según la…",
+  "enlace": "https://www.abc.es/economia/cuentas-corrientes/vuelta-trabajo-tras-baja-medica-empresa-totalmente-20261207004358-nt.html",
+  "fecha": "2026-12-06T23:43:58+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "71358b63e0f425",
+  "fuente_id": "abc-economia",
+  "titular": "Comprar casa sin pareja ya no es raro, pero sale caro: así te afecta la 'tasa single' si ganas el sueldo medio",
+  "bajada": "Emanciparse en solitario es una decisión cada vez más habitual entre quienes buscan construir su propio proyecto de vida sin esperar a encontrar pareja. Sin embargo, comprar una casa con un único sueldo tiene un peaje silencioso en el mercado inmobiliario actual. Es lo que se…",
+  "enlace": "https://www.abc.es/economia/cuentas-corrientes/comprar-casa-pareja-raro-sale-caro-afecta-20261207004331-nt.html",
+  "fecha": "2026-12-06T23:43:31+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "9076e2b843a39c",
+  "fuente_id": "yahoo-finance",
+  "titular": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmoyVERGYXpyOE5Wb1dkNEVQcXFjVkVWd1VuVmFKQWxSNlhGY0Q5Wk1CTUpzQWVQUTVPM3VZUWx3ZlV3dmlnOEphd0pUTUJFcnpIWVE4Ymhxc2hOY3c2MllMaUVXeUhVLWM0V3pITnpJZUZPTzhrYUhZcldqWmxaeXJWQTQ5TWlVY0wzeE9jcElGcmpGUUE2Nl8wRXc?oc=5",
+  "fecha": "2026-12-06T23:13:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "86eea372e5e3c2",
+  "fuente_id": "abc-economia",
+  "titular": "Los enjambres de drones se elevan hacia su futuro",
+  "bajada": "La evolución de la tecnología de los drones en España en el ámbito militar dinamiza su implantación en la industria civil. Este impulso afecta también a los llamados enjambres, aunque este es un concepto un tanto escurridizo. «En el ámbito militar, un enjambre no es un grupo de…",
+  "enlace": "https://www.abc.es/economia/enjambres-drones-elevan-futuro-20261207000801-nt.html",
+  "fecha": "2026-12-06T23:08:01+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "c2fdea2ed130b4",
+  "fuente_id": "beyond-fossil-fuels",
+  "titular": "Seven in ten across Europe want steel to break free from fossil fuels, new poll reveals ahead of EU carbon market vote",
+  "bajada": "European citizens want a strong, competitive steel industry that moves away from fossil fuels and think governments and industry should take responsibility for delivering that transition. The post Seven in ten across Europe want steel to break free from fossil fuels, new poll…",
+  "enlace": "https://beyondfossilfuels.org/2026/12/07/seven-in-ten-across-europe-want-steel-to-break-free-from-fossil-fuels-new-poll-reveals-ahead-of-eu-carbon-market-vote/",
+  "fecha": "2026-12-06T23:05:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "491d1d8c615fa2",
+  "fuente_id": "portafolio",
+  "titular": "¿Puede la IA romper la seguridad de internet? Diplomas falsos y novedades de Meta",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/tecnologia/puede-la-ia-romper-la-seguridad-de-internet-diplomas-falsos-y-novedades-de-meta-507842",
+  "fecha": "2026-12-06T23:04:05+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "0111449aa099e8",
+  "fuente_id": "yahoo-finance",
+  "titular": "Oil Steady After Two-Day Drop as Middle East Hostilities Persist",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGphVU9iQkoxQ3RKTWNtakZyS25EM05JenlURVhpZ0FLcDIxLUhvaE1fd3Vpb3BGZGhyQlhDM2pnV1RqcjVIMFprbkRTYjNTcEpzbDQyNlAweEpSazF2WkRoNlYwMi1wNFEtVFpiclpPWTBILWpoWE5QUjA2SjVMSEcxM1hRYms?oc=5",
+  "fecha": "2026-12-06T23:03:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "826350a45adb54",
+  "fuente_id": "abc-economia",
+  "titular": "La 'industria invisible' que se hace fuerte lejos de los grandes polos económicos",
+  "bajada": "No suelen acaparar titulares, pero detrás de ellas laten historias de esfuerzo y superación, con la mirada siempre enfocada hacia nuevos horizontes. Desde municipios alejados de los principales polos económicos, numerosas pymes industriales contribuyen a conservar vivo el tejido…",
+  "enlace": "https://www.abc.es/economia/industria-invisible-fuerte-lejos-grandes-polos-economicos-20261207000300-nt.html",
+  "fecha": "2026-12-06T23:03:01+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "4e779913a53b2c",
+  "fuente_id": "abc-economia",
+  "titular": "¿El fin de las matemáticas?",
+  "bajada": "El viernes 20 de noviembre, Levent Alpöge, matemático de Anthropic, anunciaba haber demostrado la hipótesis de Riemann generalizada con ayuda de Claude, en una prueba que una máquina verificó tras leer los diecisiete millones de líneas de código. Ese mismo día, Ravi Vakil…",
+  "enlace": "https://www.abc.es/economia/fin-matematicas-20261207000200-nt.html",
+  "fecha": "2026-12-06T23:02:01+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "8e744fc9743a24",
+  "fuente_id": "yahoo-finance",
+  "titular": "Meta looks to deepen AI hardware push",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONEFUQmRwblFyaFloeWFGTVkzTkpnUkY1UkxiUlIwYzB6ZWI1b3VWa2pHRHBtbml3alNyZzJ5SjJiUkJIa1Q2ZjR4MmY0ckZ1THhTcGl4SGx2YS1ZNG1LSXE2RUhUTWZEU2l2R0J2ek9yWGVpVjVLaTZZYWRCV0RoS2FaUWxQZHFMUmVxLTFnLTZlcWtsZFFxMw?oc=5",
+  "fecha": "2026-12-06T22:41:32+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "35ce40e8335ff4",
+  "fuente_id": "el-universal",
+  "titular": "Bolívar entra pisando fuerte en el Nacional Sub 8 de Béisbol en Chambacú",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeFhfcndReVlmLWRnUTljN3Y3anpIQUQyVG54VGJwd0xib1hDcFMxcF8zamh6SFUwU0xVdjRJZ1ozZUVZYkdtaWJ4SXRrT2FPUTFTb0VURnc3b0NJS1JmeFduVUZlb2U4dS0wQlh5cE1CY1hmem56eFFQbERGeEpULTRfUXUyTGx2dlZCQUR2ZUlyTEVoTjBJcmd1VmFENEpnS003aEhLMzAySXhLMkRWVkhXQUNXb1NkQmhad2tLVVBpdw?oc=5",
+  "fecha": "2026-12-06T22:36:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "845c0d96b0493f",
+  "fuente_id": "wsj",
+  "titular": "U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
+  "fecha": "2026-12-06T22:25:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "fa16d8ca286b90",
+  "fuente_id": "la-republica",
+  "titular": "El Bitcoin se estabiliza tras garantías recibidas sobre las amenazas al cifrado de IA",
+  "bajada": "La criptomoneda aún se encuentra 60% por debajo de su máximo histórico de alrededor de US$126.000, alcanzado en octubre de 2025",
+  "enlace": "https://www.larepublica.co/globoeconomia/el-bitcoin-se-estabiliza-tras-las-garantias-recibidas-sobre-las-amenazas-al-cifrado-mediante-ia-4541959",
+  "fecha": "2026-12-06T22:03:29+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "3b2a305425b9d2",
+  "fuente_id": "yahoo-finance",
+  "titular": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFRJUEdfQTNxSzZNYkpGVm5RZk82Znowa1BhVHlzUXdxaFR3VVB5bUJDSnFQWmNDNGNWRzR2UlhmODhld2lxOXQwVTRDbEJQZ1FpVk5HYUFoX1Q1eGVTbnJWTXZZVUpwbklrU3BfZUNzX05hZmsyOFBWa3lUZHQyT1UxcUVJZkpaX01QNGVzREF5UF9pTWVJeXRB?oc=5",
+  "fecha": "2026-12-06T22:00:29+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "015f4172354301",
+  "fuente_id": "the-manufacturer",
+  "titular": "Engineering - Page 141 of 143 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWW1aLXhfVTZFOTcwUThhQVlDdmZseHF5UDRwTk9ZMTN5QWsta1JMak9IeXJfVjgwaVJpeHFpZkwtNXYyTUszQXNEVFkyeGlSN0VCUWZWb2FVdG5aSEJtTTczQ0VvSnRrSkliQWVyRUdKVUFpQ0ppTkhKVEx4YzJjdWFnajZPTHU4bzZJQmxXYlVnc3Ntb3ZGNFJDZHVRNUF5YzZUZlZaN2tYWkFpanY5Wkcwc1J6OXl0cUFmQnktMVpYb0Nhd0d1UkRQcGJDMEdEaFFraURSX2JRVTg0UlNLRy1YRjJBVlVYVEVTblJHQmUtdXRsVmc0VlZUSHVkQkRfenB5aUdnSW5DUjVCenc0cEJROFVobjFJa3MwQnA5dlF2Mlh2LUNsS0hMcDE?oc=5",
+  "fecha": "2026-12-06T21:59:41+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "7e6dd98f875f24",
+  "fuente_id": "techcrunch",
+  "titular": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "bajada": "Anything is recommending that its app-building customers migrate to rival Replit.",
+  "enlace": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+  "fecha": "2026-12-06T21:42:49+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "8a15668d202801",
+  "fuente_id": "wsj",
+  "titular": "Opinion | A Race to the Bottom at the U.N.",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/a-race-to-the-bottom-at-the-u-n-a8e47163?mod=rss_worldnews",
+  "fecha": "2026-12-06T21:22:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "f3bbd5948a436c",
+  "fuente_id": "wsj",
+  "titular": "Opinion | The Trump Crypto Crash",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/donald-trump-crypto-world-liberty-financial-2c6b8d84?mod=rss_markets_main",
+  "fecha": "2026-12-06T21:16:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "3890dee9e13e91",
+  "fuente_id": "portafolio",
+  "titular": "Un aumento del salario mínimo del 10% exigiría a las empresas subir precios un 7,1% para mantener su rentabilidad",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/empleo/un-aumento-del-salario-minimo-del-10-exigiria-a-las-empresas-subir-precios-un-7-1-para-mantener-su-rentabilidad-507839",
+  "fecha": "2026-12-06T21:12:58+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "210578fc7aa3cb",
+  "fuente_id": "portafolio",
+  "titular": "Contraloría alerta por $520.000 millones en riesgo en obras de los Puntos de Abastecimiento Solidario",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/gobierno/contraloria-alerta-por-520-000-millones-en-riesgo-en-obras-de-los-puntos-de-abastecimiento-solidario-507840",
+  "fecha": "2026-12-06T21:11:48+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "57f715b73365de",
+  "fuente_id": "techcrunch",
+  "titular": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+  "bajada": "This was probably inevitable.",
+  "enlace": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "fecha": "2026-12-06T21:03:40+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "573b9d4657bb29",
+  "fuente_id": "portafolio",
+  "titular": "‘A Wall Street le ofreceremos una plataforma de activos energéticos de alta calidad’: Grupo Energía Bogotá",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/energia/a-wall-street-le-ofreceremos-una-plataforma-de-activos-energeticos-de-alta-calidad-grupo-energia-bogota-507838",
+  "fecha": "2026-12-06T20:57:28+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "032a567eb31b5c",
+  "fuente_id": "wsj",
+  "titular": "Israeli Opposition Agrees to Form Government That Will Oust Netanyahu",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews",
+  "fecha": "2026-12-06T20:42:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "018e477478ce57",
+  "fuente_id": "uicn",
+  "titular": "Autorité de la liste rouge des Lézard et tuatara de la CSE de l'UICN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdF9JMEtvOUNaNU4tQTJRYkNOdVRnR2otaDM2TUtxWHAwOGlDeUxvWHJEbFVZMHJueW05ZjVMNjNnVnlPM21WQnFOTG9aNzl0VmptVzVVMmd6SUZrdGhCNUxwNTBkUmR5UjgwS2YwbXY1Qk0tSFdTWlVQUlFNbmw0WEJNZ2YxTjJobzhOTVA5bFMxMFRMbUJoeFlRQTVBQUh2R1VVNktwaE1mQmp4TUdvS0xOQlREa2tRY2MyWHo3aTFKOEJXS1E?oc=5",
+  "fecha": "2026-12-06T20:33:30+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "2a38e38936a20d",
+  "fuente_id": "techcrunch",
+  "titular": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "bajada": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+  "enlace": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  "fecha": "2026-12-06T20:29:22+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "f8865f66089b64",
+  "fuente_id": "el-universal",
+  "titular": "A romper el maleficio naranja: Real Cartagena va por el ascenso",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnFxejNJaXp5NXBxVVcxMWszQzNVaU1KZ01SYU1CeHNaYjVuSTZoZmZrOFJTZHkyZE5oM21fX3h4SW80Zm1mTEFWQWViaUFRS0ZYMXk3M0FfcGRaQnVJM2xiaWMtOFhIRmtuX2lpZ0dDdmhJb1U2VkV2OElSR0FRNmdqaENpbDBrUXRlNGhUVVp4Z0FQeTVqQnNLT252a1c0Q3VaLV9tSDlGZjNseTltajhVWHg?oc=5",
+  "fecha": "2026-12-06T20:24:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "db868283d8216d",
+  "fuente_id": "bbc-mundo",
+  "titular": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
+  "bajada": "Gadi Eisenkot afirma contar con el respaldo para formar un nuevo gobierno israelí, que deberá ser sometido a votación en la Knéset antes de ser confirmado.",
+  "enlace": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-12-06T20:15:44+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "2e55034e22e671",
+  "fuente_id": "wsj",
+  "titular": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews",
+  "fecha": "2026-12-06T20:13:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "e2c4c0a76e1d12",
+  "fuente_id": "business-wire",
+  "titular": "Angel Studios to Distribute Jon Avnet’s ‘New York Minute,’ a Powerful Feature Film Inspired by the Extraordinary Events of September 11",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRGZoQzdEREFJc2hXTzJlMXhMR0Fza3h0enE0a3hKMVU1a19sTWtkeFJHOEpodk8wcXREYml1NzcxWDRpY2NRUi1wWERuY3I4X2p1TGF6TjZFSExBNTA1c3JEMmJfOVVPc1dic0Z5NndCWWg0Wm0yd0puZ3YteWF6TjNPd1pqd3FoVko2QXpOT1lrWmxQWDZLSnk3a1NPOHlWZlJNajVZSjhYU0E0b2Z0cHkyWUk4Um5ONlhlcWlobGd5VWZTOWFEVDVfcUFuNUFQUnZuazZkUUhIS1VsUGFja2J6UDlPRmllUjhHR2lBbzI4VFQ2RG5jYjJtYlg4LXNXbkF0Z2JSZW9MWjRKRXVialdOaDFBdTg?oc=5",
+  "fecha": "2026-12-06T20:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "809b0e5d6a8a5f",
+  "fuente_id": "wsj",
+  "titular": "Opinion | The Oracle Knew How to Pivot",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/the-oracle-knew-how-to-pivot-9d7a1b72?mod=rss_markets_main",
+  "fecha": "2026-12-06T19:59:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "32ce8a350356f4",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Germany Reverts to Appeasing Moscow",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/germany-reverts-to-appeasing-moscow-0abe74c8?mod=rss_worldnews",
+  "fecha": "2026-12-06T19:58:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "b306b64c5db8d3",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Congress Can Deliver Affordable Electricity",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/congress-can-deliver-affordable-electricity-c14d14c0?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-06T19:57:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "5031d22ef4f030",
+  "fuente_id": "oms",
+  "titular": "Untitled",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR0xoY21KeTNNWExoM3pnVGs5a0Z3a1ZQazBnZC1PMGdsQlFZalNfOEdnZ3dwNEVub1l3VmpfbkVESXY3MWxGNm5kMDVnSzlMUWxxYXNNVlBtSGNXUHB5dVl3dkRMWVNkaFFfWENWWlVLU09nTGNQRk43R2VWeHhZTVRqMA?oc=5",
+  "fecha": "2026-12-06T19:50:16+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "64855ec1c52ab9",
+  "fuente_id": "la-republica",
+  "titular": "Luz Stella Murgas destacó la participación de la Andi en la XIII Cumbre Empresarial",
+  "bajada": "La presidenta destacó la importancia del trabajo conjunto entre el sector público y privado para impulsar la inversión",
+  "enlace": "https://www.larepublica.co/economia/luz-stella-murgas-destaco-participacion-de-la-andi-en-la-xiii-cumbre-empresarial-4541975",
+  "fecha": "2026-12-06T19:44:41+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "5f45bc9070ce65",
+  "fuente_id": "yahoo-finance",
+  "titular": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEREbEV6N2w2Mm1ZYldqLU9jTzduNTlLSnpBNTlNV2taMUt1X3pFbzBWdUQ2eWl2MlVNV2s2bWpHdmROaFhqVGZSLTRIcUhQdzZvWnk3bEE4RkFFM2Y4eFlma25veWJ3aXZQZjdYUU01M05GM3pMOGVaTnFRS1MydE9ONzBIWmFQMGExNE9UV3dxVm5iOThuRDl3?oc=5",
+  "fecha": "2026-12-06T19:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "5f1938e60fea5a",
+  "fuente_id": "bbc-mundo",
+  "titular": "Un limoncello adulterado mató a mi hija y dos años después sigo luchando por obtener justicia",
+  "bajada": "El padre de Greta Otteson sigue buscando respuestas dos años después de que una bebida que contenía metanol envenenara a su hija y a su prometido.",
+  "enlace": "https://www.bbc.com/mundo/articles/crx27w4e29jdo?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-12-06T19:25:51+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "9064302ea21238",
+  "fuente_id": "el-universal",
+  "titular": "Duro golpe a McLaren en la Fórmula Uno: perdió podio tras penalización a Norris",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWG9jeUowY1R2YVNkYkxZaFNnUnpYZ0M5M0k1aUFOY0QxMlJDdzJRdVpMdGhfOEdFRmUxU2E4bjRpRkx4NmF6eHBnZ2d1LWppb1N6YTdnTWJKTTh3eWFweDhiclhIMUdnWjZmZmtrR1Z3UXVQcXdMcVpQZEhrUWVxdzExb0NYZGhheEFVT2hObkdUYWNYQjIwWjJ6ZzRuS05JcDlYYjduSlhxdDlDRFdtaUtEaXlLcG9uZzNxbHlKczJKMnFrcVB4amp3?oc=5",
+  "fecha": "2026-12-06T19:05:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "159b7c1cbca229",
+  "fuente_id": "la-republica",
+  "titular": "El Tribunal Supremo de Brasil allana el camino para reducir la condena de Jair Bolsonaro",
+  "bajada": "La decisión podría contribuir a reducir las tensiones con la derecha política brasileña, donde el expresidente conserva una influencia considerable",
+  "enlace": "https://www.larepublica.co/globoeconomia/el-tribunal-supremo-de-brasil-allana-el-camino-para-reducir-la-condena-de-jair-bolsonaro-4541955",
+  "fecha": "2026-12-06T19:03:06+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "0f5b7d8a2e3ba6",
+  "fuente_id": "yahoo-finance",
+  "titular": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWEdpTXV2UGM3dmRDNUZoQTVBUHU4TWRjU04xNW15ZkpOZ0pROWQtcmUtYV9hN2ZvWGVSdEluRzVDSmJNRVVSX0xFQnFSaUFhR2swWGNrd3dIcFRBM1NVMmtnc1pwVklUUENhQTl0amRFYnA3cXFmTDFRalJLVDJ3Y092SVFYYlQ3S2ZDR0JWeFR4bEs1TlJlS29pYzlpelZBS2NqeHpXWk5XNGN4V2JJRG5BNXEyaTJEMWNyR1oxM1FlM1lSZThvVDBRaXd1QQ?oc=5",
+  "fecha": "2026-12-06T19:01:39+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "1f1e634c598ba6",
   "fuente_id": "mongabay",
   "titular": "Polémicos megaproyectos en Perú, desplazados por la minería ilegal y registran una raya de San Blas en Guatemala| Lo más leído",
@@ -38,6 +838,16 @@
   "fecha": "2026-12-06T18:59:04+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "877f28be252cf3",
+  "fuente_id": "the-manufacturer",
+  "titular": "Skills - Page 370 of 376 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdEo5ejBWaUtKS0JYeWp3T0w5RTd6Q3JKeFl6NVM4UE1EbWhpR016em5WZDdONVU0X2xrSEY4bU9QMnkxUFBtUFd6T1M0ejhNTEh2c1dDcmRablJmZU1udEQ2V2hhTDJJR2xBZzlhejZ6X01xTkFYYzFuTGVfVHpGblNiSTNLd0k1blRycFVXUmNKM0RJcG9rRGVsX2VPRExGTzJvZS1mLWNGbVBJbEVhVmM0Qkl0ZTZlLVZxNkhodTdUdTdDdnZWMFR5cXJ4c2Z3S25kdXkyN2pYZ1FpdGRqTGJIeUdlc1E3YWtPd0U4b2Z6cnM5TGM0T3gyc2tPaFhOZldMTkw1U1ktWk1Oc1RPblNpSVM4Uk0tektFWk04Yjc?oc=5",
+  "fecha": "2026-12-06T18:53:58+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "cb6d329c3f7960",
@@ -250,6 +1060,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "bc4bb14aa482d9",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00dm5YQjQ2bXBqWjNLcU1CbEdzYm4wV2ZiWHVmYm9aZ296QjB3T3d3NmVPTTRBa0JSTldpN0pWSDhYT2dBU2QzcHhsSVFOMUFVdTVNWnF3OFJxX09pNnJZWDVn?oc=5",
+  "fecha": "2026-12-06T17:59:59+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "8d604d1c98375d",
   "fuente_id": "portafolio",
   "titular": "Certero golpe a trabajadores y micronegocios",
@@ -278,6 +1098,16 @@
   "fecha": "2026-12-06T17:52:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "a4af82ea75257a",
+  "fuente_id": "uicn",
+  "titular": "ZOO Dvur Kralove",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSG5oVE9oQkc5cmJfTXUtUEFud1UwemlwVEdqbXJoXzVIdE5Sb0l3QmNXZVhsTGNXclNrR3A5YUZzWWpaelhTZ0tYYmZtakJvVDBZZUd4aDVSckd4Ym9TUUNTZnhVWW5XaW1xb05rbWozSVNMMkpreHRoNlMwWVJQeDNB?oc=5",
+  "fecha": "2026-12-06T17:51:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "1c206d614a542a",
@@ -621,6 +1451,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "acf3c0bfe935b9",
+  "fuente_id": "the-manufacturer",
+  "titular": "Collaboration - Page 133 of 285 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNYV9zREtwS3d3d3lfNkRmNm81YU9pVS1Bd1lVU2RONkJQdUtlaC1xc0gwNnNvQ1BFYTdVVWM5dGs5dU9wVkdBNzVFSjNEWHNBR1Y1dWU2cW0yaFpGdVk5aTNrd3R0R0dSYUp4VENCcGI5S01hQTZPb05kc2RYTkhNTUlEcDMtdE9QSFhnRlNQTkwyWkFOcGsxRmQ1dXo3X0Vna18yc09QSzktZW9UWUpRWlEwQ3pOS2plZmU4S0NscUhldEhMbUw0OHlHYmJheGlocVZnaE1EdU9DV2hfNzgzMVhiNnFEUkk4aC0xeTBhYXZQZEdxS0dWS2VqY0R4d2I0ek53N3BoUzFtT2F5NkNDc1dQSlRLRlZtZmtUbmRVbzJRZ2ZLUGdEQ294STY?oc=5",
+  "fecha": "2026-12-06T16:30:44+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "eef03abcb06b60",
   "fuente_id": "wsj",
   "titular": "Opinion | Sweat Equity and Innovation Create Wealth",
@@ -639,6 +1479,16 @@
   "fecha": "2026-12-06T16:24:40+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "86b6da07cc5fac",
+  "fuente_id": "the-manufacturer",
+  "titular": "Skills - Page 351 of 376 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVHVpeVdjRE5rMjQ2VExzVDk1b0F2SGFXTGhOaDJKaXRqS1RZOHozU3VvLUkycFFEakFEMFlZMkxKRTZ2U0lYc0lic2p3VDZUZi0zMklKZGladDFXYkRKeGl4Zjk2dDFiOGFvMjN2MlJsOWJnTjREdHdqNzdvRkMzRl9fMjVLOFg4XzJfaXA3YU9rbkdmMXVZRTVtTTJsemRMSTFzb1NWX3NmWi1UNjNNRklYWGZrYjZBVF9VU1ExR1drUTMzRjVtbEhoR05qcVZPbEFOMkVsU0I2VUt6NDZSOVhKdHJyZkhNU0R4QnRrdGxaR00yV214ZDJKd3ZWalR5bmdZOHpfajBaby1pcDVxRVdnMG1QOHlocGNWZEVuR20?oc=5",
+  "fecha": "2026-12-06T16:24:31+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "ea5394095c5c02",
@@ -701,6 +1551,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "2d435ba9c2ac8c",
+  "fuente_id": "yahoo-finance",
+  "titular": "Harvard finds just 2.9% of Americans pay for AI, and the biggest providers keep fewer than half their subscribers a year",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVI3UmxIeF9zU2dxc20zdUZMTlVfQjdXa3oxckxmd1hzQ0RKWEhaSnFIMFhSMUoyMGNvX2hsTERBdzBHR0dqT1o0T3lQYzVickNVRGg5WU9DYkdBYk1yX1FZdFRtaWhhQl9kaURJNFN1cDc0ZWtpSHp0RmU4REJmRGtXeVRDLURXS0lHU1R2TQ?oc=5",
+  "fecha": "2026-12-06T16:12:27+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "c7eb8200f288d0",
   "fuente_id": "cnbc",
   "titular": "5 big things we're watching in the stock market in the week ahead",
@@ -751,6 +1611,36 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "698400f41cdd7c",
+  "fuente_id": "el-universal",
+  "titular": "Los cambios viales por el partido Real Cartagena vs. Envigado en el Jaime Morón",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEJ3ZVJoRDc5YXRNb25kVjlZMWRqZENRUEp4YTVpM1N2YjBMVzZaX0xBUUNiVFBJckoyMnBQZlo2WkRYbUN0aURmTjlFRzg2aHdUNENIaDF0QTROd0Nfakl6UWJpTkNXclB4MjZpWlJ0cEZnMUo5bjdOSjNPQThEbzRtVElDYnREalVKUUt4U09lVnlqY3dZWld6UElON1BJSGd3cWI2S0dScTN6aXFES2wySlpJUXA4VnNleHpra05HWE5TN3RrVkhkbw?oc=5",
+  "fecha": "2026-12-06T15:59:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "8b742eb47c7644",
+  "fuente_id": "yahoo-finance",
+  "titular": "Corning’s Next AI Opportunity Goes Beyond the Fiber Jim Cramer Likes",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNckg4TmdGQmdreE9KdURNeWQwdHJLbWtjV3UyS1Q5eDJoZGFXX3UxdndzRUJvMkJORWh4cm1oMjV6V1NKV2thYnpPZlBXTW80MkdIV0tkTnpsZWRDa0tCRXhyTFhjT00yYjZCR3FxNjJhek5jb1F3OEU5ZXpjX3dUV0hsNmFsMnYwZjBSUFlQLTdDZzJoSk1CbWRLQkY?oc=5",
+  "fecha": "2026-12-06T15:56:48+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "ad6558f9d12dd8",
+  "fuente_id": "yahoo-finance",
+  "titular": "NVIDIA’s Vera Rubin Rollout Puts Margins in Focus for Jim Cramer’s Stock Pick",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFIyNnRKTVg3RlhRM0lacGRSX1hDbkZjYktPbFFOOXdlSzJkZnVMek9NeEZZSHFiU284MDQwSFMzTURLa2p0a0FNZ2p2ZERsbkdlZDZaTWw5dmYwbUxCTDkwMEhRdDZNSXBvWVhjYkRVbnZzSjRGU1VMbFhtSVRTeEJMQ0d4enI3TVlMdjBoLV9aTzlQdExCUTJBdw?oc=5",
+  "fecha": "2026-12-06T15:56:36+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "8f652ffb63d4dd",
   "fuente_id": "el-universal",
   "titular": "Video: así fue la espectacular adelantada de Max Verstappen que le dio la victoria en Abu Dabi",
@@ -770,6 +1660,16 @@
   "fecha": "2026-12-06T15:48:43+00:00",
   "via": "portada",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "422603e98503f8",
+  "fuente_id": "the-manufacturer",
+  "titular": "News - Page 20 of 22 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBaTVyZS1qSXdDTUVTbGZrX3dVWnRaVjdwWkptM1VmNE1NZzJVLVVLSnp2eGl2dC03VG9xSUlWMWVvQ3ZEMVc5T3VtQkptdm1hc3NXRXZ0OWFIZVFNWlk2MVQtVzNQYVJ2LTRBVGlScmNPSzFFZ1VZZ0RWSlgwUQ?oc=5",
+  "fecha": "2026-12-06T15:45:44+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "25df4c13749c76",
@@ -792,6 +1692,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "d32de1700268fb",
+  "fuente_id": "uicn",
+  "titular": "Qendra Burimore e Mjedisit në Shqipëri",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2hvSFdwZzRPckdEeTNfcERfN0JLMWhxak5rMDMyRVg4LVJkVlNMcU9CUFJTRTJBSnBWRlVSYXdOcGhvbmIycmY1VF9aUmhtWFFQUkctT2szbE9CeVpfcHpTSU5UMkt2NG1TUXNBaER4bnc2UGxCU3p3T1B6TkVrMW1JQ0lVbTRydjU2NXhkRmR3TG5CbjQtT2wwQkpqMjA?oc=5",
+  "fecha": "2026-12-06T15:40:32+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "648edb840a6ed9",
   "fuente_id": "el-heraldo",
   "titular": "Primera condena en Colombia por el delito de acceso carnal a animales: un sujeto agredió a una canina",
@@ -812,6 +1722,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "4f0d9d1d403b10",
+  "fuente_id": "the-manufacturer",
+  "titular": "Sustainability - Page 77 of 83 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLTZ0RDRiV2NTMFJWVWVOeFhkRjdKeE1WZFJLdkx2cXl2UDcwT3dhc3ZweDhkQzNxOVc5ci1MX2Fmci1UazQydUcxc3hvU1BzUFhJbzZENV9qX0VzWFdueGFFcWowNnNfWm9Db3VwbkVLcVY5R1ZZY1B2aHc2azZ1aFFZbWM1b2JXMjdZWlFBVGU?oc=5",
+  "fecha": "2026-12-06T15:36:31+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "4a6677bcf8b900",
   "fuente_id": "portafolio",
   "titular": "Piedad Bonnett abrirá residencia literaria en Barcelona: este es el proyecto que desarrollará",
@@ -820,6 +1740,26 @@
   "fecha": "2026-12-06T15:25:27+00:00",
   "via": "portada",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "c3833bac26e1a8",
+  "fuente_id": "the-manufacturer",
+  "titular": "R&D - Page 138 of 271 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxQLUhyMDBTRHBBS2V1cWNyYzBwNnNjRTRPbkVMbk1ORVc2MXdlX19uM3hsUTJWZmRXOW9wS1lTZk5CWVdOZzR2dTlHSU9pR1RQOV9qVVRpM1NoY3FnVlR6a3h6UjFodWRxT1pBY2NBc25ZYXJXUC1RUFhhWGtHWVBXRGdBdkhEZTMxQ1Rac253ZklhSlVJSF9icy1yUDBGVTVKOHRIWUV4V2NhUHpWQ1UzWEFoaDJQMllzV1lTSTRIcnJnT3FUSGpVZWUwaGsxQXJ3cHhOV25OYkg2N0RJZklZUmg2TXlaY2ZsV191azZUN2paeDF1UURUVlotWkp0LVlSMzQwNDJobXFFb21qNlB4LVVsaXpmdWRNeGRRNUlR?oc=5",
+  "fecha": "2026-12-06T15:24:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "480e479187ffd2",
+  "fuente_id": "el-universal",
+  "titular": "Barcelona pierde otra ficha clave para lo que queda de 2026: lesiones se toman el equipo",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQkRBaV9ac3FfXzBSOUxqaVE2bzgta2lvZDlwZmlISTFPb3ZLV2s3ZjFsejl5bFhGelRVTTl1U0ZQLXFmU0pSNDFtc2VWYnpuYjZ2S2hEOHY0LUFXaGpKVjh0eUFMVF8wQXZyQVVFT0xtV2FJdGMxdlNQakVNUWhTbU9CeUhqZkM2c3lwRkI3VHkyOTRTdENkY0RkWjZXTjMtd2dKRE5rZUVNZWE1MlJ2RE5mbC1LS3dpYTRfNy1PcG50MDZQZW1Pc2RpRm15NVVqcGxLclNB?oc=5",
+  "fecha": "2026-12-06T15:24:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "a917a49dd06de0",
@@ -860,6 +1800,16 @@
   "fecha": "2026-12-06T15:10:53+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "2cc7fc68e786e5",
+  "fuente_id": "el-universal",
+  "titular": "Roberto Granger: la huella imborrable del hombre detrás del lente",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDNOUi1PeVJTVVI0WnZuaVBsdnBWSHlWR3I3NnpNekFoYWhDX3d0aXAyOVF0SjNrRy1NemNWZFNtMENBSFhkTUdQT1pQSDJpVDhmYl9KNFgtQ3daYnNrU1BwalhlSHRFNHpyYTdCQms4NThqVW45bnhoOXFwekt3SWtZUGtvdVNiQzdZTjFrMGNYTHZFODB3MzdoLU51enhtSTVYUGVtVnE5T3E3OVpNMmhsenV3WFVm?oc=5",
+  "fecha": "2026-12-06T15:08:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "ccc77fff46fda7",
@@ -932,6 +1882,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "f73498330e3ab8",
+  "fuente_id": "yahoo-finance",
+  "titular": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQXR4dFNTT3RNT25IV3hNQWVYUkpYR0dPVDRERzUycm1PY3Q2YkJFaDFXMEdLVTcwMzdWVk4xMXFEQmxtZ0Y1dlh5akpxSnNQZUIzOXhYZ05MejluVHYwbWcxRDFIb3FjMTBkeG1zVTdhTEk3Q0FlcnZxb0lPcmJrZGxNanFUSUR5SXBUSzZwby10YlViUi1KbERkOA?oc=5",
+  "fecha": "2026-12-06T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "89009255da0d7d",
   "fuente_id": "cnbc",
   "titular": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
@@ -960,6 +1920,36 @@
   "fecha": "2026-12-06T14:55:04+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "b8baf492ed13f4",
+  "fuente_id": "el-universal",
+  "titular": "Este es el pico y placa del lunes 7 de diciembre de 2026 en Cartagena",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYjNmMVp4Wm44RGFveElXZXVQWGtXd1pBM3lBems1X19WakxZVUN6cjBvc1d2UzVkaXE5b2dYOGFjbjdkanVtRGVwOVpaeHoyMGIzODlxTVVvTFZqM1daa0xlMTB2aENvMEhta3RJNDlnYUlDVU5WR2JUYk8xUHk4MlZPaVR1T1BqX3FFWTdFVHZnRXNXcEdDN1ZzYTlkX3hNYVJ1ZHdtMHBmSzZGc3BTSzM3cnppVF9TdzdZcXd1NA?oc=5",
+  "fecha": "2026-12-06T14:54:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "8f58d7b0e440dd",
+  "fuente_id": "yahoo-finance",
+  "titular": "Blanche says US is investigating Nvidia 'because of who they are'",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMmFBOUl2YzlDVkVTY1dzVDZ0dzA4TUdyNjlIWmxFdmUxZElIQWd3WXd0eV9laEE1SU5iWkhvTnFSNm1oNzlnNkgwRTRnMDRCcjV3Nk1CV0xLcExidG0zbTJGZjNGbnJ0NC1Nc2FMTmtmNTlpM2k4MDhOel9ZWlNySTNiNkk2MHlSTko1QXFaYVpqVFJ6eDJBRmtvVGdHdw?oc=5",
+  "fecha": "2026-12-06T14:48:19+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "89cebfade6fb4c",
+  "fuente_id": "yahoo-finance",
+  "titular": "Bloomberg’s Mark Gurman Says Apple Is a Year Behind on AI Agents",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemhzdHp1V3JxLVVmbWZjb2tTQkdEVzgzXzBRVEF5REVBX1VEbTBIOFZDd3pScTIwTGduM0dLS1B6eGpoNlhnNXVySnNJQnBPSHJJU3p6akg1aUFWdjFQS0UydXgtZ2J6aEFMNVpnYTBYaG5VSjFBcHg4X0VyZ0NUS2JhMmtlMmhWb3VmWmpMX01GbG1SWG9uLWRwdG8?oc=5",
+  "fecha": "2026-12-06T14:47:39+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "f01a7fd4f649a0",
@@ -1093,6 +2083,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "7703d365f45bdd",
+  "fuente_id": "yahoo-finance",
+  "titular": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWtlb0lvTlA0aE5tTUNYLVJUdzlESzVTZmdzQktVOEZobTBXVm9lMmlDdVJSZWRXUkNZcVIyUUdtVHdzQ0xOcE53NkFsUzNyMGluT3hLcDZObUhMd2ItakowTVVOazU1N1ZmZUVVekNIZ190b3B0ZW9QY1ZZTFpYX1dTS3kzUU1PcU1RSFBWQWlveDRqLTh3a3ZFeTQ3Qmd5U2lPTA?oc=5",
+  "fecha": "2026-12-06T14:24:08+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "5f9b9f8823bc92",
   "fuente_id": "el-heraldo",
   "titular": "Más felices, más productivos",
@@ -1121,6 +2121,36 @@
   "fecha": "2026-12-06T14:19:33+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "60531560f9d371",
+  "fuente_id": "the-manufacturer",
+  "titular": "Jobs - Page 259 of 266 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcHVOelotTmFZZm1JcjRaUHVEQjVsbGxHVDIyZlJkOFE2eURqY25OemtTVVFQUGpOSDRqUGUwRHNRYlZqQThBWnAxdV95SGMyYWZ2b3dzYTdaM1NEX1VuREhSZlJsall0N3ktMElCOUlPcXhSU25sMlhSYTRQczBYdnRVYjBKT3pKZmE3NktBTFk4UW9iUGh6dXJHbjFVT2VYYTZfdU0tTUMyQUl6alBhRkVyUXhRbjlSaTBtY0w1U1ZQWWd5a1VkSXVORnRVUnlLUmwxOVhpbGI5WHpaTndXcjdaaGoxNTBlX0lpeFBpalVBWkVlQnQxSmxQYUZ3MjRib01DeXhMUGRtSGVhNHUzNGNwNnJvVFFMT2ZoRkgtTzU?oc=5",
+  "fecha": "2026-12-06T14:15:58+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "330ad8941f9b03",
+  "fuente_id": "the-manufacturer",
+  "titular": "Innovation - Page 83 of 159 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOZExVSlNaYUFQNzNjS2xiVUdLUUhwb0ptTER0YndKQVZBYkd6ZENiNk5yel9mc2I5UHlzOEtNckl5UG14a3RUVVVQS3UteWNxVHMzZW9ZTkdDOWljNVRuemsxcW5MZVVVQTlMM0doQXM5akVuZk9wNTJUOEE2dGltdlVyT3FSb2MwYldTOVpmMXBvOWVCVWRRWXZkOFU4UFNQSTAxNzBpZEZsTEZDUDB0QWI0MjJReDVUemVIVUliMnQ3dXh0SWtCb2JNc1pwZ2J4NmhwOTVsVFE2bnJFYjBHSXpfMHJjZmo0RzNOMGIxUmFxUUVKMGs3cEJMTUE4MHpGTDVlQWI1bE5hTDdjTW94WVVWYVVaT0cwNXlYTERVMkJyTlNiUnVodjB3?oc=5",
+  "fecha": "2026-12-06T14:15:12+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "80144e31904214",
+  "fuente_id": "the-manufacturer",
+  "titular": "Leadership - Page 31 of 408 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQR3htdlRCZG1hQjdtVEVBNzFfQ2s5THJaNE11TldodUVvZEd6N3A3OGo4TVhYVS1vY1NIc2wtUm9NRW1hZFZoYnpPSFdLNWxRZTN3b21DMmV6bVBCbmpUWTlKWGRIWGdqTjZyMHFXd1RXZE1YQ2FxRjZNTHRNWnJwTWhuMmZXYmVWMUcxMHhaekxQbEl6THp4SFRZcFdVVGIza1ZfMC1Kam4tTnM1aFFDSDBOVElkQVlMakZZMTJNNTFQcEg0eVlKMHdTY3ZXSjFPQVdZbnBIYzRReFZTdmlCTE1QRGtCRXN1dEs4ZllhaTBsMDN4NGNwRmEtWmhfaHc4VUdNdHpLcjFnaGppeWQ3T2tfZEVfVF9xeTRQWVoxMWhnMm1ZNTlGQ2dB?oc=5",
+  "fecha": "2026-12-06T14:10:45+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "ce463cf9f512f6",
@@ -1293,6 +2323,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "d6810b3f348146",
+  "fuente_id": "the-manufacturer",
+  "titular": "Engineering - Page 59 of 143 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPb3NsZ0Z2UkltWDJXT0NaM2YxS2hvYXlVWHo4Y3FiSlJiSHJtQXVKcVlKTHctNXJkRlBoWlh1UXZHRFRWbnVhU2Z3UFptdmlXajhUQkpKbnRHSkt3cGpzTDlmV0xkdU1YckVTVUZFQzdVMXpHVUJXTnM1SWZvdGl5cXlySFV3VlRMN2pVMFBhVC13SlJlUnhJVEs4c0l4R2RmT0xBNnlrSnk4TWNhZUtWcEo1UHZLbnYyTENlbkNyR3pNbmM2S0xsdkw3dXgtZlNRQkxhR0xnZkxFSW1XOU5oVmtGUDJpMU82alVvc3RKZjNhbjcxYmZQazZwdXlVeWdFVGdISVZnd2xQdDRaVVFIV1FTTTBmSjItc1htX1dYTDlFNE5NUmg2bklB?oc=5",
+  "fecha": "2026-12-06T13:48:30+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "78f969f5e1e267",
   "fuente_id": "yahoo-finance",
   "titular": "Billionaire Ron Baron’s Baron Capital Has 36.6% of Its $59.8 Billion Stock Portfolio in One Stock, SpaceX",
@@ -1311,6 +2351,16 @@
   "fecha": "2026-12-06T13:45:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "473318db1a8ad8",
+  "fuente_id": "yahoo-finance",
+  "titular": "'Never bet against America': Warren Buffett bought his first stock with the Dow at 99, then bet billions on the US in the 2008 panic",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONGJYWVhSQmFDMFFOZHBGcDd5QlJ3SjVEZ2JoYVVlakNJWGJTRWJtbDRTdU9qTHpfeHNlSnRvYnVtbXZ6MS1ncy0wUUlkamYyZVM5eFJJZGJlMDZWNVpTZWJPbzB6aFpURTFLRDNwcGFfa0ZqQ2d2ckRiYUlfZlRBQm1Nak5vTVJKLVBMc2xPYzF2dERRVkt5ZXItNDhUMVNBTFF1TngyOWZDblpmMHloeGozaDZwSjJHU3c2VVlYREsxMmtNU2M1QVJHWEhfU3huQl9nMjBWaXc3RmlQVUVBck83UXNFZGE2aXFoaUxueWdWRURZdldhcG5wdGcyWDhwRnN3dzUxSC1RcnhPdG5sX0FRNA?oc=5",
+  "fecha": "2026-12-06T13:44:30+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "0e3c3ac9cc8d7a",
@@ -1333,6 +2383,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "043ca3cc3c5e8c",
+  "fuente_id": "el-universal",
+  "titular": "Video: en persecución caen hombres que robaron joyas a mujer frente a centro comercial en Ternera",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaGZXRUh4cG5lTzlINWZqUHVZTkdhN3NhdUNVNUVab2RqOWR3QjBJX1ZpS1YxbzZ6R1NzcUlfYVkyN3h6b1Jzb0hTN2gtTEUzWGZMR1RNTF9sMk9ZeFJjVzd0SmMyODNxSzBQMHp6MjJjOFc0RzUydC02a19NLWxhV1h6T0Z4TllFMnkzcVp4R1BfZ0l0YjByaTBiak90cnAxUXhrNGRGQUNzYjEzOUFUdUd4STZ1ZWE2anNJSTB3REtSQmt3bW1FZEprdzBFeFFMT2dMMVNvOWgzZjhrdFkzRA?oc=5",
+  "fecha": "2026-12-06T13:25:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "d1941a30e391ee",
   "fuente_id": "el-heraldo",
   "titular": "De la Espriella presenta balance de operativos contra grupos armados en las últimas 24 horas: 22 capturas y 250 kilos de cocaína incautados",
@@ -1351,6 +2411,16 @@
   "fecha": "2026-12-06T13:15:01+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "18ff2479f94f39",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Hackers Use AI to Breach DoorDash and Steal Users' Home Addresses and Phone Numbers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTTklEdDZ3Xzg5TllqR2FHamRic1ZEXzFVM0dZWnpUSG9jMEJ5Tk9Va1o0VUZHaTBTV0pmVFB2VmZTTU9sYV9zbVRNV05RdFZiWS1RUDZ3Zm9mVEExMmhtZTFWYjU4SmQ1MW5TN1B0VEx0Z9IBd0FVX3lxTE5TbWZTSUtObGVwb3c3QnBUTHhSaHNzbHZhaGRfOEhzV29CX21IZk1ZQWJLMzRtU1NvOWkxOVpabnBKcllCZ1czLUNidXROZ3o1Y283bU40OGhDRnlRclRTaHU5M01Fb2RxWTV3WUZFZ3FKaUNoQmR3?oc=5",
+  "fecha": "2026-12-06T13:01:33+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "b6788d22faeef1",
@@ -1413,6 +2483,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "db2b57906a5384",
+  "fuente_id": "the-manufacturer",
+  "titular": "Sponsor News - Page 54 of 59 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOTk9zSDZFNi1Nb19FQWlaaXY5eTE3Z3hSbE5xdEFQYnRSTjdEMXJLTjNPZjlGRVI1WFdDSU5OaDIyYXBWSjQzbDd4dWNCRmRLN2tHb1ZFRTdya1lFOF84Mmc2TGpPMDJ4QW92S1R1YkFqd2xUQVNaSktLQUNxSDEtVDdvNE51cng0T250VkZDeGlpSEdLMWN0SzUyVXAwNWdzcHoxVDNrUFEwaXEzR3JoWHVKWnBXY1hyZzFMcGVBT1p5aHQwemJWc3B2elI4UkhMbkgydUJfUTFKb3JlbXBkdm8tdmhNRXNTd0ZTV0RIYUdRUXpTcnhydWFaQXRVRkVLQWdTSTdKUmU1WnBYVHdkcm51cFM2LWRtczdaTXVwbF9fY2JUNzhyRThQLXB0Yl9W?oc=5",
+  "fecha": "2026-12-06T12:37:09+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "474cc192e65d1a",
   "fuente_id": "el-heraldo",
   "titular": "El papa reclama el fin de la guerra en Ucrania y pide garantizar la protección de civiles",
@@ -1451,6 +2531,16 @@
   "fecha": "2026-12-06T12:00:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "51f813890a1830",
+  "fuente_id": "onu",
+  "titular": "Cada gota cuenta: Por qué el mundo se reúne para hablar del agua",
+  "bajada": "Líderes, expertos y ONG se reunirán del 8 al 10 de diciembre en Abu Dabi, en la tercera Conferencia del Agua de la ONU, coorganizada con Senegal. La urgencia es real: 2100 millones de personas carecen de agua potable segura, 3400 millones carecen de saneamiento.",
+  "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542234",
+  "fecha": "2026-12-06T12:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "355ebc8da040d7",
@@ -1523,6 +2613,26 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "19de81765a1da8",
+  "fuente_id": "the-manufacturer",
+  "titular": "Innovation - Page 212 of 242 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1seW8wR1MtOW5xOFNkVmQ2ZE4zZl80bjNqTmhaQTNHaE1tdlpONTZYVFVYUF80RmNfbDVYc3hoRUdJZVF5OUgxTmJ5X2NhY1RhdWt2YktwLTljVWNocHFsMUxhNlVtNDg?oc=5",
+  "fecha": "2026-12-06T11:27:55+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "9e7f64605ab474",
+  "fuente_id": "yahoo-finance",
+  "titular": "Major central bank chief issues rare warning to US investors: Your retirement stands to be ‘corrected’",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmR3U0h0UlZTSmtnRVJmSEd3VWJxZGVLdGN1M0RDUW1GT0FpczI4ZzlqSkNWd3BWaU5NZjFvMzRJQ0NudklvM1pJejVFZ3hZdXdWRDJTdnZQVnNxVWNmRm1hd2k3N3dEb2J3bHJJamVOZUVndGlJSE1GaUxrUkZqRGZodWNaeHFncTRvcXhOQ083WVNSczhydVgtaXI?oc=5",
+  "fecha": "2026-12-06T11:15:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "a6bed6794fc2d5",
   "fuente_id": "el-universal",
   "titular": "DIVERTIMENTOS CARTAGENEROS # 102",
@@ -1553,6 +2663,27 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "ec84fb3863db3b",
+  "fuente_id": "el-universal",
+  "titular": "Cinco estadios que dan alegría y esperanza al béisbol y sóftbol",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/bolivar-esta-en-ti/2026/12/06/cinco-estadios-que-dan-alegria-y-esperanza-al-beisbol-y-softbol/",
+  "fecha": "2026-12-06T11:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNHJnM1g5SUhYQUhpZGpNcDNMY3RtcTJwOTQ5RklJU0otclB2NFJFV1FwVF9tWU56LWgzQnpPRUphUkVDcUNaSkZaU09LS3NSRmgxRHZVT2ZZcHZpMXJNRzFHTV9jTE41XzkyV0haRTUtMmh5MjZ6MDhmeGdEUE13S05fNXd0cmRacWdrUTlLS0Z6alhEN1ZGS2p2bk9PeG01N0duWmJlTEk1TWRIamVKVS0wTW9KRnhKVUVjQjZCcmk3Z28?oc=5"
+ },
+ {
+  "id": "cbdd9028e298a2",
+  "fuente_id": "yahoo-finance",
+  "titular": "Mortgage and refinance interest rates today, Sunday, December 6, 2026: Purchase and refinance rates up significantly from last week",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOaVNpckJ6TzNCa2dnY2x1STYySXNsV3QyYzhCb0dGTzR5ZWdLdGFTUEdENVpielNwN2cxTFloOHU2LW14Szl2V09JVGVYbUpOZm9SUmpDQW1IaU8tTjR0a2JVbmd0OVZhdkU5bWwwdnBxempPMmZTNi1CN1UxNTBXZTd5dm5vcXVlT2o2aWFXclJ6N2FIblh1aGFfMk1od3pzZzE5UV90dFJyTER4R0NYemlEdUl0QlQ2bVBMRS1MRG5EeS1hUV94NU9hVGdXS0NxWnJxQ3VvSTN5TkNad3liUWJKV3VvMUxMSnk2ZXpHdEp5ZWw3RXNPSVk2T09YLURVa3hEQVBTNUNtdDBUWm53WmtxN0c5cWZDeTQxVUk5SV9wOTI3akozZ1dXSQ?oc=5",
+  "fecha": "2026-12-06T11:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "16b0e34720c2c9",
   "fuente_id": "forbes",
   "titular": "Would Trump’s 10% Credit Card Cap Make Americans Better Off?",
@@ -1571,6 +2702,16 @@
   "fecha": "2026-12-06T10:55:27+00:00",
   "via": "rss",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "d92ed5e8e80b3f",
+  "fuente_id": "the-manufacturer",
+  "titular": "Jobs - Page 249 of 267 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQb2NheHhTYXVXakNDd2doaTAtWFhaNEczaFVuUjVZS3Jjc1JfNnFsdG9TcTRIbWtxQVdCUlBXakt1M1dLNVhJYmpMc2lxdmhBTExzU1Jfck5ZUVNZUmFrOWNXQ0o0TFBRM2d5U1MzNTJHZFQtQ2R4MzZfODRwYXc2TzNrNW5LSnZBMW5yNVhHTUNlM1RRV1NvblFtSXptMjgxMVkzVE91VHJFZ3U5V1g3UTBoZVRmRmFmZ3VQOUxIUEx4NW5GLTk5cjJEbzhickxJcTN0cDFWbnY3SURKOVh3Q1RCTldybHBXLUswQmxGX3IyX3RnOGUtdjR6YXlRc1RJcWRBa2JlQm9YaUxrcENuY1hMMjJHWl9sbWdxcXNxazE?oc=5",
+  "fecha": "2026-12-06T10:33:13+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "7361edad905d42",
@@ -1731,6 +2872,46 @@
   "fecha": "2026-12-06T07:40:31+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-06T19:00:26+00:00"
+ },
+ {
+  "id": "d3f36e62c94a7b",
+  "fuente_id": "the-manufacturer",
+  "titular": "North American news - Page 27 of 34 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE50VlFxS21ybUJpcEZJUWl0TUcySnhkcXFFakNQUmhveXptd3k5dDc5TThMNnZFbjl3TUthOTNScW1ZWTJrb094Vk1TUzJaZzJJelpXU29EM3NWS1ByUG0xeDIxaTB4THJWXzFrMVc5N1NCZw?oc=5",
+  "fecha": "2026-12-06T06:54:55+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "796d19e0a31af0",
+  "fuente_id": "oms",
+  "titular": "WHA22.1 Sueldos y subsidios : Puestos sin clasificar La 22a Asamblea Mundial de la Salud, Enterada de las recomendaciones del Co",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaVpreVE2WWFRQUdtUDd2WEk5SnRtVExhRjdsZWVMRVAwdUQ4QVpacldOSGxIbjFsbmpqSEFHMWpFUVVKRUtZUGRZQ3JGRENlSmpCWjBNdGQxcVNxZXdod0JEYVNpWkZ0S1hfSGZ2X2VZNDh0OTFtZFh5VDd4eWNJcnlCZw?oc=5",
+  "fecha": "2026-12-06T06:54:10+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "db5d3583125b5a",
+  "fuente_id": "cybersecurity-news",
+  "titular": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OVTNYUzZtYktNZkx6MmRtN0FwbVBpSWp4NkpzNnZWdVNsQ1lLZ1ZNVUdMV2gxS0txTEN2T3dpOXdNQk9ITkktQWZTaE1JZmJnclBxUUV4T3pDTTJxZjl6R1lLV05ZWFlBcThoLThvQU0tZ19QUUZQX9IBfkFVX3lxTE1zTjNzLUtyU2ZlT252VjhYYkFKMnE2dkNqTUtCcDZJR0t1OUpuMEM1SE1xWjV3YlFVMXpyZHBQS0ROblV2TVR5UTctNkpfTkl0d2xDbUY2VFFCbDdibEQ0SjVTZVh4YkhSLXNjVWpCLXVrN3gtd1J1VlhvRUxqUQ?oc=5",
+  "fecha": "2026-12-06T06:53:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
+  "id": "f02f006cb035c4",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0bHZwM0NUbVh4VG9TQWU3ZTFrUVVncFRFaGo0T3B3Z3Nwc2F2eGgyZ1VZT0Y2UV9qWGs1THRkci1mVS04TEFNUEE5UGF3ZW1XRlJNbDgtTEdreEpVbXJ4ZldQQnp1Z9IBa0FVX3lxTE9EcFRnd20zc250WnBMZlpmMVZzQkFfUEVxRkxuZ2VFVHdYSFNTaUJJWUhsLUdIdEd2VUpWSFMzSTR1aGsweVRyMVprdERhank2Z19tS182QlJXaHNnWTFxQXZxUkZPUmxwMmU0?oc=5",
+  "fecha": "2026-12-06T06:30:04+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
  },
  {
   "id": "8b81ae338861ab",
