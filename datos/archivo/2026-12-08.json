@@ -60,6 +60,16 @@
   "primera_vista": "2026-12-11T04:04:51+00:00"
  },
  {
+  "id": "4e6048a864c68c",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSeks1bDVhYjJNd3Fia2l3c05wUk1yTVZOU1F1OGd3TkxxejdKYVRmR2h4OXMxakhhbmpHbzJreG5rd2NLY1BwYXdsYzg4RXZVRlNWOXlJX29zN09kMk9IUm9zUDBNbGliQm0w0gFwQVVfeXFMTVROS2NMZUIyVFhqMlJOM1VJN1pPQWh0Qzl3M0hEazZBd05jeUJ4RDZIT1daTHJma0RvWllQc2pkaVg3bnNLblJick9iQ2g0cHMzcmpncnZ5U0xZOU0wMXZiS0lhNEJqRlp2Rmphd29TNA?oc=5",
+  "fecha": "2026-12-09T03:52:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "f49bfd73615232",
   "fuente_id": "uicn",
   "titular": "- International Union for Conservation of Nature | IUCN",
@@ -129,6 +139,16 @@
   "fecha": "2026-12-09T03:21:09+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "1a202be5b2ae49",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EVmxlUXFsQkx1Sk12dTNJYkluUHM1YmY5TmcyX2dGZ0p4cnE5bTA4cUNGeEJMUURxNzVnSmdmTG45bVQ5Z1FFLWlnbHJiS0hVWFRZcWhzOVdUYl9JQ09tLWYtSdIBaEFVX3lxTE8xSUY1Nm9ULWhBaGR1WE9hWDFUSTFBMlV2SG5RMlE2Q3V3ZWpEWWg3TTZDYnRKV3pZUFNQVkNzcG5JbDNmSHA3WnByQXZtdU04RVlFdVVUdmJTMmxiRFk4eHNncWNRV3hu?oc=5",
+  "fecha": "2026-12-09T03:07:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "c4d333f4804449",
@@ -430,6 +450,16 @@
   "fecha": "2026-12-08T23:32:16+00:00",
   "via": "rss",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "68cf0ed66e64ce",
+  "fuente_id": "business-wire",
+  "titular": "Cleerly Sues Heartflow For False Advertising and Anticompetitive Conduct",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDQtYkZNTnp3SVplOEVWT3N1dm9ZRk50cXNjUDRPcFFjeUZub3lXblhXTEpfd0t6RDluMW9lWmJIUUxoR25QNGFqcW5OWXFRYmpHSVVWRk0yLVBtb2hRazRrNUY1eS1Hc3NWOGhrei1uTDQ2ak9PN0t6RExfenNIU2N2Q2Y1OHhZUWl1SDI5RmkyWG9rNXp1Nk1lRXdGYUpibHBkUXZfVUFMbGllTzhIbm9KYVo3VUY5Ynh2b1FUMmdEdzRwcjFRZQ?oc=5",
+  "fecha": "2026-12-08T23:26:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "98306532a8e8d2",
@@ -960,6 +990,16 @@
   "fecha": "2026-12-08T21:19:56+00:00",
   "via": "rss",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "5f32b7eddca52a",
+  "fuente_id": "business-wire",
+  "titular": "Bristol Myers Squibb Announces Dividend Increase",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjVlWnNEVlo3cERHamVhV0lwOUNtZG0wNW5URnhWUDBEbW5TLWpfdWpjb0lERXl6Yi1JMEI0d3dxOFBwSGVzZ1A4bURJbW1FdWtTQW50X29OS2VnWlFLWC10NktOV0NvZEZERGtTNHhEMzJtb0czTDEydVBqODlWV05nU2U2UEViaE5HV2RnZU5iaHVybk5BOTI3THpsNklhc2ZQYzIzcjQ?oc=5",
+  "fecha": "2026-12-08T21:16:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "27b0280e4d8eaf",
@@ -2096,6 +2136,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "794ba7cdb28b79",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2 Zero-Days",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54VXJrdGN6U1lDWG9GTDhlLTlZM0IwOHhTdGlOUjFFVnUyeTlzb2ZpbTYwR05ncGFXbkphZEJyX2Q3TXhvYUlKd19uOWlnbkswYUZvaHN3OWNvdWdwUzNQSzZodjlfUnBrYnQxa2tFVHh1MDdVZ2tj0gF8QVVfeXFMUDk2MHpLNWlaZTZTd1Y1cVhWM3VmMnFsVmM4Tmc0aFNENGNRdkVBU1JYNVNZQnRwNGhXeDFZVzl3Zm9LTmp5dV9MUWlhNV9Vazh3b1BFUHlPbHJwRHIzNEVpY2NkdXczRU14bVpQcms1TTl2MHpkQnZzUExGcg?oc=5",
+  "fecha": "2026-12-08T18:27:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "29cdb4123ef4d5",
   "fuente_id": "unite-ai",
   "titular": "Brex to Acquire Logic to Build Auditable AI Agents for Finance",
@@ -2144,6 +2194,16 @@
   "fecha": "2026-12-08T18:23:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "b4cf74be70bdec",
+  "fuente_id": "business-wire",
+  "titular": "Aga Khan Museum Receives Gift of 52 Neo-Miniature Works Highlighting Pakistan’s Artistic Legacy",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ19KTjZBVHpjREdwV0U0Q0FmX3NYX29pTDJNVHhQb09YaXdINnJBcS1zeWYyZHZQTmFGb2pPcWlaY1l2X2U0akZMbVpyWkVSbURRRXVHOTd6azcwb1VLcWZVaUJ3dEZVTUJxS3Back1nZmE2d3pYa05CUEZsbkd0OUkxSE1paWpGazlRTXM5Vk54eWJldWNRQVd4R3V5dVFjYmdTdUVjTTRFdE85Z2NBaXlMb1IwOEtyZndQUU1Mc3RFQVJ6Qm1sUVhwU21wQ25kaUstNkdfVGhFOUt6RlJtc1JCSGI3Zw?oc=5",
+  "fecha": "2026-12-08T18:22:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "b6991894b8c091",
@@ -2214,6 +2274,16 @@
   "fecha": "2026-12-08T18:08:24+00:00",
   "via": "rss",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "114e2639982215",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Anthropic Restricts Claude AI From Developing Attacks on Encryption Protecting Online Banking and Email",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRX1NMOEc3TWdkUUR5MjF3TnJZUmJpNkpLNVpsZnNFQkQ1ZDVrWnBqcXByMzhnbHNkcGItU2xzbmtJZ2xZSUIzVVdEVGJGVWo4Skpxdjl6X3pJYU1lWXNRNnFMMUpJR1NsLXk0QUx30gFzQVVfeXFMTzdNVGE5TWFYUklzZXlZNS0ybk9oZWhKY1hjRTR1RUhWZmlUUTE3QnJOQ0ltVU44T2toLWIwaDNjMS1DUHJ3TVFuQjN5RG4tSmdKTTVDVEsweDhXaE5ObGY3WDNfbVIzX2RwNmVZSTV3LVE2dw?oc=5",
+  "fecha": "2026-12-08T18:08:24+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "32a7c3721180d8",
@@ -2374,6 +2444,26 @@
   "fecha": "2026-12-08T17:41:54+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "d44ab03cdde276",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Ivanti Patches Critical Vulnerabilities in ITSM and Virtual Traffic Manager",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRbUJDYlB0cjNvUWs2Ukd2STNhak5fbldvT1MxSXpUR18wTFljb3ZSREVkTUZkY3NJak9FNDJ4Z210ZmJQV0VXc1RyZUlRVktYckFWcElZSnJMRE9YaVdXemNZeVlzTTZB0gFuQVVfeXFMT1V0VFFlb1NlSFFkSENsWlVVWkZ6QWFzbHo0YVNTd0RpaThSMXUtN2Y0V1pRMjJKd0Zmb3ctU2ljQjR0STRxcDYtTkhzRGJnNEFQeUNibXlOcVZVM0ZQR0l2TXo3Y0xwUmxyR2M5Y1E?oc=5",
+  "fecha": "2026-12-08T17:39:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "e4e8c123125e25",
+  "fuente_id": "cybersecurity-news",
+  "titular": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yTHRDMFRJT1g2ekE5cWU3enhvV3FLdzJhT3JySWUteUR4eWNGMjE2RVk0dXBVWUU5blcxT1lramdzclVUYVBsNlZQNUh2aVNBUE5GRW8zalFWVC1keV9xOHh3ekllakJoVTVzYUNDLTNkQdIBd0FVX3lxTE14eENQbUFmLXU3Z2QyUmFvQzdkQ2xWYzYwa0VfbzR6aUhZVlVhMndOczl4cjNGUmc1dm1NRDBGc2ctRGxsZnpBTHlnUGtPVXRxYXZKRVJ6aWdWUFlMSXN5UmhnYlk3YVhRUjh3eVo0Nl8yRXR0NElJ?oc=5",
+  "fecha": "2026-12-08T17:39:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "0011a1a5edf6aa",
@@ -2837,6 +2927,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "15be644524fdd5",
+  "fuente_id": "business-wire",
+  "titular": "Modern Mill Secures Investment from Trex to Lead the Next Generation of Sustainable Building Materials",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWVRDNUtMQTRjYnJ4LTRTQVRCOTZibWpRekE4S0Jza1doeWlOdzcyVUFRLU9fMGtrZkt4eG9iM1hYczJoeUx3Y3gzY2VtQkFVSldGUEdEZnZDRkdmM2tCUnFIa0V6RFVoRjJRWm9qMmhwbWJMR2ZYQUJyZFUwcmxBSGZjbFh5Q3FzMEkxOTFMOWNRQy1XdkdLWW9FX2JUaE5XYzZkcEJ5OU01LTh5UlBLQ3poaGF6QzBtcmlmSjFJRWZBOU0weHplY1BNbTF6YmFqSEplb2Rlam4xTGxuMlExTHpoc2pEVUVISks5eVNfTjA?oc=5",
+  "fecha": "2026-12-08T16:50:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "6609ae2d037976",
   "fuente_id": "la-republica",
   "titular": "La construcción en España se estanca en el primer semestre, con 40.000 nuevas viviendas",
@@ -2925,6 +3025,16 @@
   "fecha": "2026-12-08T16:42:32+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "2278dc8686275a",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Cloudflare and Nebius Partner to Secure AI Applications Against DDoS and API Threats",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50eXRzSlROQnowcE1pc3JGMEhKcy1LZkowSXVaa3p0QzVhdFB2VlRMelpQQ3ZzTmxFUU5OVGdVMDZZcEZuMHJ2LTVMSmFUdHdnZFNFWWNaVGJ2XzVUaGRlRmJGeEJHdllTMV9BZtIBckFVX3lxTE9EaUF2TjB0aFZNQ05KMWZMMXlmV3dzYmtvbGtIMTRFS3hKbzdlakFSRmlReDVDVFJ4T2FPak05enpINVNCazZYMmw2bmZXS1EwZGhZc1Y0aHRLT0dYSnZFNmVuNHFtczhuWkFZbm0wYVJ3dw?oc=5",
+  "fecha": "2026-12-08T16:42:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "7f6ff27104d478",
@@ -3337,6 +3447,16 @@
   "primera_vista": "2026-12-10T01:14:42+00:00"
  },
  {
+  "id": "4dbf2a977bcb0c",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Kimsuky Hackers Use Fake PDF Files to Take Remote Control of Windows PCs in Japan",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Wdml6bmlXVzJKUEk1dG9iVUxZeUxuMjR5MFF0TnFZYm5FYnJDNmx3bmNqcWtObVdYWU5EckxKNmR3Wk5fZENlMHc4SWJnamc2S3lGT1RScWxfWXVBNWFaYmZYWDNsR0oxWFY2Tklod0lIS2_SAXhBVV95cUxPbGpoZU9SeHROSXNHLVpqYTM2ZHNIOEd0NTBsUEZJYXBMa3BWbkVXMUVGVXlCS2Izd0FZZVl2cTFlZWc5NUt5b1RjbWs4RkVkWlhGeG1HSlg3MUlyU1EyVkR0cU9sUGJta0lfcC1FQ2d6VkkzSXZZVFc?oc=5",
+  "fecha": "2026-12-08T15:50:53+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "0c5956d9dcb6a5",
   "fuente_id": "macrumors",
   "titular": "Amazon Takes Up to $399 Off M5 MacBook Air With Return of Black Friday Prices",
@@ -3538,6 +3658,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "7bfc7126c49b76",
+  "fuente_id": "business-wire",
+  "titular": "Vantor Launches Space Sentry to Automate Space Object Monitoring and Identify Potential Threats",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYzlrTmdhUGpPVmdBVzdrektmT3plVWw1UlFuR25fdWRyR3YtQWVPN3JBNDFhNHRQbTZsWFZsdXM4LUVxazVoTjhCQmdVVDQ4STdURW41SHVKb0FRdEFMV1Rxc05YckFBek1jam1qdkVQUE9VTzAyV1E4RV9NNE9BUDY5N0JBRUFETkNpNXhGUzV3a1ZDQ1RvNjNfNVFYNlp1WkhvNTNValNxUDh0SGdydzhYUk1JbGppSVE2YlVISXE3VGVFRUZ0dFhQTVJhbW9tdVFSWnZ0WHplbldHWHIxRGFxTjNZUkk?oc=5",
+  "fecha": "2026-12-08T15:28:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "bfbbffb980e026",
   "fuente_id": "cnbc",
   "titular": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
@@ -3658,6 +3788,26 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "1c541372e03237",
+  "fuente_id": "business-wire",
+  "titular": "VMG Health Acquires Armitage Advisors",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSG9rdUtzSGFRbERXOEdHWDFRQWYybzQtRVFsRE9ZeWI3cjNQWlpva0x3Wmp5X2lBV1FfSlhkQXJVTmtFMnlEZTRpVFFBbFh4Q2dVdTlMSlR2RnVBb2kySFBfODdYLXJ4bkVrZnZ6NE4zLS1fc0NDdWVKamwyeWRod3RWdjJTZWR6WDdHcGlHc2kxeHNDV1ljSzln?oc=5",
+  "fecha": "2026-12-08T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "af268400424386",
+  "fuente_id": "business-wire",
+  "titular": "Lithic Enables AI Agent Payments Powered by Visa Intelligent Commerce",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2hmZlJKbC1ySTFXNWpWQjVHMm9VNzVDT1d2SUw4V1R1MjNvc2ltN0FxRHNCd0RnM1ltSW9MNEE4TUMzTlpIUXpERlJYTVRxT29Qc19ZOFRfSXdpdDJVb3A0Y2pxZEt3aUV0MXJtNzd2MkotZU1wcG5aZUY1Z19ScmNlTVU1cTNCTmZGZnVLSGs3M0VkUGM0bmFoQzh0WTVMSFFiTk16cUpvWjZoWUYxeHc0VWtva2NGVWVPVHBOa1Z4WElU?oc=5",
+  "fecha": "2026-12-08T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "df2a72da83cd30",
   "fuente_id": "la-republica",
   "titular": "Microsoft busca limitar las capacidades de inteligencia artificial \"más peligrosa\"",
@@ -3716,6 +3866,16 @@
   "fecha": "2026-12-08T14:48:22+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "1638d8e515fef9",
+  "fuente_id": "business-wire",
+  "titular": "NextEra Energy and Dominion Energy reach South Carolina Agreement and Stipulation of Settlement to end V.C. Summer surcharge early and restore SCE&G",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOSXRpZjRxMUpsRlpBMkNXalNhZ3BVRFdIa0JnckpNMTJkUWk5ZUVKSTVFX002ODgwWjhRSXBFdm02d0IzVTNENW1sQjl0OTAzZlJscHpuRUVydnVCcnJjd2syU0c4NEk3TEJpTXEtTjZyV21abXZwT1dJMnhYeUgwUGFITXFId3BFTjFUOTlLOFB6U3FXNzU1Ni1OSHZuQkt4eHdQN1VEbXI3ZXlKZmVKdFBpYmllMlRzc05LUHI3TEdWRGtlNEZNNmN1RHBlNVUwRW42T0RzUUhMR01mdGlMNG8zTS0ybkJJUk9DYW80THppaU8wMTBTUDdOTDJvRmRGUTVVZy1sWS1Ta1hmVGhyTmpkRnN0YXFteFhDbE1UZ21Oa216Z1FodUdmR2M?oc=5",
+  "fecha": "2026-12-08T14:46:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "f16aafe349cbd8",
@@ -3856,6 +4016,16 @@
   "fecha": "2026-12-08T14:23:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "521fa669ebda35",
+  "fuente_id": "cybersecurity-news",
+  "titular": "SAP Warns Critical Commerce Cloud and Kyma Flaws Could Expose Business Data to Hackers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlVGNVM1pqTjR1SHFrVjRYT3labF9aUEtmLTI3bkQ2LTB3UW9pUHJMblpGWURQdDNjOGk0QjJ6RUNXeFcwUVY1ZnMyNTU3YXphS1loUmtEekVReTFkTDU2blRZbVhaZkYzZWlXStIBckFVX3lxTFBDSk9tMXRuMmR1a20wRlpRdWdlWi1pSTRNbUdMTW04NTJxVjJ5emZfeURwRzBlNEtsWU85RUo1bXhJT1ltMm5ncEV0R19RaXJJSERGekRwRFZkck1jZVl0N0dxN2doc0NiYzdlNUtBZGo4dw?oc=5",
+  "fecha": "2026-12-08T14:22:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "310a2b80eed3a2",
@@ -4138,6 +4308,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "0e6edcc38f3b50",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OV1lXU08xYlRQS0Y0VzN3OWxPOGdyWk9ENlNCR2t3YmVGaV9ITDdVNkpKQ1NjcHMtcGoyRWNzcHAzWmNnRnBrbE9ua1JhMjVyYTNhR0NUbTU3UjZLbEhaZHpPN3BtelpSNTBPZkc5MXp4RUhLWW1xck5Cc9IBgAFBVV95cUxPVllqYm9nb1dPM21TOWVRNzRHbjRmcVhsMk9nelp6NzRkZ0J6d0o4b1dTMHFJMjBNRGJOSlpBVUttQTRVOG5JR3N6WWdCb01rWFRzZHFQZUR6bjRiSTFHNjZ2UU54ZUdZb3Y0dXJKOVctdVdkZEJ3Q0RQU0MzeDZ5Rw?oc=5",
+  "fecha": "2026-12-08T14:02:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "5a0350873d762d",
   "fuente_id": "macrumors",
   "titular": "Apple Pay Now Available in Pakistan",
@@ -4208,6 +4388,16 @@
   "primera_vista": "2026-12-11T04:04:51+00:00"
  },
  {
+  "id": "a368039c1ac9fb",
+  "fuente_id": "business-wire",
+  "titular": "Tallvine Partners Completes Acquisition of LGT Transport",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTZzRzlPcGdkc3gwNXBXUGs2YXZnUlpzOGtlU3otYUcwckRiZFp3N0c4T1I0Q3FsbUVXUWlWTTI3b3VOSHlKeVJtVFRxdzVUR0FtcGpwM3FWWVM1QXotRmFxOEtDWjRRWWJWMy0zZTk2Y19uNkV3NzZzM3JzczFqbjVwZkRiYkxuS2luU1ZnUHNTT050U2VNT2xZdXA0T2d2b0N4dTlqMWdacmU3Zm1jVUFIaw?oc=5",
+  "fecha": "2026-12-08T14:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "6f91c89d236ff4",
   "fuente_id": "cybersecurity-news",
   "titular": "Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach",
@@ -4218,6 +4408,36 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "660f05f7f87343",
+  "fuente_id": "business-wire",
+  "titular": "Obin Raises $35 Million to Scale Agentic Transformation Across Financial Services",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdF82V1NhcE82Nmw4MHNMUFc4a2c1dURqQ2tPbG9NaUpaWFdEM1dRaUVHdlpTNzBNLVFDU2JySW1nQm0tdEVrdDkzdnFIOVRTSkdPTVl2QWxmUGNmQXdXY3RQME1uQWFQUDRPdWktUy0yRXpRMlE4bmIyR0pZbmFTWjlUZDAwaFB5Tl9uZ045WTA3U0hXNnJGLUhON3VBRTNlTVRrZXBQWFJkQVd2Nkw1U3Z3bHpqN2p0VGJWb1E0NXF3bXJNVWRVNkYxb1dmTHhEYTVUWUEydw?oc=5",
+  "fecha": "2026-12-08T13:58:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "00f2df9f5e27d3",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Hackers Breach US State Department Payment Tool 'SHIFTS', Forcing Global Shutdown",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qWU85bE84alotYU0xM0c5M1JrbnM0Tm1faE9qUm1ZSTdIMEdoV1VIZGhUaUVRS05zejhzWklROFlkeTJGSjhnSC1iZWFTTDY5N3Z6Q2VJdXFuQldxS2JZZTRDSGRmSHZR0gFuQVVfeXFMT0x1Y3RNNlh4WnhpSmtNSm9lSWh3THU4ZHRYNG5KeEttOGx4RjhKeWpOc1lObjJJa1RsLVBaRDBwSzc4VkFFcktCaFRCMERES1JHZGdvNnZoVy01LWQtUnItZjktOHUwSTZlNFJVMWc?oc=5",
+  "fecha": "2026-12-08T13:57:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "0a96614e3642b8",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Fortra Revokes All Cobalt Strike License Keys Following AI-Driven Cybersecurity Incident",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Xc2xqSDdNYXlMM3lmcjlnT2lveEltcWVqNGRJYlA0cXBIN3hBRDNHS0R4ZF9ZXzFERUozWDEzX2VndlltTV9VbkJFR0JoV3NNUl96a1djSDhhMU50ZXIzVl9OcUp4c1RVMnJ3RDczNzJtbzTSAXhBVV95cUxQSUZUYVppT0F3WEF1NFR3ZE5WdnNDcEFUU3JzTHRULThpMjNSZkk0SU5GbmRwZnhPcE9pc20yQkt6VHYyb3VuYkVoQ2VieFFHOVRQRkFFVUZ6R2twbml0QjY5UWxqalFzT2FIOUZfZHNxR3VVYWpYaUk?oc=5",
+  "fecha": "2026-12-08T13:55:14+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "c29a6c95d6c069",
   "fuente_id": "cnbc",
   "titular": "Congress eyes first farm bill passage since 2018",
@@ -4226,6 +4446,16 @@
   "fecha": "2026-12-08T13:51:48+00:00",
   "via": "rss",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "f7a83d71b43d94",
+  "fuente_id": "cybersecurity-news",
+  "titular": "9-Year-Old Linux Kernel Flaw Allows Attackers to Hijack Network Connections Without Admin Access",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XTl85X01pS0xGS0xYcXZSUWFGb25mUjhGamdpZ0dvNWRKZmR6S3ZZRjhyRlZXTXVfNkNHQ01ic3BFUzZNU3FBR2p2ZDlTbWFFd1dBZEVValBXUmJfNmRzTFB0dGQya2Y0T3I0Mnh1bFNXSDhxbzBn0gF8QVVfeXFMUElJYkdPMXdJYkptWkhUdWEwS01rTS1EMjQ5RnI3bmxlbTNaUnJMVkI5bGV0bDdBWGNyVnV0YzNPeW9NazhRVmRjYzVkWHJRRm5IVDJOQzVUQ3FyRV9sMXRRdXNiZmN2WFNWcFhJYk14X3A0bi1ValZpTHhrVg?oc=5",
+  "fecha": "2026-12-08T13:47:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "51a84ea4f8c392",
@@ -4378,6 +4608,26 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "3c9ed83fbf260f",
+  "fuente_id": "business-wire",
+  "titular": "Waverly Advisors Acquires Fusion Family Wealth",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3g4Z0ZLcE1Vc0dzUDhuYUc4ZFpRWFg1ZFJGQ2lfeGtKTkI1Zm05cDhicHZCZW1XOVdKYmVMN1dVYm4zV0dMZF9Zd0E5bE15b1dYQWNSVVNmVFg5VFFHU29ZNXVuT1p6ckpQRGt4NDZKdG1zdjZyQ0trQmM5WUdzYWdqZW1pTVJEQmtuRThDWmFmZWtIa2p4eFZBUjItdWxwVWd2TWRR?oc=5",
+  "fecha": "2026-12-08T13:04:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "7c940a3fe9da4d",
+  "fuente_id": "business-wire",
+  "titular": "Atom Computing Raises $355 Million Series D at a $6 Billion Post-Money Valuation Following Record Year of Commercial and Technical Milestones",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNdE1fQWMteHlTNnViRWZfTUN2cmFKQW5WTUt0bzBXekxxOXA3WXVTbnh2OGkzQ2hFY1oyWEVEX182eFhDaWlwV2xTMFlhOUVvblNZT2xGZ3k0eTdhc1Zud0VnbXEzbFZTNW9Rb1dpTlBVYnk5UHBVVHU4RWdPYUx5Q3ZUZXl6N2VKVVFJUl9jQkdRX0VyeW1zYmlOUEd5M2dpcHlxNHlDZ3RNaHJHN0FuT1VmbTlBMWlxdk9kYVh6RnhfdHlSS2gtSGowUzZ5X2lTRVZYZ0wySDUyMlpINEJpa0xrcGx4VlgwdGVhQlh0LWxhZXdEVlp0R2o0T25uOTBNdUNRbHJpRFV5WXNHX1pIcVBlaHcxaTU1UXV1b3hqdXhDX084MHBoZnpB?oc=5",
+  "fecha": "2026-12-08T13:02:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "dffef755fe3f3a",
   "fuente_id": "business-wire",
   "titular": "Khora Therapeutics Launches to Advance a New Standard in Precision Oncology",
@@ -4386,6 +4636,16 @@
   "fecha": "2026-12-08T13:01:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "77c2a91704ca8d",
+  "fuente_id": "business-wire",
+  "titular": "Patsnap Provides Almost 50 Years of Patent Sequence Data to WIPO",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVU5hTVIwMjVHaDd5Um82cnNLdFJieHBUQWJhQWZNWW5zdkVGbXJYOTA0TzM2aE9uOHotS1ZYeFNCeFNTc21NNF9fenNTR0Z3bk1PZWdLeURkMHhZNzZfdUdTbm9qYjA2WXNZaW84aHAwY2swM2FDVmxtdS1rbVE3UUNRdm82YndsU19yQ0V2QmJPVElJV2tpUEFDTGluSVJaVDlHczZjaGVSUHJGNTB0X1dlMHlqSDF4Y1E0U3Vn?oc=5",
+  "fecha": "2026-12-08T13:00:51+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "2746cbf148750b",
@@ -4446,6 +4706,26 @@
   "fecha": "2026-12-08T13:00:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-11T04:04:51+00:00"
+ },
+ {
+  "id": "228cd32cf6b0fd",
+  "fuente_id": "business-wire",
+  "titular": "Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNi04OTlkOHlDV0cyY29nOTFTMnpDUEFNOVJ5QXVldHdEdnctVTYzbG40Tkp1Qk9UVm8weFBKb0VKUHhQLW5NN2hkZE82UjAwNkk1SFVpcU5QdENsUTVsUWp5bnRDcmxPaXhkQnJ5c1ZQZlBUZmxDUmNnOU5kRzlfVFJWcjhLM0oxWlFaaS1SZDVKS2lnU2xqUW4xcmxpQ1E1STRFeHllMHE3eldmNnRvUVhkV0tuM0dnT0FPQ2x6SWZhci0xek9tT3JCd05paU1Ma0xzRFljWGc?oc=5",
+  "fecha": "2026-12-08T13:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "f36ae97fde8919",
+  "fuente_id": "business-wire",
+  "titular": "Wealthspire to Acquire Cleveland-Based St. Clair Advisors",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS215b1hrR01iSXJaSHdLVVhtRHdnQ0QtUHRBU0IzUjBCUHoyZUVheVJzWWhZcXVsem9mLWdGWHlmT3EzUzJ2QU9JNU05dm9KZmUxdTduWXRVLTdSWU9TYTBZVk9MOHdXLWd2NFQzYTBHSWRHR180d0ctc2Y2c3NsaGRwWkNiTlM3YTN4alFIaFoxNFV5aG92NmV0NExpdzZGeVlRaTg0ZHVtNFl4a0pUeHRySWs?oc=5",
+  "fecha": "2026-12-08T13:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "dff334342cb12b",
@@ -4556,6 +4836,16 @@
   "fecha": "2026-12-08T12:31:16+00:00",
   "via": "rss",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "baeb3ae225a2f6",
+  "fuente_id": "business-wire",
+  "titular": "Resonant Sciences Marks First International RAZR Deployment with UK Ministry of Defence Agency",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcnUtWldJSkhmN1RNUDZNOGVXOFozQjliT0F2X00yQlpWc3VBQ2w4SzBiQzI5Q0Z1VmdHUGFhNjdkcUJrZjN4VGpfS2luc3BZbFlrTVJDOC0tc3pySzU3UDNvMzRvdnMySW52Ri0tY3I1RWp1TXV1MUtzV1RybEVyZjBJQnYxQU4wRnE1SVZ4U0hGUXFmaUhoOVJWN0Y1a2E1dl9Gbl9EcXRQODZtd0Z2VURHV05IemI5alB0cWV2dl9PTnpwaXI3eE9xWjM5X3VsVFU4aWdOcjVCZU01SFNjZGZHcUwzZw?oc=5",
+  "fecha": "2026-12-08T12:31:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "18609404c27b7e",
@@ -4716,6 +5006,16 @@
   "fecha": "2026-12-08T12:02:59+00:00",
   "via": "rss",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "22e9b2dca8773f",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] BMW extends hands-free motorway driving technology across 21 countries",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BcDItUUdwWFBHWmxMV2xpY2hqa1NvbTFEUDg1MVVucF94Tk9oakdnVm96LXFFTzlmUk1WLVJHMGdmaEdZNm9fQUZBS0RIUlZNR2c?oc=5",
+  "fecha": "2026-12-08T12:02:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "05d98ca30f6a20",
@@ -4898,6 +5198,16 @@
   "primera_vista": "2026-12-11T04:04:51+00:00"
  },
  {
+  "id": "78488dd27a68aa",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] Stellantis Italy to cut Mirafiori plant body shop to one shift from January 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MeXcyaFBacnhiTjUxOW5OTFFURUtQOGExbDl2NnNzeEUwX2tQUEVSMkViOUFVbmlMMG9rUHBDcDV6MWdjZUNrU1pZYXNnd3Fmbmc?oc=5",
+  "fecha": "2026-12-08T12:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "c873a9901b3efa",
   "fuente_id": "wsj",
   "titular": "New Chip Shortage Looms Over Automakers",
@@ -4938,6 +5248,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "58f15dcd9e7224",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Hackers Use Fake PDF Reader to Steal Chrome Browsing History and Infect Windows PCs",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZWU9VRkV6ZGZjUG5laU4yT0tNcGt0WXppclY4Z0JVUDdhcTkzREl3UGlYYXI5RGxIVHdVZjdfYmV4QmlXYkNpX3llODl6THNQM0NrWmFUbzc3QdIBX0FVX3lxTE82Vm1mZjJBSk5fX29KZGg1MUlzOWZvMTl5ajBqZDQwOGZtd3ZZWm1EdHp5bU5TbHlSSjVEQno3bTVZOE5wV0NhOXdqZEsyLWxyV1ZhX0t4SklUQjZYU3Jv?oc=5",
+  "fecha": "2026-12-08T11:52:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "aed0583b7ec1e0",
   "fuente_id": "help-net-security",
   "titular": "P0 Security lets teams test AI agent access policies before enforcement",
@@ -4976,6 +5296,16 @@
   "fecha": "2026-12-08T11:39:46+00:00",
   "via": "rss",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "39bb3ea2dc330f",
+  "fuente_id": "marklines",
+  "titular": "CES 2027: FocalPoint, UK, announces S-GNSS Auto Gen 2, available for TeseoVI GNSS chips and modules",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMeExpamdFb1hBUnRMcnZ0b3dFaXM0bFZJMHg2VFNkX0xpQlQtWE5Lb1BXa1h4VUhrV2dlVG9DcE5uMWRvSHZvZm1MbDAwN2lod1E?oc=5",
+  "fecha": "2026-12-08T11:36:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "1662932b7b1a35",
@@ -5368,6 +5698,26 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "23e69f91fa3f92",
+  "fuente_id": "cybersecurity-news",
+  "titular": "WhatsApp Rolls Out AI Scam Alert to Warn Users Without Breaking Encryption",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QMjlQQVd6NzZEbVl2c2lxNk9lc2tCcmNoZDJhaWd4cWxZWFBLWVBxcEM1ZDB4YWZVcjFwXzVES1ZQVUNpcDNoc2J6VFpYcTE5dUJ0ZHNlZjdQbFpqcE5WTEYwOGxDSUxhWWNaZ05ET3DSAXZBVV95cUxPbjhJaXdsMjFNdU1ySHo1Y2tMZFQyQnM5Rlo3bjdYZ0RYQm5sYW9VcDBndkdhOFY5bFVYMEtzM1NYNGczOVhqQUVrSWJxcVRGUzFjNmE5RU5iLWNteTJiRmd6MVMxOFZnb25TN0plN29tQ3BONGdR?oc=5",
+  "fecha": "2026-12-08T10:32:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "efc231c0dc3c19",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Australia Post Hacked, Personal Data of Around 5 Million Customers Exposed in Cyberattack",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EMnVzWTlMV3YxeHIzaHprdUY4NnB0S0xHa3F4M0dCMjNuOGZNTTBNQ1RpTm9hWUlxd0I4RExYT2U3NFBrcVd4YnpoTlhGYnNITnZfTGhSa19mZEVqWkVGaWZR0gFnQVVfeXFMT0dFUEFRWm51bmEyUHIyY19BYWZqVUZuT1JhQzdPSWVRR3dXZl9wenNNeWtlekQwS2RkYkxkYzBVa1hiWVMzR0FiM2hEaWREZDlCX0pKa0JHNTB5blZ4dHpTdDB4U3k1OA?oc=5",
+  "fecha": "2026-12-08T10:32:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "f47bad4985268f",
   "fuente_id": "securityweek",
   "titular": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
@@ -5568,6 +5918,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "ad80ba33de8985",
+  "fuente_id": "cyberpress",
+  "titular": "Fortra Revokes All Cobalt Strike License Keys Following AI-Driven Cybersecurity Incident",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BN0pKb1hUX1ZvTXQwY3JIZ2NHUlN1bFZ6RUVMdUVpQjRXM25WaDJjakVJRnpZR2NSUllCM0dPM3R1bzZ6eEdBTXgtNDFiTmF6a3U2bjFrZmFjWWE4LTJYeVg4bkZMd2RlUE5OanJISGZlOGltQ01ybtIBeEFVX3lxTE1BN0pKb1hUX1ZvTXQwY3JIZ2NHUlN1bFZ6RUVMdUVpQjRXM25WaDJjakVJRnpZR2NSUllCM0dPM3R1bzZ6eEdBTXgtNDFiTmF6a3U2bjFrZmFjWWE4LTJYeVg4bkZMd2RlUE5OanJISGZlOGltQ01ybg?oc=5",
+  "fecha": "2026-12-08T09:17:20+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "d17e6607b92ec0",
   "fuente_id": "wsj",
   "titular": "Thyssenkrupp Shares Slip After Guidance Disappoints",
@@ -5676,6 +6036,16 @@
   "fecha": "2026-12-08T08:38:46+00:00",
   "via": "rss",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "b3c6304f0036e6",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Multiple 7zip Vulnerabilities Let Hackers Execute Code Through Malicious Archive Files",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YdnJfQzBEc3F4WlgtVGlaNG5SUWI0dGFGczV2WmxqQTg3RjZDUUwzUHAxdmdON1paRS10cjdxLVEtbThZY2l0R3hzR1JXX3lDOVg1Q1NsVFRNRm5ITWp4SW84T0libk5pRzV3UdIBckFVX3lxTFBTZ3ZzMGk2dlVyMVF4eHNiR3dhN1NKTnREN1N1TTZjSHFEcmxiN3BkeTQwSFFEY2FMbjk4V0tPREhFeGhkdHdpWHJxWnNqUHdKanZhaDFxRVNqdE92Zmc3a3ExMG01bkRvNGg1S29ZSVA4QQ?oc=5",
+  "fecha": "2026-12-08T08:36:27+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "986dbcc3681191",
@@ -5918,6 +6288,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "0fed357f4c9a13",
+  "fuente_id": "cyberpress",
+  "titular": "Top 10 Best XDR Platforms for Small Businesses in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UbzRMTGZ4dF85TXQ5MkZQeVBaUnZPRUg1bEh3ZkcyeTlzVndyQWxQT0F1bjZjcmZGX0NBNDc3QUFKcndHck83ZzV3R3ROenFoWVNsOE9HZHdNVGFEbWpHVktqckNuY1BJTGJZ0gFrQVVfeXFMT1RvNExMZnh0XzlNdDkyRlB5UFpSdk9FSDVsSHdmRzJ5OXNWd3JBbFBPQXVuNmNyZkZfQ0E0NzdBQUpyd0dyTzdnNXdHdE56cWhZU2w4T0dkd01UYURtakdWS2pyQ25jUElMYlk?oc=5",
+  "fecha": "2026-12-08T07:00:11+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
   "id": "17ab25a93fd021",
   "fuente_id": "business-wire",
   "titular": "IT sure Joins PSG-backed Be-Cloud and QualityHosting Group, Strengthening Microsoft Cloud and AI Capabilities Across Europe",
@@ -5926,6 +6306,36 @@
   "fecha": "2026-12-08T07:00:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "2aa9d8fbdb7d07",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Microsoft Warns Windows PCs Could Lose Security Updates in 2027 Due to Expiring Certificates",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YYVJCeFV6aXB3RWEwSkVDTmZVa000dVN0aTF0VzZjV2VCYS1zUUJIR0tMZDdGeHhza2VxT0pudEYybWJxZzB5M01hSHJVX2ZEbFkxb3A2V0Zmemtidl9tX3BFYlZ6VWtKZE9LVFl1S3o1UUg4Z2VobEFTdnHSAYIBQVVfeXFMT1dGby1XSEZFejJtYjhmUTN5QlhURjJpQVBhb3BEZFpkWVg0dDhXcmZRYjhuUlk4OXBPZ29BM3RoRUx4STNIYlg4bGZtWGhHbmEzRFpPLVpNaExfa1pVME03cUJlbHNtdm1wNHlDUDhnekZFMGl1cWVsY2t2NThGcmViZw?oc=5",
+  "fecha": "2026-12-08T06:57:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "22000656f0b299",
+  "fuente_id": "cybersecurity-news",
+  "titular": "XDR Platforms for Startups: 10 Leading Options in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE9PNFdPUmVlM2dJbTAtNlQzOUxKZlBPTlVLN2x4czdxWlE4ODBkMTZNSVotVWY4UDR0emNNUk5rQThxTi1hcmxxbDJxbjgwVWhkNFRvT0F3bXZOaTRlMUh1NXE2Ti05b3drcUV3Mkd3WElBVFJEYUJ6RFpHSWltaFBtRi1QcXZOSnlDNdIBkgFBVV95cUxPS0tSMXZ5TVdNSjkzdGUxSjh2N3NEbUxpOFJRdG5tdmRreGZBLS03TWpoV1JZVHFOaS03WkhxbVM3ajctbk02TmxMSk5ITkVkREZYWkFkWVpyNmxkclMwZndpX1EtUlU5ZG02YlotLVRtdFVRaV85Z0tEZ09PY3JBb044UEJFVlc0VUlxRm1KYUFaZw?oc=5",
+  "fecha": "2026-12-08T06:57:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "31dd9015c9a365",
+  "fuente_id": "cybersecurity-news",
+  "titular": "XDR Platforms for Enterprises: 10 Leading Options in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ3ZfQUp4WEk2bFRqNGd3cUNVR1p1eTJORk8zTmFZNUozQWJzaE1hQmpHcDlXRG1JcV9VaHJnd0w4aFd2VVNZTk0ySHJFTEtnRU9neUNFaFJ2d2ZlRXBQaUo3aFlUZktKX1pZdVVBVlRxMGVPQXBvSko1VzlDN3dlQkVIV3VTdWVyT05tVTMwRVDSAZYBQVVfeXFMT3M4cEdlRGxnWWNPUzNOV04tXzhPekpJdW5acTIwd09zdHJtTmZDeTUxOHJ6UHV0TmN6dlI3eHB4ME1BbnpXeHRMUE9EbUs2X0V0eUZSTVVrUm9DdllyRkhmRndMYTBKMmZia3pOMHZqZUZZdV9ablJhdFViSjRFUFRwNGJldVVLYU1Kbkl0X3BGeVlWWjV3?oc=5",
+  "fecha": "2026-12-08T06:57:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "b2eacf7fa93f21",
@@ -5986,6 +6396,26 @@
   "fecha": "2026-12-08T06:22:20+00:00",
   "via": "rss",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "8890fd1fddaf1a",
+  "fuente_id": "cyberpress",
+  "titular": "Nestlé Investigates Cyberattack as Hackers Demand $80 Million Ransom Over Alleged Data Theft",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91T0VRM1phLWVEUG1yelpkc191cnVpbGdRa25ERmJ2azg4dHRiX01Md1lkU0IxYVJPODE3U2luTENTNW9nSzQ0am1fSlpEb3RiRWdSd3Z6eGFlUnh0TkhSdlllYjJOQdIBZkFVX3lxTE91T0VRM1phLWVEUG1yelpkc191cnVpbGdRa25ERmJ2azg4dHRiX01Md1lkU0IxYVJPODE3U2luTENTNW9nSzQ0am1fSlpEb3RiRWdSd3Z6eGFlUnh0TkhSdlllYjJOQQ?oc=5",
+  "fecha": "2026-12-08T06:17:24+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "3434a596cf8dfd",
+  "fuente_id": "cyberpress",
+  "titular": "Stolen HashiCorp Signing Keys Could Let Hackers Distribute Malicious Terraform and Vault Updates",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IU3hsYnBDSXpkWWMxanBqaEc1c3hPeVhrUjlLbGdSWlV6Sm9FSHUwajdCQjRXRl9EazBNOFBJeXJ0ZWVkZzVtUDRMTjRWVnBIVXV1UF9RRDRUWE10akZhMk41RdIBY0FVX3lxTE1IU3hsYnBDSXpkWWMxanBqaEc1c3hPeVhrUjlLbGdSWlV6Sm9FSHUwajdCQjRXRl9EazBNOFBJeXJ0ZWVkZzVtUDRMTjRWVnBIVXV1UF9RRDRUWE10akZhMk41RQ?oc=5",
+  "fecha": "2026-12-08T06:16:38+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "277404ce31ef82",

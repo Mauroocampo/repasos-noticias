@@ -320,6 +320,16 @@
   "primera_vista": "2026-12-06T19:00:26+00:00"
  },
  {
+  "id": "f02f006cb035c4",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0bHZwM0NUbVh4VG9TQWU3ZTFrUVVncFRFaGo0T3B3Z3Nwc2F2eGgyZ1VZT0Y2UV9qWGs1THRkci1mVS04TEFNUEE5UGF3ZW1XRlJNbDgtTEdreEpVbXJ4ZldQQnp1Z9IBa0FVX3lxTE9EcFRnd20zc250WnBMZlpmMVZzQkFfUEVxRkxuZ2VFVHdYSFNTaUJJWUhsLUdIdEd2VUpWSFMzSTR1aGsweVRyMVprdERhank2Z19tS182QlJXaHNnWTFxQXZxUkZPUmxwMmU0?oc=5",
+  "fecha": "2026-12-06T02:34:06+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-08T00:16:14+00:00"
+ },
+ {
   "id": "de3706ed5fc86a",
   "fuente_id": "thehackerwire",
   "titular": "CVE-2026-145659: ARTEX IP Pinning Bypass Enables Target Gate Evasion via Proxy Routing",
@@ -3572,6 +3582,16 @@
   "fecha": "2026-12-05T05:25:52+00:00",
   "via": "rss",
   "primera_vista": "2026-12-05T19:02:02+00:00"
+ },
+ {
+  "id": "35c4e0f6cc4ec9",
+  "fuente_id": "cyberpress",
+  "titular": "Hackers Exploit GeoVision Camera Software to Disable Microsoft Defender and Install Crypto Miners",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KT0FkNzduQVIzdFhwa1g5OTNSWDMwWGtXRm1rajBYZklySzN0SnpwOTJ2TmpvUW5mYmZrbG5TVWQ5Q2ZoeHV1OGw2Z0lLNUFlcXNmcXJOWUlVWkpIVktfb0J4NkhSYWZ4SkZueWhoa0RTSUXSAXNBVV95cUxOSk9BZDc3bkFSM3RYcGtYOTkzUlgzMFhrV0Zta2owWGZJckszdEp6cDkydk5qb1FuZmJma2xuU1VkOUNmaHh1dThsNmdJSzVBZXFzZnFyTllJVVpKSFZLX29CeDZIUmFmeEpGbnloaGtEU0lF?oc=5",
+  "fecha": "2026-12-05T05:25:52+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
   "id": "f4c0b7273cb1b4",

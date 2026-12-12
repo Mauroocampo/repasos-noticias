@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T04:04:51+00:00",
+ "actualizado": "2026-12-12T03:56:00+00:00",
  "fuentes": {
   "portafolio": {
    "ok": true,
@@ -8,9 +8,9 @@
    "notas": 53,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00",
+   "revisado": "2026-12-12T03:56:00+00:00",
    "portada": {
-    "notas": 69,
+    "notas": 68,
     "error": null
    }
   },
@@ -21,18 +21,18 @@
    "notas": 1,
    "errores": [],
    "metodo": "dane",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "la-republica": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 243,
+   "notas": 241,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00",
+   "revisado": "2026-12-12T03:56:00+00:00",
    "portada": {
-    "notas": 114,
+    "notas": 113,
     "error": null
    }
   },
@@ -43,16 +43,16 @@
    "notas": 20,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "bbc-mundo": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 33,
+   "notas": 34,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "wired": {
    "ok": true,
@@ -61,7 +61,7 @@
    "notas": 50,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "it-brief": {
    "ok": true,
@@ -70,7 +70,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "securitybrief": {
    "ok": true,
@@ -79,7 +79,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "channellife": {
    "ok": true,
@@ -88,7 +88,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "datacentrenews": {
    "ok": true,
@@ -97,7 +97,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "cfotech": {
    "ok": true,
@@ -106,7 +106,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "ecommercenews": {
    "ok": true,
@@ -115,7 +115,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "telconews": {
    "ok": true,
@@ -124,7 +124,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "futurefive": {
    "ok": true,
@@ -133,7 +133,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "lns-research": {
    "ok": true,
@@ -142,7 +142,7 @@
    "notas": 3,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "the-hacker-news": {
    "ok": true,
@@ -151,7 +151,7 @@
    "notas": 50,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "securityweek": {
    "ok": true,
@@ -160,7 +160,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "help-net-security": {
    "ok": true,
@@ -169,25 +169,29 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "cyberpress": {
    "ok": true,
-   "parcial": false,
-   "respaldo": false,
-   "notas": 10,
-   "errores": [],
+   "parcial": true,
+   "respaldo": true,
+   "notas": 47,
+   "errores": [
+    "https://cyberpress.org/feed/: ValueError: el feed no trae notas (<unknown>:2:119: not well-formed (invalid token))"
+   ],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "cybersecurity-news": {
    "ok": true,
-   "parcial": false,
-   "respaldo": false,
-   "notas": 10,
-   "errores": [],
+   "parcial": true,
+   "respaldo": true,
+   "notas": 96,
+   "errores": [
+    "https://cybersecuritynews.com/feed/: ValueError: el feed no trae notas (<unknown>:2:119: not well-formed (invalid token))"
+   ],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "thehackerwire": {
    "ok": true,
@@ -196,25 +200,25 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "petri": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 8,
+   "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "redmond": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 3,
+   "notas": 4,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "malwarebytes": {
    "ok": true,
@@ -223,27 +227,27 @@
    "notas": 17,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "microsoft-threat-intel": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 1,
+   "notas": 3,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "cisa-ics": {
    "ok": true,
    "parcial": true,
    "respaldo": true,
-   "notas": 17,
+   "notas": 14,
    "errores": [
     "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml"
    ],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "siemens-productcert": {
    "ok": true,
@@ -252,7 +256,7 @@
    "notas": 30,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "rockwell-psirt": {
    "ok": true,
@@ -263,16 +267,16 @@
     "https://www.rockwellautomation.com/bin/rss/security-advisories.xml: HTTPError: 403 Client Error: Forbidden for url: https://www.rockwellautomation.com/bin/rss/security-advisories.xml"
    ],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "abb-psirt": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 0,
+   "notas": 1,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "certvde": {
    "ok": true,
@@ -281,7 +285,7 @@
    "notas": 8,
    "errores": [],
    "metodo": "avisos_html",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "schneider-psirt": {
    "ok": false,
@@ -292,7 +296,7 @@
     "https://www.se.com/ww/en/work/support/cybersecurity/security-notifications.jsp: HTTPError: 403 Client Error: Forbidden for url: https://www.se.com/ww/en/work/support/cybersecurity/security-notifications.jsp"
    ],
    "metodo": "avisos_html",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "jci-psirt": {
    "ok": true,
@@ -301,7 +305,7 @@
    "notas": 1,
    "errores": [],
    "metodo": "avisos_html",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "industrial-cyber": {
    "ok": true,
@@ -310,16 +314,16 @@
    "notas": 9,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "automation-com": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 11,
+   "notas": 14,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "isa": {
    "ok": true,
@@ -328,7 +332,7 @@
    "notas": 3,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "viakoo": {
    "ok": true,
@@ -337,7 +341,7 @@
    "notas": 35,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "techcrunch": {
    "ok": true,
@@ -346,7 +350,7 @@
    "notas": 20,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "the-register": {
    "ok": true,
@@ -355,7 +359,7 @@
    "notas": 50,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "macrumors": {
    "ok": true,
@@ -364,7 +368,7 @@
    "notas": 20,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "unite-ai": {
    "ok": true,
@@ -373,7 +377,7 @@
    "notas": 25,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "google-blog": {
    "ok": true,
@@ -382,7 +386,7 @@
    "notas": 20,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "linux-foundation": {
    "ok": true,
@@ -391,34 +395,34 @@
    "notas": 1,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "the-manufacturer": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 38,
+   "notas": 40,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "marklines": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 20,
+   "notas": 27,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "climate-home-news": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 6,
+   "notas": 5,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "mongabay": {
    "ok": true,
@@ -427,7 +431,7 @@
    "notas": 30,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "sustainabilityonline": {
    "ok": true,
@@ -436,34 +440,36 @@
    "notas": 9,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "uicn": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 56,
+   "notas": 61,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "beyond-fossil-fuels": {
-   "ok": true,
+   "ok": false,
    "parcial": false,
    "respaldo": false,
-   "notas": 1,
-   "errores": [],
+   "notas": 0,
+   "errores": [
+    "https://beyondfossilfuels.org/feed/: HTTPError: 415 Client Error: Unsupported Media Type for url: https://beyondfossilfuels.org/feed/"
+   ],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "el-heraldo": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 100,
+   "notas": 99,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "el-universal": {
    "ok": true,
@@ -472,10 +478,10 @@
    "notas": 100,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00",
+   "revisado": "2026-12-12T03:56:00+00:00",
    "google_news": {
-    "resueltas": 26,
-    "sin_resolver": 20
+    "resueltas": 16,
+    "sin_resolver": 26
    }
   },
   "abc-economia": {
@@ -485,7 +491,7 @@
    "notas": 25,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "cnbc": {
    "ok": true,
@@ -494,7 +500,7 @@
    "notas": 30,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "forbes": {
    "ok": true,
@@ -503,7 +509,7 @@
    "notas": 25,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "yahoo-finance": {
    "ok": true,
@@ -512,16 +518,16 @@
    "notas": 100,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "wsj": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 175,
+   "notas": 167,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "investing-com": {
    "ok": true,
@@ -530,7 +536,7 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "business-wire": {
    "ok": true,
@@ -539,10 +545,10 @@
    "notas": 100,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00",
+   "revisado": "2026-12-12T03:56:00+00:00",
    "google_news": {
     "resueltas": 0,
-    "sin_resolver": 110
+    "sin_resolver": 129
    }
   },
   "fuels-lubes": {
@@ -552,43 +558,43 @@
    "notas": 15,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "oms": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 14,
+   "notas": 10,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "onu": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 26,
+   "notas": 27,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "onu-colombia": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 2,
+   "notas": 1,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "unicef": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 30,
+   "notas": 36,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "house-of-commons-library": {
    "ok": true,
@@ -597,16 +603,16 @@
    "notas": 10,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "bloomberg-professional": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 5,
+   "notas": 4,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "amnistia": {
    "ok": true,
@@ -615,19 +621,19 @@
    "notas": 9,
    "errores": [],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "bbva": {
    "ok": true,
    "parcial": false,
    "respaldo": false,
-   "notas": 25,
+   "notas": 33,
    "errores": [],
    "metodo": "google_news",
-   "revisado": "2026-12-11T04:04:51+00:00",
+   "revisado": "2026-12-12T03:56:00+00:00",
    "google_news": {
-    "resueltas": 3,
-    "sin_resolver": 7
+    "resueltas": 1,
+    "sin_resolver": 21
    }
   },
   "tech-funding-news": {
@@ -639,7 +645,7 @@
     "https://techfundingnews.com/feed/: HTTPError: 403 Client Error: Forbidden for url: https://techfundingnews.com/feed/"
    ],
    "metodo": "rss",
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   },
   "geneva-environment-network": {
    "ok": false,
@@ -647,7 +653,7 @@
    "notas": 0,
    "metodo": "sin_acceso",
    "errores": [],
-   "revisado": "2026-12-11T04:04:51+00:00"
+   "revisado": "2026-12-12T03:56:00+00:00"
   }
  }
 }
