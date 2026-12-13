@@ -354,6 +354,26 @@
   "primera_vista": "2026-12-11T04:04:51+00:00"
  },
  {
+  "id": "aefc9879ffaf9f",
+  "fuente_id": "yahoo-finance",
+  "titular": "Thousands of young Aussie workers to get $28.8 million over withheld breaks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYzRCREZRc01ZcmFMRWhOSTBUNXpraFloNHQ5YjdxSXpQeW1kNjZISWhjaE1JUEJNa3VuM05XODZCNFFnNHZpXzIwSHk0cGF6Z2NzMzhxMjRScGx6VXczdDdVODZ6Q184YTAzMkJwQ1lrR1lEdnBSY3N4aHAxLUZkZWhNZ0cxQ3JDWmppVTdSbjFXNDdYYUdXeHgxMk5ER05ValFCQ2NqNlQxb3pGOUVCWU5ySTVSakc5NWpRWHotQjRlUGFuUER5TkVrX1ZQMGJSWlE?oc=5",
+  "fecha": "2026-12-10T01:45:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "600a23c38729ec",
+  "fuente_id": "yahoo-finance",
+  "titular": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPalROcnR2dU9wS2RPblZoY0t5M3AyWDdrR0NLTno1a0hrU2ktdGlVdE91NWUzal9LMjJmbThqMnJpaHZRMGlaSmpvZVNoOHJwcjFCSlVuMkFjMEs1UVoxcG80NU5iaS1YcmhTQW5VYkQxOW1qMGJLOFN0UHAzT1VkWW9qTko5QUZkNUhiem4tbndMdUxSQm5tRjlpZXdIV1hEMmM2T1RR?oc=5",
+  "fecha": "2026-12-10T01:26:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-11T04:04:51+00:00"
+ },
+ {
   "id": "a3bf6363af354b",
   "fuente_id": "telconews",
   "titular": "Magna names Steven Tay to lead telecom sales in Asia",
@@ -3774,6 +3794,16 @@
   "primera_vista": "2026-12-10T01:14:42+00:00"
  },
  {
+  "id": "d63aa950e1f4f6",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lQzJfVTFJMFM4R0xCSnQxU3ZiMVJaUzcxUk9Ddl82YkN5V2kySFVIc0dtM2pGT2puUVgzdU1GUF9Lbko1VU1rcXlFeUJOaTNxZUVfQXl4eVNLY1pYTkxCVENPbUFUWmZ0eXhVeGl6YWR5dHZ3a1E?oc=5",
+  "fecha": "2026-12-09T18:36:52+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
   "id": "290eaea88e86c9",
   "fuente_id": "abc-economia",
   "titular": "La hoja de ruta para avanzar hacia la movilidad del futuro",
@@ -4436,6 +4466,16 @@
   "primera_vista": "2026-12-10T01:14:42+00:00"
  },
  {
+  "id": "b0c6789f3509e2",
+  "fuente_id": "el-universal",
+  "titular": "Binance deja de ser solo cripto: desde diciembre permite operar más de 1.000 acciones",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZHFBck5UTjJiZVE3dFlVVFFSSGdkeFhRV0RyVXlZS2Z5ajd0UHZINWxIM2ZCdU5VUDhnZlZrc09ZckRnZzluaDRyOENoMVNCcGpzYWJWQ0o3ZFVRdks5MkFMcUJKVV90RVJ5TWJwVkNaRVZncV9zczlrUTFNVDA4VERJSVA3alpkVW51bTZpemcxSzJRVHJ4MjJrWHlGbVhxYU92X25Hd0VWdDA4TEFPYndfdTNkcVBNS3c1YjNlRHhJZjBxX2ZHWXl3aVZlRTFE?oc=5",
+  "fecha": "2026-12-09T16:52:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
   "id": "17f49969d7008f",
   "fuente_id": "el-universal",
   "titular": "Cartagena tendrá pista de patinaje sobre hielo gratis: estos son los detalles",
@@ -4889,6 +4929,16 @@
   "primera_vista": "2026-12-10T01:14:42+00:00"
  },
  {
+  "id": "735670e133e24f",
+  "fuente_id": "business-wire",
+  "titular": "VIVAZEN® Welcomes Final Scheduling of 7-OH as Schedule I Controls Take Effect",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDhfb0ZFYVlRV19VYldmbUlEVm5JcW9xYTNVdVZhUUZzZ3NCQXdkajRGcVBQZDdVako3eEh0aU85UUd4TWdwZHBtd1dRMUJSbUFSVzRuSE45V0JUWmt2SzNvSUhCdmdMaWdmSENNYnBJR1BuTlQtOThSWnZGUXhIODBhUkJ1Nmhyc3ZpQng4Ym82bmVBSGJyQUh3OFhpajB6Y2VPSUZ6UzI1Y0ZBTEVxdFBTUWh5aUdWUjdPYURFcG8wM05VaHZlRXRaVjZndw?oc=5",
+  "fecha": "2026-12-09T15:49:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
   "id": "45833c1eab5836",
   "fuente_id": "wsj",
   "titular": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
@@ -5161,6 +5211,16 @@
   "fecha": "2026-12-09T15:00:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "07bb3d6f816f64",
+  "fuente_id": "business-wire",
+  "titular": "Legendary Lawn-Boy Mowers Return, Exclusively at Lowe’s in Retail",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSDJ1VlRPSmZTYkNoSnduU3VfZE82aTNtVDktTS15MFhyR25jX0tleGNyX3dGdFN2WHlNVFlQWVJBSk8wQjhpWXNYNDN1emVfb1REMjVPcTF4andzMkV4Q1VON2dLcEc2Y2JETVFUYkVYV2Y1TVhkaTFRblJQbnF0SFFSaFY3TVIzemphdjFWSm5pUmpvSmlERjFkODRjaXJQWm1kM2JBemZEdkpjSkZTSUhqcTZoWnpGMV9FcA?oc=5",
+  "fecha": "2026-12-09T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
   "id": "d3f6150eb91818",
@@ -5454,6 +5514,16 @@
   "primera_vista": "2026-12-10T01:14:42+00:00"
  },
  {
+  "id": "54fcb55785a900",
+  "fuente_id": "business-wire",
+  "titular": "Three in Four Gen Xers Say Rising Costs Have Put Retirement Out of Reach, According to Schroders Study",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNldCRE5mdU91dUJGZ0d6WkN2Q2pfd3Bjc0IwNXdxYXE5b1FYR0ZPeGhicmt4VG5BUkx2ZWNuYzhFcnRhcHU2VVJRZXhOWURfc1kwX2RyRVRiZnVhQWRaSWx1Ty0tMnlsdkZEaW80MWZJVXBrM2dOU3RQM2dfc1dfdXY0Y29NOExjcXMwNEJwUnFER0JfZDNzQVA1MjkyTFZoQi1BUi1pVXhVaUdoQ05KUGpKekpoMXhtMjI4NEFicHZVdk9WYVA3Z2dHcXRjOXAwRHJYQ1M1aFYyanVaOEJRbHJIVWxVZDM2MDNnMmJCUQ?oc=5",
+  "fecha": "2026-12-09T14:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
   "id": "e9a858bf5be035",
   "fuente_id": "cybersecurity-news",
   "titular": "HasanBroker’s Hidden Identity Allegedly Exposed as Researchers Trace Telegram and Social Media Accounts",
@@ -5632,6 +5702,16 @@
   },
   "terminos": "crest insight report covered december 09 2026 findings come snap poll crest member companies across multiple regions percentages describe respondents whole market two-thirds respondents expect demand ics cybersecurity services rise next 12 while supply experienced practitioners keep pace report cites industry forecast global cybersecurity market grow 28 billion 111 billion 2035 90 respondents deliver ics services plan enter 62 25 business 3 half finding personnel right ics skills biggest barrier market entry 76 85 skills shortages limiting service quality consistency industrial cyber crest report buyers asking evidence rather broad claims according report 68 clients request relevant case studies 62 cited staff experience 57 cited delivery methodologies half 51 gaining client trust demonstrating credibility significant challenges 88 adequately equipped scope support ics engagements providers ics rated market's ability meet needs 7.2 10 compared 5.4 1 24 crest plans introduce ics capability supplement accreditation framework fourth quarter 2026 industrial cyber cybersecurity intelligence post daily security news december 2026 appeared first viakoo inc",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "9c7a637f5844f2",
+  "fuente_id": "business-wire",
+  "titular": "punctua launches to put Claude to work inside the world’s largest enterprises",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWQzUGlzRzNmZ2kxSk00RTRaTHl5T2VWdldZRkRhSFdGbTE1NGk1QS16UnlzZmctRUFmRER4Rjg3QUNmZFdRbEptSXVxSTFidW5TZkk0SkN1TWJZRWhWNHlnZlgyU1QzYXZpcl9KMEV2RGtIT3pmOUF0VzlwQTIteHd4RzIyMGRueFlkWHpTWnFqUU9IelBrb0hGTWZSbzY4QU1qcW9vTlFuWnVDMUdVQzJmRHJrVXY3SzhfeWxieTh4TkJkWjVCQ29aTVdQZw?oc=5",
+  "fecha": "2026-12-09T14:18:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
   "id": "cb8f159182bfaa",
@@ -6114,6 +6194,16 @@
   "fecha": "2026-12-09T13:07:10+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "93520bb3f8de28",
+  "fuente_id": "business-wire",
+  "titular": "Response Pharmaceuticals Appoints Doug Manion, M.D. as Chief Executive Officer, Closes Series B Financing and Expands Board of Directors",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcnJ0aEFwcFJZZ2d5TnVpb3ZEYm53QlFQRUR6RGZTQTVkd04xUUZhbWlqX3pZOXFSVnB3RTY2cVRoWm5ITDJsczFvUlVnZkU3VUxwVERmdVNyMHRmMktCd3pYckhrMTZCeHUtYnpjMnIzOTN4cUR1dU5BRnNCS2M5YzRqMVVfQUV4WU9XemxSNURRUGJIRlJQUnd5bHJsLXJFSkhZLUxXRnozUXVkWjlkeEtqcnczTmpDdHh0dXI1Z3VCOWZUa1k3XzkxMVNwb09Hcmp5d2dfcjhPRFl1cXVDQkJud3VTUzlWUUVCbjJRM2ZJbk9BcDRlZ3Fkcko1R0M0MjZmbUR0bHZuWGljY0FsTlExX3pQamEtbXZv?oc=5",
+  "fecha": "2026-12-09T13:06:17+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
   "id": "a58d278562f83d",
@@ -7928,6 +8018,36 @@
   "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
+  "id": "7aef7644419f80",
+  "fuente_id": "bbva",
+  "titular": "Lotería de Navidad: qué hacer (y qué no) si te toca el Gordo",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0gwa2tydDl4UE00dVZheWJwLXo0Y085ZlBDNWFYZDkySnRGOUR4Y2ZFYlRZaTBtMzBmLXBybUlERUlCdnBLQ1V5c3NkRGtHTms0NVhJdXd0VHNhejlub3p2dERyd0RGVDZIT0VYUXgzR1lLd0JiN01KcFlxMldrQ25uMVJZc01FdFZ5MWFMVndadlhPQ0tZVjhYYjZ5YlllZ3FrSA?oc=5",
+  "fecha": "2026-12-09T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "b039c91cc27b86",
+  "fuente_id": "bbva",
+  "titular": "¿Qué cualidades debe tener un buen asesoramiento financiero?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGJlT1NDSzJ5QUJkNS1JaGxTZzI4ZDZtOTA0enkxbFJLaXJ5N3BrOU9kM3BnNUI3M3NybExIbTZFdWZRVzhrUDZVb3VfSmN2Mm1NYkRhbnZ3RmttVHVFTlRDQ21JSkl1YjZRYkliVnVnSHZ0aktOaUV1T0VfazNOYXFxZW04dUdFcGc?oc=5",
+  "fecha": "2026-12-09T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "c5bf7ab964e81f",
+  "fuente_id": "bbva",
+  "titular": "Cuatro formas de aprovechar la paga extra para mejorar tu salud financiera",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT2pudTNQUk5aTl9VOVlVMjlLU01fSUFUV0pIWjdkSXJOa284ZGdFdkptOGozN1UzSFFnaUNnc3cxRlNMd3Ata2pzQ3BDMTJRREVFUTctTUZnN0c3djFmTG51dWFJd2ZRcTN6eXZNRHg3Q1Y5VzFEQWh5RlAydE1FalYyVm04Slo3cHNEbG45eEV4NDJZRlRYMDcyS0E5aHVhekdBajlNNzEwalhqN0NTbGZPTDFwUFBwdk0w?oc=5",
+  "fecha": "2026-12-09T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
   "id": "cbdd4607c4ffef",
   "fuente_id": "sustainabilityonline",
   "titular": "Majority of public firms failing to disclose climate transition plans, study suggests",
@@ -7956,6 +8076,16 @@
   "fecha": "2026-12-09T07:48:38+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-10T01:14:42+00:00"
+ },
+ {
+  "id": "51a9e1d47dadca",
+  "fuente_id": "automation-com",
+  "titular": "Fundamentals: Not Only for Beginners",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wQWtvUnlUWEM4R2ZTRlZka1BsNmdLQnFLRDdOVUZQNTJZdDZocklwMHNYNDhBamZVSFljZ0RuWllVZWZsV1dzWmplZmlNQ2ZKdlRRd0Q4ZDV6RkJvR1haLTdGMnp2V29WVEJUVzhhSWN5TERJWG5NT013?oc=5",
+  "fecha": "2026-12-09T07:32:26+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
   "id": "babce664907960",
