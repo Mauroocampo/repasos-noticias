@@ -582,6 +582,16 @@
   "primera_vista": "2026-12-10T01:14:42+00:00"
  },
  {
+  "id": "b723349e3816dc",
+  "fuente_id": "el-universal",
+  "titular": "Real Cartagena va por el ascenso: esta es su titular ante Envigado",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPamNQaUVTOGRpaVFZN1FHYVM5UnpDR2N4d1N3QnNJYWNmUzJUdXI0NkgyM3VzZXBTckNIcnFmVzNGQ1NXamRTVEZ2ckVUcHZpZW5vM2xIY0FPNGtCM0JpekNlQlBGN1c3TzU4dW5HeUJVTExSYmdqamNhSC1aVlVFa2NQSUZoNTkwc09hcXNObEsyTkNObW9MOVBDbDc5Z091OEhXR1dKT1FCRkQ1Mzd5aERucTBmV0Rn?oc=5",
+  "fecha": "2026-12-08T22:06:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "35fedce8b0f327",
   "fuente_id": "wsj",
   "titular": "Health Care Roundup: Market Talk",
@@ -3217,6 +3227,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "8e429984cb20d5",
+  "fuente_id": "cybersecurity-news",
+  "titular": "We Compared Two Phishing Triage Workflows. Here’s How Proactive Threat Intel Changed SOC’s Workload.",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb1EwWG8wOUtQS2hNX0t3N1NkdEJsTW1fdWlhV21PdE9CdzR0d1J5TFZUTmM3OEk0NmtxMW92V1FuNmFIdU1LZ3JHQXcxY19yYkdNZkVSVzBHbGRuZ3pydE5jN0xYaExzWXdCMEt3QmlIWXoxTklSMmlVajJnMWFGTVNLeWNkcGowVHd3ZU84RFNPbUZtaW9RRVEyNS1oUG1sRDcxMW9YaHBUbmVQMWdFb1FsZEFpR0VZVTVjU2NTUDhBd0RSRFHSAcsBQVVfeXFMTWZfYmo1cmNXQ1ppdkJ4Y1NVQWhDcnJNWkVIWjZ0MTJvYzB0bVNmTjRBNG43U19CY1V5N2g3Z0NPdXZXRFJ2N3NvOGJOZ21kaF9VWDVfbHZXcFVINmVGbm5SeTJWY1p5MXhaa3pCbjhIaTdkOUpya2ZtNXNvanFMYURPdTFXZXJhS1lTQ0RTcDVVR0lWUTZnVHJVTzNxMk1qRktVaWtyN1c5eVFIendiNnJndTZGeV9YWF84RHFyRHhCM0w0ZUR3V1RGemM?oc=5",
+  "fecha": "2026-12-08T16:29:52+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "0489adc05096b1",
   "fuente_id": "securityweek",
   "titular": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
@@ -3475,6 +3495,16 @@
   "fecha": "2026-12-08T15:57:01+00:00",
   "via": "portada",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "e026f354574635",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Huntress Warns ARTEX AI-Linked Attacks Can Steal Payment Information and Compromise Business Servers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tYWR4YWJldFlfeUtmbUtVbHN1d1JHLWU1TzVac0gyZ3N1SGFVT3NZZFRZNU5GcXN0cU0way1wZVZvSEFRSWp3dzllLTJfbExDV0FHLWlFRkw1RlNrRzZ1NFpmMXHSAWpBVV95cUxOcmpueVZVN2dmM05GQ1VrbE1SVkFyMERXa0FRZGdDUHN2UjBYcHV4cDJ2dlljeVhTc3FsV2d2QVdPWEtQN2p0T2o0N3ZxN3c1ZGxKdFB1Ym40dElVLWx4bVlMY3FNdEpVNy1B?oc=5",
+  "fecha": "2026-12-08T15:56:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "23aec0eecacbb8",
@@ -6008,6 +6038,16 @@
   "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
+  "id": "b9ef8e50af7653",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Hackers Flood GitHub With Fake Windows Apps to Spread Password-Stealing Malware",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jMUs4TWNxd1oyYy1NdzBpaW5PdjhEelFtMW5icnRVcXNWdWoxMmVXX0MxbHhwTnRjTGg1b0JVWkdkaDkwbElCaXEzSU1MWWM1MlVpbHM1QkVHQkFE0gFiQVVfeXFMTWhqa1RmTm10ZFo1OFdVVDFnUmd0cW92M0tGUEIySjRmdlpvbnFfZWtCNzBGNEJPWktiWWpPLVQ3WVFNVC1udFNRb2g3cmtTaVRINHN5alRUWWR1X0dKYndVQUE?oc=5",
+  "fecha": "2026-12-08T09:19:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "5cad3645547612",
   "fuente_id": "cyberpress",
   "titular": "Fortra Revokes All Cobalt Strike License Keys Following AI-Driven Cybersecurity Incident",
@@ -6328,6 +6368,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "a2737ff47ccb45",
+  "fuente_id": "cybersecurity-news",
+  "titular": "cyber security news Archives",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hRTkxT3VKOG1NM2xDQ0JEUFVmeWRoS1M0T0swMTh6TnV4V1JLNEZhcTNvNXRRejZrLVdRZHgwYmlPdDloU1NTNWZsSTFUYm1zcUR1WWdfN0hYY3UwZmVGT0lJMm5yWlgxUmFCZ29qRnJNMFoxdlg4?oc=5",
+  "fecha": "2026-12-08T07:34:27+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "0a1af13931e16f",
   "fuente_id": "thehackerwire",
   "titular": "CVE-2026-129608: JP1/IT Desktop Management 2 Missing Authentication Flaw Permits Critical Remote Compromise",
@@ -6448,6 +6498,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "07b07b448cbdf0",
+  "fuente_id": "cybersecurity-news",
+  "titular": "XDR Platforms for Startups: 10 Leading Options in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE9PNFdPUmVlM2dJbTAtNlQzOUxKZlBPTlVLN2x4czdxWlE4ODBkMTZNSVotVWY4UDR0emNNUk5rQThxTi1hcmxxbDJxbjgwVWhkNFRvT0F3bXZOaTRlMUh1NXE2Ti05b3drcUV3Mkd3WElBVFJEYUJ6RFpHSWltaFBtRi1QcXZOSnlDNQ?oc=5",
+  "fecha": "2026-12-08T06:51:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "96d1d11c190653",
   "fuente_id": "industrial-cyber",
   "titular": "Data center cybersecurity gaps spill into OT/ICS environments, putting operational and critical infrastructure at risk",
@@ -6498,6 +6558,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "feda9a71c281e1",
+  "fuente_id": "cyberpress",
+  "titular": "Critical TeamViewer Flaw Lets Hackers Execute Code Remotely Without Authentication",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZEs1NmduaF83V1FGdkMyS2o0aDgtWHpnMGFXa3Q2T2NwaElUZ0lnZi14a3lMNUVHNnRBc2hKclZjMG01YUZ6UkFlbC1QdjN2cHdSSzJzNno5a2I20gFcQVVfeXFMTlBkSzU2Z25oXzdXUUZ2QzJLajRoOC1YemcwYVdrdDZPY3BoSVRnSWdmLXhreUw1RUc2dEFzaEpyVmMwbTVhRnpSQWVsLVB2M3Zwd1JLMnM2ejlrYjY?oc=5",
+  "fecha": "2026-12-08T06:19:03+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "8890fd1fddaf1a",
   "fuente_id": "cyberpress",
   "titular": "Nestlé Investigates Cyberattack as Hackers Demand $80 Million Ransom Over Alleged Data Theft",
@@ -6546,6 +6616,16 @@
   "fecha": "2026-12-08T06:10:57+00:00",
   "via": "rss",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "dea6e68167e7be",
+  "fuente_id": "cyberpress",
+  "titular": "Hackers Use Fake Windows Apps on GitHub to Infect PCs With Information-Stealing Malware",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFWUFCbk9UbmhuVHJNdWg0VHBDWEdnQlZqeEFiMGhjMDV5cWQtNTZhTGRWRDBDanZoRllmb1ptNWVBV0R5bGpubkdlWFVsRnpvYnlEM2hvWTdKNW9iLU10M9IBYEFVX3lxTFBFWUFCbk9UbmhuVHJNdWg0VHBDWEdnQlZqeEFiMGhjMDV5cWQtNTZhTGRWRDBDanZoRllmb1ptNWVBV0R5bGpubkdlWFVsRnpvYnlEM2hvWTdKNW9iLU10Mw?oc=5",
+  "fecha": "2026-12-08T06:08:32+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "97fc45147ba535",
@@ -6768,6 +6848,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "cb534e16589816",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Ether Wallet Security: How to Protect Your Keys, Seed Phrase, and Access From Attackers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOEp0RXRLTHEyNXotMVREcm5kSDRGY2JqZ1dLbTg1cTF6bGJCWmJrNERma0pzRFFfRDN5bWhjZnhVMWRacHpMblVVdzRSV0JmMFo0Wll1NVJmTGtrQmZqU245djFjMmpENjdWRjNyeWVDV0VrUUVWalRFX2pOT0xlazRoUFJxRWFZRTBsR3hYdnNsRHJPUmo2a3hJeEw5eldPS3l6cGVzeXdZVy1KUHg1RXpCR2lMMjdER09v?oc=5",
+  "fecha": "2026-12-08T05:55:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "3c4b2037f840f3",
   "fuente_id": "yahoo-finance",
   "titular": "Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report",
@@ -6776,6 +6866,16 @@
   "fecha": "2026-12-08T05:51:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-08T22:11:32+00:00"
+ },
+ {
+  "id": "39f6b47810e19a",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Why AI’s Memory Hunger Is a Cybersecurity Problem, and What It Means for Sandisk",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWdId3NUbTFULUdsTktSUWhNQ3l2alJ2RlpmWVhneHNNc1VhRTJyS3dxZWhjYlk3bFFhYlhmU2lBS2VYREM0bC1kU0ZPOUpQRVVuNnpLRWs1X3JXVm9GSzE1V19ZU0FkajE3Y05vRHp6Ym9wQkdXTlFvNVd0Zk5fVlNTWXp2bWdUdlhHYkE1ZlpfQXlZWTc3SzBCQkxaQ000cFZubEtjTlA5bGxEdTVPaWJSRQ?oc=5",
+  "fecha": "2026-12-08T05:50:01+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "27839746c6f08a",

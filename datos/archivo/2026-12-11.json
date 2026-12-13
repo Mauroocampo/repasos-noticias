@@ -20,6 +20,26 @@
   "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
+  "id": "321bf51ec4adea",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95RTh3WXJxLV9HWlktWDdOQ09qM3FTSTF5SzFLam5vaHFfUVpTbWI2MVMxWkQ3Xy1maWVtSE5BaWFJUE85RjJfME0zXzVzQkZ5b0p4TFFxRVByYjlzTWZCYlYxZXJtaGVOQ0tvLdIBckFVX3lxTFBuVjVGdW5zajd4MW9kNHJKaUdxR0QybGltdjFrSnQ4RFM3V0VTSGF4NzFFb2tFc1E0THBXZzB2ZmFsWVZHcDZ6ZGZNeENKZV9wTVFISElyVDZKQ211NXhYQW5aTG9qU2pHTUJaX0NOQ2FMdw?oc=5",
+  "fecha": "2026-12-12T04:33:17+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
+  "id": "0c67db1faadb64",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wcjJSWE13OTNDbVI1QnNua29EeGVLS2dyaTVCanVzSDg5RHBqN3dVNDA1bWZsSEd0YzBSZzFkbFhwQnBsTGFzaVhwdXh4SGYxOUNWWTNDaDRtTU80N3BYRHlTUW56OHBFLWow0gFwQVVfeXFMTm5hc0dGbDBNbk9odUdYTWdVZk54Y01BNm14V1NTZVFaZTJBYW1yVEx4Mi00R21rNjZia2pLWExFVWsxdXRKNFpsNVhKVlRReUo3dnhkd29sZFZ2WXVrYkxiVlppM0c5UXR5QjVNdmFWRw?oc=5",
+  "fecha": "2026-12-12T04:33:17+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "cc3d7944b40cdf",
   "fuente_id": "cybersecurity-news",
   "titular": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
@@ -1033,6 +1053,16 @@
   "fecha": "2026-12-11T22:26:15+00:00",
   "via": "rss",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "1c835029197a47",
+  "fuente_id": "yahoo-finance",
+  "titular": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjl3eGlVSHo2NkVoSVhfZFRmQlpzS0ZjVWNidGJfOEhOMkZrQk1oaUVqZXoxbDhaemNsTVc0QjhJRzFXYVQxSFQtN05wNDJKQU5uTWtMTHA1YzVBTWktTTRLQmVaNkc4Y29OTFFoME11ZFY4UVZmWU1YTVhDa3ZvU3ItdWZKZE5OSWxEV282bnlBNEk5?oc=5",
+  "fecha": "2026-12-11T22:25:17+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "98e374dd552990",
@@ -2339,6 +2369,16 @@
   "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
+  "id": "2c1a53c93cebcb",
+  "fuente_id": "yahoo-finance",
+  "titular": "Huntington investigates claim that hackers breached systems",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeElZdXFLMU5QLXN4Wk84MFgxcW10cTVqajh5enFyVTJsUWRNN2tMQUlyVDBHeXUzMmJWNU5yNi1VMTFRTXREX0dpMVA1OHJWampUVlJHbVZPU01XUi1vS29yVVZPTGZMMFZQaDBjTUtDUnNtYVdOekFTY2RkS1RTNnB1eXdUZ3FTZXNack9TbzlYR0ZrN1N2UGxNdEtnU3NQU0NQWDcwTERNMG9iTDJ3?oc=5",
+  "fecha": "2026-12-11T19:22:09+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "89db18cb945891",
   "fuente_id": "yahoo-finance",
   "titular": "Principal Financial Group outage: Is your retirement money safe?",
@@ -2717,6 +2757,16 @@
   "fecha": "2026-12-11T18:25:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "074e1a8eba7cf5",
+  "fuente_id": "yahoo-finance",
+  "titular": "JPMorgan Chase (JPM) Loses Daniel Pinto As Jamie Dimon Successor Search Continues",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3Zmc0pkNlZGZDhubGl3WUxfYnJ4MDR5cW9Zd2RGY3h5VkVGenNxSTVGQlhGMzVBQkhhWVc1WUdXd2NFQUd1SzJyTS1TT0g5R0k1aHdQeHpLZnVnaThTRlcxTFdQZE5SMXRLMWFubzVySG54QmJtUzlscW53YjQyVUpNcUJmajM1UmIzWTIyU1RGSDRLUFluR2xWY28?oc=5",
+  "fecha": "2026-12-11T18:24:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "1bec2e69445c2f",
@@ -3101,6 +3151,16 @@
   "fecha": "2026-12-11T17:18:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "a55437cf73a3f0",
+  "fuente_id": "yahoo-finance",
+  "titular": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGRKTWhvVl9JUmxRSlI2X3dLd01QWHRZbGthVE5LeFBRX0hoVWEzcjRFSVV2dHdqeTg1OEtSZ2tPbjRlYnFGenM4VU5veFY2QTdBYjBoQURWcFJ1eDBjY0M1Y1lDVlBrYTIwVlNBZVdNOU02RElhanh1dnIxZURvY056S1M5R19mcGlGbg?oc=5",
+  "fecha": "2026-12-11T17:17:32+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "1528915ac68295",
@@ -3625,6 +3685,16 @@
   "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
+  "id": "18344f1b575a55",
+  "fuente_id": "yahoo-finance",
+  "titular": "The 3 Best Dividend Stocks to Buy for 2027 -- Including Pfizer (PFE)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWkNRVzJPQnozRWtWcVVtZXplMDVHeFBiREc1cU50ZnloamVPMS11Z0VyWkpFYmFPRnlyblY0T2UySlctY0RsQjRQQl9LZlhJbnphRU5vRlJYbGhHUUF6MXUyaEljaVh5a1R6M3Y3OHgyZC1YS0xLZzdxdXBaOW1OTmFGdGFtMFZnckxxMG5VMHhuN0pLSVE?oc=5",
+  "fecha": "2026-12-11T16:35:01+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "590574f8013017",
   "fuente_id": "unite-ai",
   "titular": "Puneet Kohli, President of Application Modernization at Rocket Software – Interview Series",
@@ -4146,6 +4216,16 @@
   "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
+  "id": "c1dc9b2ba81cbb",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaYXJubGFmUmxMcmk5eE1ITzhZMkF5N29LRUNkbUpyMDZhZjhXaTl3a2hUcTFQMW9VY1MzaUV5Z2JxV3Q4djA5OTdzMzEyb0paSXFFaG5aaVdlZXfSAWBBVV95cUxNNFpSeVBfWFkxUGJzcnE5NXBuUTNCbi1ldU15MVpoWkxpdEZyV2l5V0M5dFFNaVZqS21OVTV5NktSUnRCcURIYlhXMDUyREt5UG1IMHYtOEVUTjctOFUwOW4?oc=5",
+  "fecha": "2026-12-11T15:43:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "e1335c7b27a6cc",
   "fuente_id": "cybersecurity-news",
   "titular": "Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates",
@@ -4505,6 +4585,16 @@
   "fecha": "2026-12-11T15:00:17+00:00",
   "via": "rss",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "5b02c97c7c71c2",
+  "fuente_id": "business-wire",
+  "titular": "Dune: Part Three (Original Motion Picture Soundtrack) Music by Hans Zimmer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMzVIVzQ1ZDYzb0dmbmRiUmZ5UHIzTnBza2hQMW1kVDdvMFNWcmNIMFF1MFRCbUlIQlJrVjg4Q1htMC1UT0N2QTY1RThKa21uVnkyOXlRU0dNanZzVHA3Vzh6WXJvRmpZU05CcEZ3aWRNckxzNTY5enFySlFSd3JacmtuWmhQNS11LTFhYWdpX0lhZEgtZ1BzcHVOYTByMUstVXFlNUVTOWRSUVJER1N4MVNnX0pFLVQ5c0x2dTNNdWJWRkplQVFZ?oc=5",
+  "fecha": "2026-12-11T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "dac7869d349418",
@@ -4877,6 +4967,16 @@
   "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
+  "id": "4c1cfc7806e243",
+  "fuente_id": "yahoo-finance",
+  "titular": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEpkV09rVjQzRURBZjkyTFU1SFVVTWVvd3pFZXJxRmhCVWFQLV9wMkNod05HM3VQZUhmMlNjTTVtNERoc2NvODZZNmRiMWZxSUhNcktTUFpkSEZESDcwaHBHRzBJWEtaUlNhOU5abXUwT1B6U0lBM3c4MFRfUjdwZi1ZODJEZ094Y2tEaWhIU1dTNkhYUHNqZQ?oc=5",
+  "fecha": "2026-12-11T14:17:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "e3f34878ebdd56",
   "fuente_id": "la-republica",
   "titular": "Emirates, Turkish Airlines, ITA Airways y la aerolínea low cost de Lufthansa llegan a Perú",
@@ -5025,6 +5125,16 @@
   "fecha": "2026-12-11T13:58:05+00:00",
   "via": "portada",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "95d3357f7a34ba",
+  "fuente_id": "yahoo-finance",
+  "titular": "The Blood Thinners, Cancer Drugs and Vaccines at Your Pharmacy: $90,000 Across These 3 Drugmakers Pays More Than $3,700 a Year",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWXhJZElBQ2JuWnQ1dVdqRGlMaW9mQ3ZqdGJwajRSck9zSkdnYXptWGhHRVQzenVIaW8tTXlQbm1CLXVYdU9yeS05UDJuWFVpNTVqS1lsX0piVTFISV81T0p4ZkdlZFpqd2dmVDQ0ZWxfZERVYzJ5dVpVdl9WZFRDZTR5R1lhbzBwS1FXaHljZWc3R3BJd2hGdllIUzRTdw?oc=5",
+  "fecha": "2026-12-11T13:55:08+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "24eee2914903a0",
@@ -5296,6 +5406,16 @@
   "fecha": "2026-12-11T13:13:15+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "36e0548ea9cf4b",
+  "fuente_id": "cybersecurity-news",
+  "titular": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sUWdNR29kNkttMFFzSEo2clNGWDYzVjJFN0lpMktkeXhzNVlwdnM1dy1YcjU5UnNyM0ZaUzJuajVxdTlETnNfQ1owSlBuX1V2dGfSAVdBVV95cUxPQll5QjFjR0FNZXlxbHRMZE0xblpBMFFzdjBBSklTdnpxemI2T2M2aGs1LS1mSkZxcVBhZTFSNENEMk5vMGF3MUdmdVAxSFp3QUpLUzQ5WXM?oc=5",
+  "fecha": "2026-12-11T13:13:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "9d66d2cea98860",
@@ -5958,6 +6078,16 @@
   "fecha": "2026-12-11T11:59:56+00:00",
   "via": "rss",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "127ca35e61260b",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Alexa's Security Debt: Why Amazon's Loss-Making Echo Is Also Its Biggest Smart Home Attack Surface",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3B2N0U5T21SNkM2ZnQ4THpFUy16Ty1pajEzOGp4eXlmTzRKTjNnN19qZXI3NHJYck1hN2I1SWQ1YXN5WHlVUG9LUE8tNk9sMEU4dXdCQ3pHWjFBVUhOZDM0QXVwN2FITEo5a3dmMTh6NU9aTnRiRUwtaDZRbUh6cHhjOWhJaDl6TkpzN3hxSWVZcnpwMG92VUZWb2tPR2tCcmFfelhObktNQWFVZVE?oc=5",
+  "fecha": "2026-12-11T11:57:32+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "7dc6c580fb369b",
@@ -6810,6 +6940,16 @@
   "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
+  "id": "5844c41142cb0d",
+  "fuente_id": "business-wire",
+  "titular": "FromSoftware’s The Duskbloods Launch Date Announced at The Game Awards 2026, Coming Exclusively for Nintendo Switch 2 on March 18, 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUGUta0d0TEp1dXNqSWZic1ZQc0Q1OG9mMW5kNjduaVgyekxsa2R0QUFQMGNic19HR3FOeC1fOG1UOHY3Y3RxOEp6cE5iakdXdlVYSlBlZnd6cHBvNl90NDRCVGVsYmVwMkNhT3JqRlN0cjB0WVdDRER6dDhaRFh1OGRzSTRCWV9JV2laTEhhbDZ1ektFUGwwTS1ZNWNWSVFRaEJ2ZnhVb2VteVRHY1hZNDQzb3FfbV9mUDVfT29DQkRMM08tck54UDJwZFFoRWNveGtZcEhYSlBSeTJHelc5NlFPN1JLWjh6RlNmQTBPNl9GbXRMTURKRzFwWU5RZU8xNEJEVmdjWXBCV0pyY25sbVF2TVNoeHlw?oc=5",
+  "fecha": "2026-12-11T09:16:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "f96f7ac00a4472",
   "fuente_id": "it-brief",
   "titular": "New Relic launches SAP observability cloud edition",
@@ -7280,6 +7420,16 @@
   "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
+  "id": "4c1351d9b454f8",
+  "fuente_id": "cybersecurity-news",
+  "titular": "SOAR Tools for Small Businesses: 10 Leading Options in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BSnUyblFGeC1uZFl1V05QU0ZGYVpVb28yWE9vMFJpbmFXVkV3clBXZnpCYlRzQjl1NlBBM1pFQWY2eXpuX2dnWVUxbl9YaDdqVmhyWlE4X0VKaG4xOEZkaFQ2N0w0NlhJcWRtd05BcWdydnc4aDItMWhlYw?oc=5",
+  "fecha": "2026-12-11T07:37:41+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "73f7983d2c8acb",
   "fuente_id": "cyberpress",
   "titular": "Top 10 Best XDR Platforms for Startups in 2027",
@@ -7490,6 +7640,16 @@
   "primera_vista": "2026-12-12T03:56:00+00:00"
  },
  {
+  "id": "2bfe682f81f4f8",
+  "fuente_id": "cybersecurity-news",
+  "titular": "US University Offers First-Ever Healthcare based Cyber Security Certification",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCTUJoSXJNMENqZ2xoY2RuOXdWdW5OWFE4ZGx6b0xFbGdDMGFJLWJKbVZVaUttZUdNSlg3OXRYcGhzaFZad1QxNEQ2TDhiZ2RCeUJYS0hRaTZPMWpYU0tURDdFMERha29fS0k3VTZzUUfSAXBBVV95cUxQQk1CaElyTTBDamdsaGNkbjl3VnVuTlhROGRsem9MRWxnQzBhSS1iSm1WVWlLbWVHTUpYNzl0WHBoc2hWWndUMTRENkw4YmdkQnlCWEtIUWk2TzFqWFNLVEQ3RTBEYWtvX0tJN1U2c1FH?oc=5",
+  "fecha": "2026-12-11T06:46:45+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
   "id": "59dd391215088c",
   "fuente_id": "industrial-cyber",
   "titular": "Caspian Raven targets energy, defense and government organizations across Caspian region, Check Point finds",
@@ -7678,6 +7838,16 @@
   "fecha": "2026-12-11T06:13:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "fad8272be776f8",
+  "fuente_id": "cyberpress",
+  "titular": "Critical Apache HTTP Server Flaw Lets Hackers Execute Code Without Authentication",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4UjVsb0d3aF9vcUthZ0ZINjN4c0o5cWJFWmJ3RndFNWR3d3RSREFabkpsam5yS05rekVIdU5RRGVpX2cxZWE5Y29fWl9TU0VjYk1zRGlmTjk0U2VlSUk2X1hHbml2d0Vvc0HSAWpBVV95cUxQeFI1bG9Hd2hfb3FLYWdGSDYzeHNKOXFiRVpid0Z3RTVkd3d0UkRBWm5KbGpucktOa3pFSHVOUURlaV9nMWVhOWNvX1pfU1NFY2JNc0RpZk45NFNlZUlJNl9YR25pdndFb3NB?oc=5",
+  "fecha": "2026-12-11T06:10:46+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "366b143fde5745",
@@ -7898,6 +8068,16 @@
   "fecha": "2026-12-11T05:58:59+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-12T03:56:00+00:00"
+ },
+ {
+  "id": "d31414ce0acabb",
+  "fuente_id": "cyberpress",
+  "titular": "Critical Citrix NetScaler Flaws Could Let Hackers Execute Code and Gain Root Access",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VYWJFa3BMN2x6SmQ1YlpCR0JnbGNtcWxkSVE4TEp5eHE0WTMwM0VIXzNnaHFBUXZNc1hJVGpnV2JYVnpfa21feVhBOVhyenB5MmxiOWJoZ1F3NXVETUFCM3pEY2dmNlp4VXFRMUdR0gFuQVVfeXFMTlVhYkVrcEw3bHpKZDViWkJHQmdsY21xbGRJUThMSnl4cTRZMzAzRUhfM2docUFRdk1zWElUamdXYlhWel9rbV95WEE5WHJ6cHkybGI5YmhnUXc1dURNQUIzekRjZ2Y2WnhVcVExR1E?oc=5",
+  "fecha": "2026-12-11T05:58:59+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
   "id": "499c04424a168d",
