@@ -10,6 +10,16 @@
   "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
+  "id": "083d3ad8879b23",
+  "fuente_id": "oms",
+  "titular": "WHA28.14 Contribución de la República Democrática de Viet-Nam para 1975 y ejercicios sucesivos La 28a Asamblea Mundial de la",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSndRQkEwNGVVS095MHd1VThkVC0tMU9mZ1lpNUFQWDRvTXY5WC0yUDhwcDl5dHVyWHBmSDZPdFRmMU5tYTVsSXhSN2lUTENOeVhUWmNaY2R6aDViNjFfWVN6TnlpbVBTQ0JRNHhNd2JwYlVWMkdweDJxTF9ZMV95MUFlTktlRVhZUUU1aHEzdU51QVNzXzY0?oc=5",
+  "fecha": "2026-12-13T04:48:09+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
   "id": "ad66c4cb87c8b4",
   "fuente_id": "el-heraldo",
   "titular": "Atentado contra dragoneante del Inpec en el barrio Santa María, Barranquilla: sicarios asesinaron a su hermana y dejaron un herido",
@@ -38,6 +48,16 @@
   "fecha": "2026-12-13T04:27:14+00:00",
   "via": "rss",
   "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
+  "id": "301cda3d5c9fbb",
+  "fuente_id": "yahoo-finance",
+  "titular": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVDbEFZS1J6SXB6eWg3UDBEb2RkY24wa3F6SFhja210VUhRWktFMWswUGpTc2pVMmlBdE1sTWFNdlBvQTM3b1pXRTExY0V6cnZZcVptQk5SN1hYc1BPRDlUM2RpWTZUeWQxcTl2VkQ2TFBObTJzbklGR05JMGZvUGhKYVJfMGhQWFg2N3dtczJGbmZFYmE3NXIxOUtnRHM?oc=5",
+  "fecha": "2026-12-13T04:22:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
   "id": "0eaf2aaa6dc80d",
@@ -228,6 +248,16 @@
   "fecha": "2026-12-13T02:32:08+00:00",
   "via": "rss",
   "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "2fc7ba53f20b04",
+  "fuente_id": "yahoo-finance",
+  "titular": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTW95T2Q5VXBSNmt4SHJwZmJGazFMS2Z1S0V1aU9nTmdMb0ZieE5yMWM0S1B5RjU3N3NVOU9JOFB3ckVNT2g5WkdQNDZtV3VEZXE3UFRZUTlQdWFwQVFDdzBSaXhmelg1eHJVVDVmM1BfTEpXdEZVcHVQTGdId3diVjFaa0xGTnVtRUg0elZIcFhmSmlyOERnOTBUT1Jhdw?oc=5",
+  "fecha": "2026-12-13T02:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
   "id": "c39d813632d5a4",
@@ -441,6 +471,27 @@
   "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
+  "id": "da6d07c97bc3f0",
+  "fuente_id": "yahoo-finance",
+  "titular": "Anthropic raises a red flag weeks before training its next model",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeTNyYmh4REV1Z3JiTG5DR2RlWVZOejY1VHNxOGRFVDJDRHk1bEl1ZXVmM1VsVm4tLXVwODdjVWJsdlpOMXdaZGp0V25rY2Q2dGFsNU9UM2FCQTJKVlIxbk5QSG8xRm1aeEhuUkFnbWQ3YlVvaWxMSWtSMTdzWk5kaExIRk5FYzd5ZzEwQ1VqV3puMFVMcEZuLW9mMA?oc=5",
+  "fecha": "2026-12-13T00:37:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
+  "id": "926232f021c8f2",
+  "fuente_id": "el-universal",
+  "titular": "«Gokú» es invencible! Yeison López rompe dos veces el récord mundial de arranque en Doha",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/12/12/goku-es-invencible-yeison-lopez-rompe-dos-veces-el-record-mundial-de-arranque-en-doha/",
+  "fecha": "2026-12-13T00:32:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTUNnTWdtR0wydjVFbnBoMVNJMFJwTzJOb1lSejhOTi1hbkxfSmdjVDJEbzAwWFJ5d2RKaW1GbnlTM3N4NWRrVWxBRl9aaUJfM1o1bGZob0laQVA2d3RlLWVvUHlXdU1lblg3YW9zLWhidlc3S1otSFI5OVRiS0E4VU9YQ25tQUg3N3Z2aHY1YlFaUmVpUER2dnhldjhXYmhueElnZmQzWHlhRFFMNl91ZEFCNFJ6dlkxODFIVFlaeW9wOThaRHl6ZUtTcTlsYS1uZ3NN?oc=5"
+ },
+ {
   "id": "23da9384cf8b5a",
   "fuente_id": "thehackerwire",
   "titular": "CVE-2026-150649: Letta PostgreSQL Misconfiguration Exposes Database Superuser to Remote RCE",
@@ -550,6 +601,16 @@
   "fecha": "2026-12-12T23:30:54+00:00",
   "via": "rss",
   "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "aa2beb0a340992",
+  "fuente_id": "oms",
+  "titular": "WHA26.15 Estados Miembros con atrasos de contribuciones de importancia bastante para que resulte aplicable lo dispuesto en el Ar",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ3dUMEdxLU5XNGFOQ1FQYVkyU2d6TXp1c3JnTXFvYlJJR2hWa21qRjB4YUFlVnpqM2drNGVLcldHY2o2TmV1UW1DVVBLdTVZeV9ic1QwTVZBZG40RHNfUnFrM1FqYldrUnF4RDU3NGN3dkk2OVhCSEJEWGJHblRlNFpLUDNCN1pGZlBpUEM1STZCN2ozMFJR?oc=5",
+  "fecha": "2026-12-12T23:28:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
   "id": "a9057b22d1f0c7",
@@ -853,6 +914,16 @@
   "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
+  "id": "47a55292f9df4d",
+  "fuente_id": "yahoo-finance",
+  "titular": "PepsiCo weighs CEO succession and strategic overhaul as stock, US sales lag - WSJ",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmljTDlnc0ZsVDFqcXhTWEhXNlFjNkR4dy1Bd3ltbnpaSW85UGtkY012czd5ejhDbTZNam9wOVpfT2xVV3MyOVZHM2ZZZVd6SzhLUnkwOVZ0U1A3elAzOEF0VF9tdGdJWjVMaElKc19vZDluUDlwM1Q3cDEtNTYyQWZJRnhxWUZlRk5Lb2FHRzFPTE1sUkxrWXJhVHZpZkxMQm9INnZUbw?oc=5",
+  "fecha": "2026-12-12T21:43:43+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
   "id": "5ef4e911711578",
   "fuente_id": "el-heraldo",
   "titular": "Policía incauta 120 kilos de pólvora en una vivienda de Rebolo",
@@ -871,6 +942,16 @@
   "fecha": "2026-12-12T21:35:53+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
+  "id": "cd426c904e2ee1",
+  "fuente_id": "el-universal",
+  "titular": "Bayern Múnich, de Luis Díaz, con la obligación de ganar, Borussia Dortmund hizo la tarea",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQzN5djB1aVZvOWloenpvbXJBQUtIYTRGdVhMMWFlNzhWc0JxUlpIZW1GeWxLbXIzaVF1a0FpUENCOGxLcnFmZjQwdVM3SllacXBDRFRxc2VjSk95Sk1YeUJqVXdYWk43VHcwelE2RV8xV2dxMUtNNGI3aVMxR2VYREd1Q2tFODhRR3FYMERxR1FSdVRWUW04WVJsanhVNHhtSy1pNm94a2NUR0tKMnE1Ukc5ZVVReFdTcWU3cEhSMzdza01TbXBvQUc5Q0RJT3E5R3Nn?oc=5",
+  "fecha": "2026-12-12T21:34:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
   "id": "d09bb9515ffa94",
@@ -1395,6 +1476,16 @@
   "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
+  "id": "282242a5157af3",
+  "fuente_id": "yahoo-finance",
+  "titular": "Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% Lower Power Bills",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVN5ekRYN2xxUW9VQkxnUjdwNEVDeFlKamNKMFB6b19OWk5BektUNUx2YkRkZDBsZEY5TE9BdmhBbnd4bzBHSUJtZTJWMFNrOVBxWVBueUtnN09WMTIzQm9GclJWNFA5eWdDUjIzUlhjbERmUDJreXRCQXdwX2gxTVJUMHdjM0JJTUVIcnFrUGZycjdMeHQ0?oc=5",
+  "fecha": "2026-12-12T19:00:08+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
   "id": "b8771565988ee6",
   "fuente_id": "la-republica",
   "titular": "Panamá alertó por fuertes vientos y olas de hasta 2,30 metros en el Caribe",
@@ -1583,6 +1674,16 @@
   "fecha": "2026-12-12T18:06:17+00:00",
   "via": "rss",
   "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "72129d26b243b1",
+  "fuente_id": "yahoo-finance",
+  "titular": "Trump Signs Temporary Spending Bill to Avert Government Shutdown",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXpLWUI3UENqV21waUNpN1hTVng0YTdkTXByYVZlOUtDY1F0NzJWYkszWDg4cnNpdXBYVXZHZnpxWHczekhWeEd3TGNYQlMwYjAtdVNnVEJobUoyX2RzRTcwbjNTQ0pPaGhydFU1aTczSmNkNVpSQ3YySGg4MkNhS18zcUNJc2VZWHJySGtKWGxxUmVRWmV0eG5rRXNua3BDZVE?oc=5",
+  "fecha": "2026-12-12T18:03:49+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
   "id": "91f7350273a93e",
@@ -1804,6 +1905,16 @@
   "fecha": "2026-12-12T17:02:41+00:00",
   "via": "rss",
   "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "1a2117ab966f58",
+  "fuente_id": "yahoo-finance",
+  "titular": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1Uwdk03cjZzWlBXbnlZMW55OW10d2VYZlg1VmphMDF3NGFlWmtCMC1rclJ3ZzI2U29wNlFpdzZSSHBpa2w4NDh0M0x5azd1NW05cm5ZNW9TbXg0ZDVSTUs2cGd3VkJPNU9hNUoyMW96T2JSMC13bkc5eGNQNEN3Z29UazltbzBDblNBVlBsaC1iZldmT01pZWJR?oc=5",
+  "fecha": "2026-12-12T17:00:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
   "id": "bffba94bf39b32",
@@ -2097,6 +2208,16 @@
   "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
+  "id": "d1c7a158c4adda",
+  "fuente_id": "yahoo-finance",
+  "titular": "Costco's $30 Dividend Is Paid—Now Investors May Get a Better Entry Point",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWDdCdlc2d25FWnNMenA3NFk5eDBTTldKOEg5R3BaYkRWMjdXWWFvYzlZclk4OTV5TmgxQ1hReTNWd2RwY2pmcXVzS3YtNncwQS1ERXk1a2x6dEVmMnJkSy1yOTd2dzA0TkYzUFZYX2VOZ1ZnTkJIUnEzTVd5S2hLcWNGeE80ZE5HMHBxQ3R5N2J0RnJTUTNyRA?oc=5",
+  "fecha": "2026-12-12T15:55:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
   "id": "b120eb1df5dcfd",
   "fuente_id": "el-heraldo",
   "titular": "31 personas con discapacidad visual reciben certificación de su proceso de rehabilitación funcional en Barranquilla",
@@ -2215,6 +2336,16 @@
   "fecha": "2026-12-12T15:25:18+00:00",
   "via": "rss",
   "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "5eeda4d26f26b6",
+  "fuente_id": "yahoo-finance",
+  "titular": "Warren Buffett Paid $1.3 Billion for His Coca-Cola Shares. They Now Pay Berkshire About $848 Million a Year in Dividends",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONThhTFgtYm1tdC1BOUpvZE5jOXF6Q2xhUFlpbmk5Q0REN09GOE1yQ0Jfb0pneFU2Q0xGbUY0Nmh4UDhOYVlTbVZieGxQVmNjbGF6QW5yTUtnM1pxRmxxQVJFN2ZENy1zaTctVHdJVlRnZ0lSa0x2Ry00RXE2Y0NFUUNFaVY0SG9vQk8ybEJGSVl6Zw?oc=5",
+  "fecha": "2026-12-12T15:22:35+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
   "id": "e17647f1ea23e7",
@@ -2345,6 +2476,16 @@
   "fecha": "2026-12-12T14:41:09+00:00",
   "via": "rss",
   "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "242a1c4e87fc47",
+  "fuente_id": "yahoo-finance",
+  "titular": "Here's how much new retirees can safely withdraw from savings next year",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbzlER1BBUlh1TF9qenotRld0YXUwcGc0V3NGRXJ1NTVyTkpuOXMwQWtvZFlWUVhLcm80TENLZEZadG1ZTHFsLTAxVlRjOS1xeHhIRy1nU2VLWTRGVzl2c29EbFdTSzd1U09Bb001QkhzRFV6cm9FN21Xc0FmWjRFckJPTzRVSVU0NVBPa1lUdk1tcHZUYUpJRG9pOWsxcWo2Zmw1NEV0WnQ5aWwzcWh2S19FTHc2bkZLTWZPVmYxNVRiSFdZdGc?oc=5",
+  "fecha": "2026-12-12T14:35:26+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
   "id": "e89a1d50541a3f",
@@ -2547,6 +2688,16 @@
   "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
+  "id": "112df8efb1acee",
+  "fuente_id": "business-wire",
+  "titular": "Final POLARIX Seven-Year Analysis Reinforces Polivy Combination as the Standard of Care in Frontline Treatment as Genentech Advances Innovation Across Diffuse Large B-cell Lymphoma",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOdEUxS1R1Y2pMb0pXbXhfWVJCYkVDZlA0cTJBZmJ2bHA0bWQzaFpRQXFVSDh4bWNlRW11OUNXWDdMSkNvdjN0bnJWVjFsYm9NVmkzQndVMGtZVTJIdHJxOG1ma2JQNEtmYV81UGxTcnM2MlN2SUp4LWpTaHNsM2VPT0dSTkpwVjQ4bXFNRDl2SWlzY2tWU1FQQk1rS29mWm9HQWF5UmlJcnFEYk0xOExWVllDZmhpRjFqblVnNmxWaUU2WU52TGdJaE84TFVBRDNpS1ZCZi03VmZYam1wWWJLX2c5VzdUVEUtZTZlVE9SN0xyY3FqZmlKRXZTSVFydEZrUWI1SXNhbmEtMDhaZ2NiU0kxbW5wTko3eFpjT1FwcDBDMENfaU9NZ0x1N2V3N3p4SGZya3JhSlNFN2xUT1Rvc2hRQVo3dlRkWjUwSlFPaWd6aWZucmVHTQ?oc=5",
+  "fecha": "2026-12-12T14:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
   "id": "8c80792a6bbc44",
   "fuente_id": "la-republica",
   "titular": "El Campín recibirá la mitad de los conciertos previstos para 2027 y dará prioridad al fútbol",
@@ -2627,6 +2778,16 @@
   "primera_vista": "2026-12-08T22:11:32+00:00"
  },
  {
+  "id": "f4afb69890f33d",
+  "fuente_id": "yahoo-finance",
+  "titular": "Jim Cramer makes bold claim about Warren Buffett's favorite",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb3JzdkJ5ZV9kM05LcjVzc1BUTU1XQm5pQ0NKSEE0MTVtNnhuY1cxTzh6NHc4dXBqOFhPeG1nc2ZhSWc5UHl0NWp0akJNc05ZZGFKam45dFZMaVVMRGY2d2tmVEZjRFdvNWNiNDNnOWkyWlpjRWtxdW1CY2FXeUlaR1JQTnhZWm5oVDNmelFiMnhFeV9rOHdF?oc=5",
+  "fecha": "2026-12-12T13:03:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
   "id": "6745ba2fed2b2c",
   "fuente_id": "el-heraldo",
   "titular": "Gobierno nacional invita a los colombianos a visitar Santa Marta en esta época y disfrutar de su magia",
@@ -2697,6 +2858,16 @@
   "primera_vista": "2026-12-13T02:32:08+00:00"
  },
  {
+  "id": "a9198956480c0e",
+  "fuente_id": "yahoo-finance",
+  "titular": "Why AMD Could Be a Top AI Stock for 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkJnQmo2MHB0QzZSLVdHOEwxT2hMa3VsQUpKQmFINHE5U1pLNWtTZDZZRTJVdzVOR1BNR1pNMVFtNG5tQmZFWjlHYjRQTFVKdmpZTFE4M2dsQXNMZlBfcmpUZ0g5ZHliZ3ZCN3NKV3hadDhpNWZnVlZiN3Brek9XU0t5T1luQlJCcmZUUg?oc=5",
+  "fecha": "2026-12-12T12:52:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
   "id": "811f4e69062dda",
   "fuente_id": "el-heraldo",
   "titular": "Vicepresidente y minjusticia cuestionan orden de arresto de la JEP contra la ministra de Minas, María Nohemí Arboleda",
@@ -2745,6 +2916,16 @@
   "fecha": "2026-12-12T12:27:20+00:00",
   "via": "rss",
   "primera_vista": "2026-12-13T02:32:08+00:00"
+ },
+ {
+  "id": "2dd47329c9c0af",
+  "fuente_id": "yahoo-finance",
+  "titular": "Wall Street titan Anthony Scaramucci makes a big 2028 prediction about JD Vance, Gavin Newsom, and Marco Rubio",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYTJzSTF5a3lWaGliaVBIbUliM3NnX3JwSEYzaEdJMG5hcmt3MjVrb1hFcDBrejVpZFcxb2U5R2I1eVhaTmtrV1E5VUl0QzRWS0xtMXNjWlp6bGF3VWtmdE5kTlRweC00RzVBYzNaRkMtR2hLaXhNVHlEcFNsU3ZGdVh3Ynp0MXRUVHgzTFkwa3B6Q19MeTBGb045Y3ZtY1hxUURQUWxEZnBpd3NvT3JwUEdtd0VpbWxkeHJqUTRTZ2xxUVZHbWp1bWNTdGlObFZXTV84dUZhRndoOHJBcUZVS3lEZjF0NnFjRWkwTUpMREtuS0lXTzJqZQ?oc=5",
+  "fecha": "2026-12-12T12:18:24+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
   "id": "cb7ffc9bf67bbe",
