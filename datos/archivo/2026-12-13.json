@@ -1,5 +1,135 @@
 [
  {
+  "id": "8c5e2098a61c8b",
+  "fuente_id": "the-register",
+  "titular": "Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17",
+  "bajada": "ICANN officer points out that European courts are weakening DNS resilience",
+  "enlace": "https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299",
+  "fecha": "2026-12-14T04:50:21+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "af239c2aa4570a",
+  "fuente_id": "bbva",
+  "titular": "Del ahorro global a la economía real: el papel de los gestores de activos y la banca",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWhBbzF4ZDZEckQ4Si1pQjFUdlB0TERwdFMwajdDem5TNktSU1FoUGxsT21vbkZoRVdFbHo0RkNubWhxNkdsOVFTOUp0ZzMxRUM3cFRJWURBcVFhTDVqNjZNdzBMWkZmU0lKeFU3N2tMR3UtQkR5cFY0OXdPVkx4VFlKWDZGRWpub3BxdDdGMzBjVnJSLU1DMnhSTk50T2VIWl9LYjNteHZQcXltV0Vqc2lncm1OQWlV?oc=5",
+  "fecha": "2026-12-14T04:47:44+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "cb4c904db0fc11",
+  "fuente_id": "fuels-lubes",
+  "titular": "ExxonMobil targets 5 million barrels a day in 2027 guidance",
+  "bajada": "ExxonMobil has issued production and capital investment guidance for 2027 and reaffirmed its plans to grow earnings and cash flow to 2030, the company said on December 1. Upstream production is expected to rise to about 5... The post ExxonMobil targets 5 million barrels a day in…",
+  "enlace": "https://www.fuelsandlubes.com/exxonmobil-targets-5-million-barrels-a-day-in-2027-guidance/",
+  "fecha": "2026-12-14T04:46:51+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "d076af581e92c7",
+  "fuente_id": "fuels-lubes",
+  "titular": "Mega First bids for assets of failed oleochemical unit Edenor",
+  "bajada": "Mega First Corporation Bhd (MFCB) is bidding for the assets of its loss-making oleochemical unit, Edenor Technology Sdn Bhd, as it tries to speed up its exit from the business, The Edge Malaysia reported. Edenor Technology Sdn Bhd is a Malaysian oleochemicals company that Mega…",
+  "enlace": "https://www.fuelsandlubes.com/mega-first-bids-for-assets-of-failed-oleochemical-unit-edenor/",
+  "fecha": "2026-12-14T04:46:49+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "78bcab304bfef1",
+  "fuente_id": "fuels-lubes",
+  "titular": "Chile clears Valvoline acquisition of lubricants firm Luval",
+  "bajada": "Chile’s Fiscalía Nacional Económica (FNE), the National Economic Prosecutor’s Office, has approved without conditions the acquisition of 100% of the shares of Luval S.A. by Valvoline Global Operations, saying it concluded the transaction is not likely to substantially reduce…",
+  "enlace": "https://www.fuelsandlubes.com/chile-clears-valvoline-acquisition-of-lubricants-firm-luval/",
+  "fecha": "2026-12-14T04:46:48+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "27ae144de5d12d",
+  "fuente_id": "bbc-mundo",
+  "titular": "\"Aún era una niña y me obligaron a tener sexo con un hombre\": la isla donde las adolescentes son obligadas a tener hijos para ser \"esclavizados\"",
+  "bajada": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos.",
+  "enlace": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-12-14T04:36:41+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "cb8cdc4f1abb75",
+  "fuente_id": "yahoo-finance",
+  "titular": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUlllR0s1bVlkR2JVTXNVc1dMdTBvYlRGSFF1WFd1ajRkdnROWkVkNzVDckpSVmQwWERyTWtwOUdzT3RsTWI2OXM2NUwzdWZLVnc1YVNlcFUtTDJIQXctcTNGZGx0RVpSMmxld1VCVDU1WjhzUnpqb2h4TmtSd0d4NkVFRUtpTzQxNmNyVVB3N09WanJFV1lJaVdQSVdvd2tSUnhn?oc=5",
+  "fecha": "2026-12-14T04:19:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "94e40500e9c7d2",
+  "fuente_id": "futurefive",
+  "titular": "Cars24 Australia sales surge as SUVs & hybrids rise",
+  "bajada": "Rising demand for SUVs, hybrids and EVs helped drive Cars24 Australia's vehicle sales up more than 90% year on year.",
+  "enlace": "https://futurefive.com.au/story/cars24-australia-sales-surge-as-suvs-hybrids-rise",
+  "fecha": "2026-12-14T03:45:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "61929e1ede0fcb",
+  "fuente_id": "wsj",
+  "titular": "Kim Jong Un Wants North Koreans to Use an App to Send Him ‘Donations’",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/asia/kim-jong-un-wants-north-koreans-to-use-an-app-to-send-him-donations-ad5747c4?mod=rss_worldnews",
+  "fecha": "2026-12-14T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "cf8dfc1c961044",
+  "fuente_id": "wsj",
+  "titular": "What It’s Like to Live in a City Struggling to Breathe",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/india/new-delhi-india-air-pollution-459420d8?mod=rss_worldnews",
+  "fecha": "2026-12-14T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "004a79b78b6b3b",
+  "fuente_id": "wsj",
+  "titular": "Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/business/energy-oil/baker-hughes-to-sell-subsea-and-flexibles-business-to-expro-in-3-5-billion-deal-ceb051a3?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-14T02:49:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "1bae678f4ae5bd",
+  "fuente_id": "yahoo-finance",
+  "titular": "XPeng Inc. (XPEV) Shares Pop Double Digits. What’s Brewing?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUkZIN3Y1LVF4eUwwSzZfYVNrR0xYYnhqMGxfWHlBVFhISzJ0TWFXS0h1SnVlRkRtU3h5RGtJTG1qWUtxSlZOMENOUE13YnA2UG5OTHlzd1pBckhpb0trMmVjb3pIaU1DaWRFa2ZRV2JxSTNuQUp5aGl5RWd0Y0ctaXE4eU1KOG0xWVk5bzV6b2FXLTA?oc=5",
+  "fecha": "2026-12-14T02:40:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "7cea962f59f828",
+  "fuente_id": "yahoo-finance",
+  "titular": "Bunnings hack worsens as more consumer data exposed: 'We've let you down'",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR29xVFAydHptVHRFYWM1VURJVllGVWt6cUtKc0dOcng2aWtGTG5Nb0M0MXBnX0RWR1g3ZHU1bnd0WTlHbTQ5dTlLYU1pWEdRVEswUHVMM0Vpd0JFVGptd180allQWkM5NGhvLW80UFF6c254X2djME82MEJQZmQ1dlcwdzJaYUo5SnNSWjNhWnh3QlpMLUQ0SXNNMjBIOHppWEpxYkdUSUp2Q3pWdlNIVnNwZmNnOU1tVWc?oc=5",
+  "fecha": "2026-12-14T02:33:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
   "id": "93e8df8a1d24b5",
   "fuente_id": "mongabay",
   "titular": "Narcotráfico amenaza a pueblos indígenas en aislamiento de Perú, alerta por deforestación de colonias menonitas y conservación de tortugas marinas en México | Lo más leído",
@@ -330,6 +460,16 @@
   "via": "google_news",
   "primera_vista": "2026-12-14T02:19:07+00:00",
   "enlace_google_news": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGhxMERLZlpGLXg4bGhxZVdMRmlnWUxPdTQwY203ZGliX3FFT1BINnBzejRvZ2xuV1llSmdBLUZGR3FMTE1DdldfVkNGTmd4RjhvckhycEx2UFZnSnJJUFFKUWlEeDdwMGUyZXE3cUxpMFVwZmpaQzRTTEVFcmNvM0RfNHkyTHhsNDBaRmZVMk5XdVY2aXRmWWNwOG5JakM4UHk5V0JmVzVrSEp5U2QyR0hvbVdtTmhnSnEzMUg3RGozR0JvbEtF?oc=5"
+ },
+ {
+  "id": "33b02187e1d704",
+  "fuente_id": "yahoo-finance",
+  "titular": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmlaLS01YThYTTNTWEhPWTEwcDJVRlp4YzE2VmdiaktfOHgtQ1dEY1RVTTUtNE5mVjFvUXlKanREbzNSZUZEMGtxOTVCVVlBOHdJOWZxZUdKUERHcHZQUkVDdWtjOFNSYWFweFZSWjJLTXhPa2JNTERER3RGaWY3Wk5xMlNWcFkwOTExNC1EeVdxbE1CN0Z2UTJYSUlsT2Fu?oc=5",
+  "fecha": "2026-12-14T01:13:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
   "id": "72ebbff4564512",
@@ -683,6 +823,17 @@
   "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
+  "id": "2235a291b64233",
+  "fuente_id": "el-universal",
+  "titular": "BVC y Pelota Caliente triunfan y comparten el tercer lugar en el Béisbol de Desarrollo",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/12/13/bvc-y-pelota-caliente-triunfan-y-comparten-el-tercer-lugar-en-el-beisbol-de-desarrollo/",
+  "fecha": "2026-12-14T00:15:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGVFbV9mQTZ4c3BKWnNpNmNGeHMxSElJWHlQZ2VUdDc2UW9HcWlYeG40YVVKOVEwV2VlcW1STzBBTXlrSHRmVHFiX1R2T0xqRDRXeEEwX3pSZm9xZUR6NzNSTmJOM2ZaOTNUNlBUWlNGM3kyREpVVGNWR2liUUtQN3I5S09NMi1rekhNVmJVX29jMWNuZ1Bja2ZhMFd3MkpxaEZUVy1peENIOUJKYUhEVzRIcjR3R0lXMHlBN1h3RGJXRVQyVUZLc2pEVXQzNF9LUHk4Sg?oc=5"
+ },
+ {
   "id": "d0571af0466399",
   "fuente_id": "el-heraldo",
   "titular": "Entre tambores y tradición, Garabatos de Barranquilla izaron su bandera",
@@ -691,6 +842,36 @@
   "fecha": "2026-12-14T00:14:09+00:00",
   "via": "rss",
   "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
+  "id": "8a8ccc9bc66f34",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] Automotive Industry News and Content List 2026 [Updated Daily] December 14, 2026",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Z3JkeVg5ak1DUm5XY1hrLUVIRU10SWpObkk4akVEOUFqbjUxM3luVk1OTUZCQVVlOS14Wkg1WXBELXNkVG5JWVVNaXZrYl95SVhIXzBDc2JxTzQ3bUNSS19PYkd4cDFBaHBYYnlkQk1fVFVS?oc=5",
+  "fecha": "2026-12-14T00:00:01+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "ac68eb2d8b16d4",
+  "fuente_id": "siemens-productcert",
+  "titular": "SSA-774070 V1.2 (Last Update: 2026-12-14): NemesIIS and iis2bleed Vulnerabilities in Siemens Products",
+  "bajada": "Two vulnerabilities affecting Microsoft components commonly used with Internet Information Services (IIS) have been published, commonly referred to as “NemesIIS” (CVE-2026-142748) and “iis2bleed” (CVE-2026-145705). NemesIIS is an improper control of code generation (‘code…",
+  "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-774070.html",
+  "fecha": "2026-12-14T00:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-11T04:04:51+00:00"
+ },
+ {
+  "id": "89d9028f48467f",
+  "fuente_id": "business-wire",
+  "titular": "Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikANBVV95cUxNeXU0WC1PU014bVkxa1RfZ3dHdzIzMDBHN3hDRkFkQ1VxUDRETnU0X1hLVEJTaWNWVTVjVFgyaUdmMzZnTTNueDFneUU4QTRBLUc4Nm9pWlJZSW9KRVFHeENVYkxlVUpjVzlKTG5VUHJWX3ZkM3ZsUHR2QmdLeks4X2pPa3lYbklFazRyZGJtdFlsVU9DSDlQMUdDUXpfall6bUh2T3JiNlM4bVZiSm8tSGpKcWhXN1lEWkxyakdpbnVxa21wc1M2TWtQOFB2UTcyQzBSdVU5RVBVMVhFM0xyWWRlbDFTTzN4d3FvLTdZT3UwVnRUXzdrd21RNlI1M3hYSldDTVJmRWVyRlJHTjZPYlVtd1pmdVlhN2dkYnhEeTZBZmc1YXNzNEpaRkFGZlFmOUg0eFdEa2FqZjdJajVkVWhYV21pbkRNNnlOWk1ieG9wT0tOZ0xfZ01GQndtME1pS1NOMjJySGYyZ0VpMU0zLUFudHd2Um1jTVgtbUpPdjFxdng5RF83ZWlHZDlINFlZ?oc=5",
+  "fecha": "2026-12-14T00:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
   "id": "f22819afc6f7dd",
@@ -721,6 +902,16 @@
   "fecha": "2026-12-13T23:37:53+00:00",
   "via": "rss",
   "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
+  "id": "b1063f5902b11a",
+  "fuente_id": "yahoo-finance",
+  "titular": "Australia Cyberassault Escalates With Origin Hack and More Leaks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbEs3VUtCY0xibnhJZ0psT2hXODkzZklXaUNIN0tka0dvWHVQdWtyMVVhdkdnUTJLUmJfMENvWFhRRkY0TVZsNlkzY25BZEsxSTFTOU04eHYwbXE0THpIaHlKUmZIYXhpcXhTMmVBWlJBbVI2bGN5Q2RJdmc4N2s1b1VfLU9jTTZJWkF2WllEOV9tSXZJcktVSnNhR0lCVHdXTk0zbVpsYjhaTlJo?oc=5",
+  "fecha": "2026-12-13T23:23:24+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
   "id": "8eac9c29eaac0e",
@@ -764,6 +955,16 @@
   "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
+  "id": "6a4a56e720a300",
+  "fuente_id": "yahoo-finance",
+  "titular": "Home Depot or Pfizer: Only One Gets My Dividend Dollars for the Next 10 Years",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjBCSU9GZTdqVmRwWnpicXB2aHRVVGdUek03akloQlEzTFJHRGZmNU9oOElhdEl1aElHbGxOMEZwQVZRRkxZRDlkY1d2YkEzUFhZMTVhQnBoQmtqUHVOalpmWkRncEZZZXgzWXJ6elNSeVpJWGNwRGdJeUJtZHZfMEx2MEhvNGRwNTNQQm1HU1pjb3Fnc1E?oc=5",
+  "fecha": "2026-12-13T23:06:08+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
   "id": "03544cefba1b50",
   "fuente_id": "abc-economia",
   "titular": "El dinero físico todavía conserva su lugar en el mundo digital",
@@ -792,6 +993,16 @@
   "fecha": "2026-12-13T23:00:01+00:00",
   "via": "rss",
   "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
+  "id": "cc45e667159e48",
+  "fuente_id": "yahoo-finance",
+  "titular": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUlJ2a01PZThNalhLMHNxUXQ5MEN1Nm9KV0FWREJGYzE2RzJORk9VZUNZdzF5VENxenB1RXd4NUVqY2hJcm9XNGhSYjVQR0RYMTdrckFQblhIbnU3OHFqUVhIWXpDSDVEM0h5ZEs4T2JlMGVlRmY3MTZtV0JENWRaTWl3?oc=5",
+  "fecha": "2026-12-13T23:00:01+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
   "id": "a9f4e702babd3f",
@@ -894,6 +1105,16 @@
   "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
+  "id": "6e6a8abcf54ce2",
+  "fuente_id": "yahoo-finance",
+  "titular": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVN0YjRuQVJ6Yk9PeG5FVzBacWVaTkM5MVN5ZF9MejFCZVQyU19EVHBsR2NXR1piVkFuMW01emVBZXhNNjdjc1ZjNHAtWW1qYTY5TVFra0FpbUlvV0k5LW15eUdneGUteGxaUW5ka2w4YXlER2d3cFZOcl80T1pnNE8wc25hTDl0NlM5ZGVrOG5hUl83cmpxMkNn?oc=5",
+  "fecha": "2026-12-13T22:23:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
   "id": "4f6eeadef6f1ee",
   "fuente_id": "the-register",
   "titular": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
@@ -902,6 +1123,16 @@
   "fecha": "2026-12-13T22:22:10+00:00",
   "via": "rss",
   "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
+  "id": "b5903e355ba5e1",
+  "fuente_id": "the-register",
+  "titular": "Microsoft's latest outage is mostly over",
+  "bajada": "Bad update, not a cyberattack, was the cause of 11-hour SNAFU",
+  "enlace": "https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267",
+  "fecha": "2026-12-13T22:22:10+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
   "id": "a37cee503a92ea",
@@ -1484,6 +1715,26 @@
   "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
+  "id": "ef6a3bfca22a1f",
+  "fuente_id": "el-universal",
+  "titular": "Italia es el nuevo rey del Mundial sub 17 de fútbol, venció a España",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUE1SzdlajBRQ1doRFBRUnc0eTVIblY2RjVCcGlCYlBLMFVjanVyUmp5SldEUnoxTlRRNWRHajctQ1czZXpidkp1bFMwbmMxRHV6TWJ2aXIyMHMtU001cGVUN0ZKbl9hNV9tOHhmTUtXWjBpRENLZjF1ZVF2dEdITE5fYU5xQk5OcjViM2RtMERjdWlHbENJTEY4bUxIcVpYUEEyV0xhcXo0ZVNmaDVtSkllLXJWcU11dXZF?oc=5",
+  "fecha": "2026-12-13T19:08:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "6aee6c8482511c",
+  "fuente_id": "yahoo-finance",
+  "titular": "Chewy wants to build a $15 billion pet health business as Google searches for pet insurance explode",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU05TMHNxYWYtSW82RktHV05KbGNfZ202TkpVaXZJbW45TVd5NlJXY0ZaeWRhWHdXVnJfV1hLRlIzekdMbW9mSXZHeng0eEh6aVRlaXlneFZlbHhReEtoNHBiZUhNY01lMjRBLVU4RVd0UFdWQnFoUVdFQzFwalE2bUdrQXU2R1Q1ZDZBMVZPaVRlbGdMYWJ2ZWJUNWZ2bFZSODFRdDBiNE42QnhIY0hPZS1Nb0NoZTIxLXdSamlCQXlXMlc5WUJLRUFKeWZlSkdFX3ROdHd4Vkd1RXpibWUtZ1VvazV4am50elkw?oc=5",
+  "fecha": "2026-12-13T19:01:06+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
   "id": "83f8e20c830bb1",
   "fuente_id": "thehackerwire",
   "titular": "CVE-2026-150724: D-Link E15 DHMAPI OS Command Injection Exposes Remote Attack Surface",
@@ -1572,6 +1823,16 @@
   "fecha": "2026-12-13T18:33:20+00:00",
   "via": "rss",
   "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
+  "id": "7a8def2d07b08b",
+  "fuente_id": "yahoo-finance",
+  "titular": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRKV2ZEN3g5cm04TE0xZHVSR3VBMGdsSFJxWlFybmJFTW5rYjlENlhhSXNCVTB6ck5aYzlJRzc3SnZuMzJpaWtLMEVCdW5ua3RzUG9YZjBXWGhUS0Mtb29QSzVjYVRYbl9HRE0wdnVDRVRwV2EtUm9HeG1jRnNqb2VnNlY2YVZESndJdURVVXYwZUJYSmFyamFnOVQ2ZmQ5bDZielV3?oc=5",
+  "fecha": "2026-12-13T18:25:35+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
   "id": "254f5e09550398",
@@ -2800,6 +3061,16 @@
   "primera_vista": "2026-12-14T02:19:07+00:00"
  },
  {
+  "id": "c5d10f4412f672",
+  "fuente_id": "yahoo-finance",
+  "titular": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZDhDR0R1RndJbERyeUZIVTJ3amNoM2RpTHlCcWVqX2ZyUk4zR0V4LUlxc1lEMDlDWjdnbDh6UXpTUlhRc2ZQZTMtNFpMWVMtUkR6aU4tSHQ4UDJ3ZmpkX0NBcERzUGtZb0VrZFpWaF9DM1dRc3M4cVJLRTZFdnJsX3BpYkhtTzdZTU5ibi1FSHQ0c0tmTEtaZ01YVGIxaEowWkZlT1pkamJfY0p4TWVZa2V6Zk9yUmxLYUNrczNENFBPSFZOcmcyaHNaWXIwdVBoRHZ4ekh2YXB1TWNSTk1ETzh0XzVuWTA?oc=5",
+  "fecha": "2026-12-13T14:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
   "id": "9d034c7ce4920f",
   "fuente_id": "portafolio",
   "titular": "Salario mínimo 2027: aumento tendría que ser de 13,24 % para ganar $100.000 más en poder de compra de trabajadores",
@@ -3100,6 +3371,16 @@
   "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
+  "id": "9ca5fb7892b784",
+  "fuente_id": "yahoo-finance",
+  "titular": "'Why don’t we audit the Federal Reserve?': Texas buys $500M in gold to hedge against a 'debased' dollar. Are you ready?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWprUWdHZmMzdTQyRGRkdUVjTnF3N29YMExzMjdGbFJiMm9ab0V1VVF3SHQ5NHlpVHk5aE9FVkZIT1lXRXlub3VZcE1fR2daNUNwOTlrTTFYbV9NNF9VUXViVWMySzl5Y0JMS0lFdjltSlhtWjZDUFNfa3dLSEhPMHg4QU5STHNKQmIzc29xeTI2dw?oc=5",
+  "fecha": "2026-12-13T12:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
   "id": "b70e47d53928a7",
   "fuente_id": "la-republica",
   "titular": "Los casos en los que algunos ciudadanos podrían perder la nacionalidad española",
@@ -3190,6 +3471,16 @@
   "primera_vista": "2026-12-13T14:10:36+00:00"
  },
  {
+  "id": "b092c99e69d30e",
+  "fuente_id": "onu",
+  "titular": "Deepfakes: Cuando demostrar la verdad es más difícil que fabricar una mentira",
+  "bajada": "Una estudiante en una fotografía sexualmente explícita que nunca se tomó. Unos padres que reciben un video del secuestro de su hija que nunca ocurrió. Un ministro de Relaciones Exteriores que parece pronunciar palabras que jamás dijo. Bienvenidos al mundo de los…",
+  "enlace": "https://news.un.org/feed/view/es/story/2026/12/1542290",
+  "fecha": "2026-12-13T12:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
   "id": "ba476f74f84072",
   "fuente_id": "el-universal",
   "titular": "Tigres de Cartagena castigó a Leones de Barranquilla al imponerse 13-4 en el Édgar Rentería",
@@ -3269,6 +3560,16 @@
   "fecha": "2026-12-13T11:00:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-14T02:19:07+00:00"
+ },
+ {
+  "id": "49994833c09fda",
+  "fuente_id": "business-wire",
+  "titular": "Perion Announces Expiration of “Go-Shop” Period Under Merger Agreement with Affle",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaFJla3JGNmhlTkVQc1dtRmJVUkl6QmVXRFhabGd4dl9aQTlSVS1KbzEzYV8zMTJnLXZqOEY1TTE1WkxaejBLbmlIWmhLUmx1ZEtPMkJ1czFXNWZlTVczWW5NVVFCNk1XSUJsVjgtMTFfNGE4eEljWkRKd1BCMEZXdllFMk1XbG5jaURLNzAxeWthVTItVUhiUU5ZX01NOHFnM1g5X2hVRWJaRklDa01HME4yVXlQb2tBRlg0NDZmbHFIWjZxQUxwN2hsWjVrMVZyRFE?oc=5",
+  "fecha": "2026-12-13T11:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
   "id": "8c7a8fcd74dd3f",
@@ -3409,6 +3710,16 @@
   "fecha": "2026-12-13T08:33:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-13T14:10:36+00:00"
+ },
+ {
+  "id": "2d4213cf5fe09e",
+  "fuente_id": "yahoo-finance",
+  "titular": "Sandisk (SNDK) Stock Sees Modest Fair Value Cut As Analysts Debate AI Demand",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVJqLXNXVEhSV0hnZWQ3Ni1EZDNGUE1EWkNaclI0ek00OGVmNTFwSkx0M1daempxQ3R1R2VSUlBBS0FxYWliYWpJb2NkeElvaW5QRFJYa0lMMnBKVi1ZWFhkbkQtWXoxbE5HSWdHeUM3cUtNcVdscG1SMElzSWkwQnRCaWFTZkpDdlZpeWJMVXVLT0IwTzBxcTE4Yw?oc=5",
+  "fecha": "2026-12-13T08:07:57+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
   "id": "d83ccb28f2bafe",
