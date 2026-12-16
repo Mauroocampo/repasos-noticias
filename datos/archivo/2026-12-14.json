@@ -20,6 +20,16 @@
   "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
+  "id": "f6049f706c4cc5",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QcE5IUWZTTkxCMHRoOGxRTDZ3ZzVpekp6MGU2RXlLUk16MXl1aTN5Ny02NnVucEV5ajhvZVVUMmpwRU1JWlhFeVpaUXJ6a2k3amZFY3RBdUx5ZTByUFd3MUlUcjNjTmVNd0UtaGFDRQ?oc=5",
+  "fecha": "2026-12-15T04:48:01+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
   "id": "96bbb0b82b8cbf",
   "fuente_id": "cnbc",
   "titular": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
@@ -279,6 +289,16 @@
   "fecha": "2026-12-15T03:17:12+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "47db8f24e54267",
+  "fuente_id": "yahoo-finance",
+  "titular": "‘Bank of Nvidia’ is closed and top analysts are finally noticing",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1dpN2dmbzVtdEtzRkpvcFN1alJOM0hhWHo2Y3lHSmZmeTRUaUJxNWtmQzd2YjJjWHBmTXhsU0VYbWJneE1IdlVXYXh1MTFObUVnU3BUOVhGcUNfV05QS2lMcC1FNllWNEtHMWpkM0d6cGRsVmQ2WDhHa0ZfZmNuMW9yOFFURmc?oc=5",
+  "fecha": "2026-12-15T03:17:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
   "id": "e9277d2058b438",
@@ -1503,6 +1523,16 @@
   "primera_vista": "2026-12-15T08:12:58+00:00"
  },
  {
+  "id": "f1ab38784b595e",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkTlV6dHgtR3k2TU82MTNwcFhXcDVRNUYxR1RYa1VoNjdialZaWFJGMlNQcE1Bd3JuZW1GVmFPdndyclVnZVA2X19SZHZQSTJxYlN0N0J3?oc=5",
+  "fecha": "2026-12-14T23:24:19+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
   "id": "70e43f4c60e82a",
   "fuente_id": "oms",
   "titular": "Alhué",
@@ -2642,6 +2672,16 @@
   "fecha": "2026-12-14T21:14:14+00:00",
   "via": "rss",
   "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "e29dd3d5e807c3",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RX21jLWtfazJ2VE1jblV2cmJxYkZueHR0eWdYYmtaOFdvNTY5cWZZb3BHSkllSmlwRXZRcHUza09nMVVlY0pUajZ5aktfUVZQMFcxYy0xNFU?oc=5",
+  "fecha": "2026-12-14T21:14:12+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-10T01:14:42+00:00"
  },
  {
   "id": "00b98d876a1100",
@@ -6171,6 +6211,26 @@
   "primera_vista": "2026-12-16T04:55:10+00:00"
  },
  {
+  "id": "d11935f6357478",
+  "fuente_id": "business-wire",
+  "titular": "ClickHouse Raises $500 Million Series E Led by Goldman Sachs to Unify the Enterprise Data Stack for the Agentic AI Era",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcnNXZGtkcTBXYW0yc29hSXUtQ1BYb0V6WkFvc0hIalUxU2kzMVdPQkE1Q3JCbHVnQVdvSXRjYWpQOUt5S19POHdwZXlVdjdZSzlGTnlMNHMyek5EYk9JalhnSG1ZdC0zaTNjMEdrN1RVU19iM2FveFJIaERkXzR5LU51R2RmTVk3VnpEdkNLMFpjYk1xMWF3OXJpVGZzc2FOZTF0VzM3RzdPZHluanBoSlZoeU5uX2FYRUdabEc5Z3RMT0VZY3NoRTFEbnFPUk1uZ3o5d25oazVYdnUxbnAyZmVtVmNIX3RrdnJPYmFCY0Jzd2xPSTNHaTFobV9nUUFEMmdMYjdIS2I?oc=5",
+  "fecha": "2026-12-14T14:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
+  "id": "31526036f0f17a",
+  "fuente_id": "business-wire",
+  "titular": "Krisp Releases Industry’s First Open Accent Conversion Benchmark",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOREtZT3dtcTRmZ192dUMyQUc5Z0NMSVRjNWROajhIOFQzZ3E2N1lfV0RuTDgwUjBhc3NLei1WNnpKbUVmNVdZYWVNYWQzRGxqVkhvZ2YxVklwc3Nya0UxRW12ejVNM2NrRzA5VUZOcE5RT2JZejRUUFJ2eEhINGN2X21kc3JpUmhTdFE1SmFZQ2V6UktNXzNuV2V3a01hUW5KZEY4QTRNYkNLOERJMlJHRFIyQ0VSLXF3dXZoSA?oc=5",
+  "fecha": "2026-12-14T14:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
   "id": "820663bea034a3",
   "fuente_id": "house-of-commons-library",
   "titular": "Child Trust Funds",
@@ -6199,6 +6259,16 @@
   "fecha": "2026-12-14T13:52:10+00:00",
   "via": "rss",
   "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "de32d7b7b896ac",
+  "fuente_id": "business-wire",
+  "titular": "Schwab Reports Monthly Activity Highlights",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVg4Z0JtMk84NWVqMENSUzdkek1zelJsZWxIcVl2WG1zOU5SZXV2dm5HU2ZxdGpIM0xINC1DTVMzUmgzUlRZUk1jZmd3TnFqVXRwVEtSSURoOXV4SE9jZS1qa1hXWFRHdTU4STVKTFVQempCR0RKTTNMblNsVHUwZlJJMUpFVVJ0cTV6MkkyX01teUh4TlkzSHdZbnVGbUtp?oc=5",
+  "fecha": "2026-12-14T13:45:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
   "id": "20f2b5c036a5fd",
@@ -6433,6 +6503,16 @@
   "primera_vista": "2026-12-16T04:55:10+00:00"
  },
  {
+  "id": "e4546d4a3e675c",
+  "fuente_id": "business-wire",
+  "titular": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPenQ4QXEweFJwMGYyOUF3cWlBcDc0ejVUMVUwTUlvYUZYLTFzczlWR1dYYktaQ3ZoMGEyVjhhZ0FsbDNiN1lfVGZmQW9WU1JBcHFBVUNvTXVkeGkyNEVhNDJiSHhGUVVwQU5DV05FU19wQWlpV21aRXRyaS1WcHgtTG5kU0RpT1RTZmFRdmFfZzRHMmxNZ1pGbnBFeE9MTHlfLXJZQnVJYmRKZ2R2QzVWQXFtd2JkcUlyRXl6dG9US1RNNHVYWFhhbkxEZm5fLWRCQmd3MmlqRXZBYThWbGppbHQ5bnJ6SkxGNmc?oc=5",
+  "fecha": "2026-12-14T13:05:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
   "id": "39048dd9b86d54",
   "fuente_id": "yahoo-finance",
   "titular": "U.S. FDA Accepts and EMA Validates Applications for Islatravir/Lenacapavir, a Gilead and Merck Once-Weekly Oral Single-Tablet HIV Treatment Regimen",
@@ -6451,6 +6531,26 @@
   "fecha": "2026-12-14T13:00:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "045867aff95327",
+  "fuente_id": "business-wire",
+  "titular": "Chugai and Frontier Medicines Enter into a License Agreement for Covalent Drug Discovery in Oncology",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWjJzcjVtbVp4Nko2RzZacU8xNjlxY0ZfMlRPNUVBdEgydnFHUGRaR1pmekFFcVZWMGVQQllwS1BxNU82eTRFUl9TY2h4T2YtX2h4Y1B4YU9kZFViaGVsSGNjWEFMVkVVenRGeUJ1MUc5Ujd6WFpNSXMyRW1McDRqdGZoZVN5UnBCT1hfTkU2dTFhejBRa0JfempCTklsSFNWNGRYV0dwa0ZMQUlnTVJWd3JBbTlfNk5kTzN6enFsOExIbEFwckVVdXJWbFpRYTA1VXE5VWF1dUtJR21xNGpyQ2hDOFRaZmlKRmJCMWNB?oc=5",
+  "fecha": "2026-12-14T13:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
+  "id": "0a5e1405bc19be",
+  "fuente_id": "business-wire",
+  "titular": "Soufflé Therapeutics Doses First Participants in Phase 1/2 DAYRISE™ Study of SFL-0821 in Facioscapulohumeral Muscular Dystrophy (FSHD)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQSGtCTmtuenBJaDdNSWxpbFNabmhpUjFGR0J2ZmY2bTdfekN1b0daTHJETVZ3eF8wTHF2dnJadkRnMlBwNWs2Y2pnWHduTEZkdWk5R04zSGNqdDA3SnVCZzB3UGJIcXcxSVdZUGJiZEVncm1BUDVCS2JwLVNScDlDSjN6TkxrVjAxSk9NRGwwR0ZSZXVwYWtPRTFkRk9WWUVDM2MxWjhHZTVJTUs2VUVnOTd3MUtsZlA4VDZucV9PNEc3Y0NZSGdTY0RXTzdyZmFFNzBhZUFmMGM5RmpzZzNlNTFCX3FSUnR0dk53bFFGN2VHNDRYbmVsaHluSUtVQTk0bU5zd0hXZl8wTGR1bWx1UU1lVE0?oc=5",
+  "fecha": "2026-12-14T13:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
   "id": "90b0e97da01872",
@@ -6823,6 +6923,16 @@
   "primera_vista": "2026-12-16T04:55:10+00:00"
  },
  {
+  "id": "525326398fa529",
+  "fuente_id": "business-wire",
+  "titular": "Sarepta Announces New Clinical Data from Multiple Ascending Dose Studies of Investigational Treatments for FSHD1 and DM1",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPS1NrS0trOElMVzRVaXlSdFNkcER6YzA3aElzaFdWYmZXOTVfVmdJbUlvek9JQnZhVUI1dVA3ZjVBY25FQTVISkd6LUJPb0ZNemdhRkZteC1wdkNEZjFiMjAyWF9xVkZ3eGR0MGFyWkRWbldvVWt5STg0bko4ZnQwdmZBUjRIQllhdU1JVzFfVVpteXRaUWhGOVo0Sm9MMjNBWUVLWlVIalJ0VVdsUlpqUmZQTmdzWjRLMWRnZzhaYW5hQmprNUtuR2JKMldFSTN0R0dpM29oNTlzYlV6emgzY1UwZjBfand1amVfX3hfOG96LVpVMjFiSmNZOFpIZWlTbHZaVk4zd0s?oc=5",
+  "fecha": "2026-12-14T12:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
   "id": "759eed628a2977",
   "fuente_id": "yahoo-finance",
   "titular": "Update on Phase 3 LIBREXIA Stroke Trial",
@@ -6851,6 +6961,16 @@
   "fecha": "2026-12-14T11:57:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "208235aa7c9c5e",
+  "fuente_id": "business-wire",
+  "titular": "Net Asset Value(s)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbC13UmxwRGdnU0xvWDNKTW1TR2YwR2labWp2cm1DUUZmd0FfbXFCbXZfVElXSnhuN1ZtU2N5RVZJdE1LVFhkOWZfRDFSTy05WWhrUGVGMFpzcjc2Wk9VT0xqVW5tN3ZSalJ5UEsyYWdaNDJRRXkxdEtLZUpLbEl1X1FHbEF3a3BuN0xJNTVQNDFMWExNTlJPeXJKLXllS1VnLXVtX2x5eUdYcTNzellQUlRyWUVVb29SWlNib0gzWTU0RUVJOFM3OA?oc=5",
+  "fecha": "2026-12-14T11:48:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
   "id": "4ff5d54f2ea179",
@@ -6952,6 +7072,16 @@
   "fecha": "2026-12-14T11:35:20+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "64e01d890f49ff",
+  "fuente_id": "business-wire",
+  "titular": "Net Asset Value(s)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ1BWLU1SZFlwemZPVjdaNER6ejlvcWo1ZmVoZGJPd211LUNLeFhsbkNXSzNmanNhYllhN3BGSWx1TWVOVUFZOUI0UTV2M3g2RmdjQTZRSzkxSGg3RklFTjh6MXJEbUNSQmY2aEpjR1owR0hIWGVMMFhmZk5wZDkwYVQ1WnJXV3N0a0sxMkd6YXBzZGg5RVdTVXFDcU5USkp4NzZTUC1IRHZrdlFBUXVLLWdiR3VaWDBEbWlTdFVDelVFdGR6WktCeA?oc=5",
+  "fecha": "2026-12-14T11:35:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
   "id": "e42a496c3fb825",
@@ -7492,6 +7622,16 @@
   "fecha": "2026-12-14T09:25:23+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-16T04:55:10+00:00"
+ },
+ {
+  "id": "52c016ac17e258",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] DiDi Autonomous Driving officially launches new brand VOYAON",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5MmlHTk40YjRtckM1Z1QtN0tMOU5NOXRUVWZtRGRKMUQxZWpZRFk5QXZwT2FsQ21kTjhxaXlUXzA5bEEzVTRrZVc2dTFFYWhiU2c?oc=5",
+  "fecha": "2026-12-14T09:22:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
   "id": "93488e4dfedc76",
