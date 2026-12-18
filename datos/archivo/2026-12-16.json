@@ -50,6 +50,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "0684a5d0880430",
+  "fuente_id": "oms",
+  "titular": "Untitled",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2VjQWkySC1vUmoyTUhhM3NhME1CQWh0MzlIZXhBSk9zYm5WY2c1eWRESTJmY2ZpNnktczF4V0lPbDUzSXAtcWZnX1JYWHVrNS1KbFZhM1ZMM1NtV2hwTnlGank4N0JyNmFSMlhnU3duelB3S0plMHNNaHlaNEdzZHJYRQ?oc=5",
+  "fecha": "2026-12-17T04:26:58+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "c40d46b1844f0d",
   "fuente_id": "bbc-mundo",
   "titular": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
@@ -98,6 +108,16 @@
   "fecha": "2026-12-17T04:05:17+00:00",
   "via": "rss",
   "primera_vista": "2026-12-17T17:02:17+00:00"
+ },
+ {
+  "id": "9275664eda12f6",
+  "fuente_id": "the-register",
+  "titular": "Redis recovering after attackers creamed creds, boosted backups",
+  "bajada": "Database outfit confident this didn’t escalate to a supply chain attack",
+  "enlace": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+  "fecha": "2026-12-17T03:56:04+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "dde4d53209189c",
@@ -180,6 +200,16 @@
   "via": "google_news",
   "primera_vista": "2026-12-17T17:02:17+00:00",
   "enlace_google_news": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNTNOaDZyMkUwR1g0M2RaRV9Xa2dkaFozRVVpNzg1WXh6TDY0WThhNW1SUkgzSzJtbEpxSkN2b2ZaV0lNUVNiQkFVZmdnb0RRNmJjVVFJUlo4aFZmTXQ1cC1xaDVydDBQT2ZGZFFsc2dPdnQ3V19qTVQ1Ym9EX1NXYzFiSFVFNUZadWNRREQ2M2tSejRvNWFHQS1XUU9fM1R2b2oyeVViQ1RvYnhOb01MYkVoREg0Q0pSZWc2VnpDX2FPbnhZRUJKQkpLb0NjVkZV?oc=5"
+ },
+ {
+  "id": "a737e8f9fc348d",
+  "fuente_id": "oms",
+  "titular": "WORLD HEALTH ORGANIZATION ORGANISATION MONDIALE DE LA SANTÉ",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmJKT0MzQmxqS3NlSG1KSmI0ZjcxSjA0RTRwVl9OUVE1TzVpb0RFMXF2dG5sbkdGM2d2SDNwNVNITF9RcS1PY1ZJQUQ1SVIwUWVzUGh3QldLOWhicnNISGNnY1BwY0lnMHVCNWFyS3QxZW5PS3RKWkhpN19GMlJfVWZ6RQ?oc=5",
+  "fecha": "2026-12-17T03:32:18+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "708421dc47b022",
@@ -370,6 +400,16 @@
   "fecha": "2026-12-17T02:22:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-17T17:02:17+00:00"
+ },
+ {
+  "id": "b0d6d57d792bbd",
+  "fuente_id": "marklines",
+  "titular": "Mitsubishi Electric demonstrates remote autonomous driving with Kyoto University, using stochastic control theory to address communication delays",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BUFFQaXY3RVdTaDJxSkt3LVlvdFBySmh2Y0t2NE5Zbk1GRmVVWklqODVodUZKa0s0aWNQMzd0dFprS1hCVHVkVGF1XzVLYTgtRXc?oc=5",
+  "fecha": "2026-12-17T02:16:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "69d2b698edca86",
@@ -632,6 +672,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "4b59bf754367e1",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] Intelligent Cockpit (European Market)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qVUdLOWRaSDFZdFJpQkxzM1RWM1dXUThZUHAzNGYzaHVKaGJXRHI5eE1ldnVaeWFvbTN4QU91eV9jaHY5TTlfUlp6Yk1ES2Z1cWZUOS11a3ZYMmxtWWV3?oc=5",
+  "fecha": "2026-12-17T01:11:09+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "9c9a7a4a948b82",
   "fuente_id": "techcrunch",
   "titular": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -700,6 +750,16 @@
   "fecha": "2026-12-17T00:44:07+00:00",
   "via": "portada",
   "primera_vista": "2026-12-17T17:02:17+00:00"
+ },
+ {
+  "id": "69633b2a4aafb6",
+  "fuente_id": "the-register",
+  "titular": "HPE displaces VMware at Japanese managed cloud provider iNet",
+  "bajada": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
+  "enlace": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+  "fecha": "2026-12-17T00:29:16+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "eaaf685fca1227",
@@ -1064,6 +1124,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "de94dc9fd3fa24",
+  "fuente_id": "oms",
+  "titular": "ORGANIZATION",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTWtaTlRnZmx1MXdzQ3pGYkxQSWpOQ1ZYZF96SWlFaUtlbVNBaFh4dUgtQ0s1SFdnd0tpWGVxOElLZkpid0h1ZktreHZvamlhcUVGZTRCTjJfNDVmT0xjdUx6TFpNc2VnR1lzRHVsMTJHUDJnSHlJN0hRTEs5RmNRZi1pZw?oc=5",
+  "fecha": "2026-12-16T22:45:03+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "6c9f927187953c",
   "fuente_id": "wsj",
   "titular": "Opinion | The Legal Fight Over Prediction Markets",
@@ -1325,6 +1395,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "57c10bd6fe6bdc",
+  "fuente_id": "the-register",
+  "titular": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+  "bajada": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+  "enlace": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+  "fecha": "2026-12-16T22:06:52+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "a608d1e08685ee",
   "fuente_id": "el-heraldo",
   "titular": "El talento de los barrios sonó en el Gran Malecón",
@@ -1576,6 +1656,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "11ac81006f2f1e",
+  "fuente_id": "the-register",
+  "titular": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+  "bajada": "Chipmakers earmark nearly $100B for new fab capacity",
+  "enlace": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+  "fecha": "2026-12-16T21:21:28+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "8b442f59b46fa6",
   "fuente_id": "yahoo-finance",
   "titular": "How major US stock indexes fared Wednesday 12/16/2026",
@@ -1646,6 +1736,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "564f9ea5a2a858",
+  "fuente_id": "the-register",
+  "titular": "Undertext promises to record whether work came from humans or bots",
+  "bajada": "Instead of detecting AI, we could document human work",
+  "enlace": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+  "fecha": "2026-12-16T21:03:34+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "1569c077c3e7b2",
   "fuente_id": "linux-foundation",
   "titular": "Linux Foundation Newsletter: December 2026",
@@ -1654,6 +1754,16 @@
   "fecha": "2026-12-16T21:00:01+00:00",
   "via": "rss",
   "primera_vista": "2026-12-17T17:02:17+00:00"
+ },
+ {
+  "id": "6e5f257c8a74ce",
+  "fuente_id": "el-universal",
+  "titular": "El rival que Luis Muriel quiere para Junior de Barranquilla en la final de la Superliga",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNFFETnV4bnItSUlxTEcyQml4U0hNSm56Q1gxNzVBWU1ZWnRzZVNuRkJVaDRuZ1dfU19iTlpOVVZPMnpQSlItdzltOGJPVDIxTkNoRHFabEh2QVZLSHVyLTdPRkxVSS12UnpSeVY3UVRWcnJfSUp3OXFnWDhERVdabDdPdzBsb1dVbWt2b2Y0RWhiZk55N1hZOG1ienZ0dU1pRXZZeGNsV0xIUWdQSFpuQlBMN0x1T1ppQkRaT0ZmMHJxNHlYalNwSWx0SlNDYmhtLWxMZjFB?oc=5",
+  "fecha": "2026-12-16T21:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "3e6910b88e5038",
@@ -2047,6 +2157,16 @@
   "fecha": "2026-12-16T20:00:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-17T17:02:17+00:00"
+ },
+ {
+  "id": "719d018da9abbf",
+  "fuente_id": "el-universal",
+  "titular": "Club Esprit Sain, mostrando un gran nivel en la Gimnasia artística de Bolívar",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcWYwYU5qdTQtUW5CeUFwaW0wX2x4ZVB4ZjJvaE1oNkJfU1R4dDIwbGpGdjdaUUY5eW12Sjk0MzZBWEo5cFZtNFBJT2w5YnZzNkpkMDJNYUpMdGlNNVZtZUE4S2NxZU9lZDFXcU52SlRXdF9JNC1rZHBnRGsxOWtXekpMRGxDbEt5VkU0TE5EeDIyN0RnVVBhRW9EeTc4ODF2X2szdTRQV3U2WTFnUlN5R1lSVVllM0xHNXdYM1dLcThuem9iU1BZaA?oc=5",
+  "fecha": "2026-12-16T19:59:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "8cc2edca3c4f46",
@@ -3613,6 +3733,16 @@
   "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
+  "id": "2456ac55d34fd5",
+  "fuente_id": "el-universal",
+  "titular": "‘Pinocho’ y la explosión en la Cárcel de Ternera en Cartagena que dejó 2 fugados",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZW9sYnBEWnpHOEZxeXZnYm1laWVpV1l2V1B2Z2g3ZG9uV2I2MFRINDloTlEtTXNMZkJNSkEyakZhTnRlTWpuSG5qMUtoVERfdzF5UTFmYWVURmVuNmNqUThLZlNtRTg5MlRUcFdobVBRR0lTQ1dGSDV1SzJSMEozejd0TTVyZ29LQ2Y3MTlaZENXU1BHWU5Vc1ItclQwNEVaSGwya2Y1VVI2NnJZSldkbFA2aHN2eWo0d0IxYkYwM2hmMm01UGdwaw?oc=5",
+  "fecha": "2026-12-16T17:29:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "d5df0e306eb44c",
   "fuente_id": "wsj",
   "titular": "Auto & Transport Roundup: Market Talk",
@@ -3963,6 +4093,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "23f3f6823ed9cc",
+  "fuente_id": "business-wire",
+  "titular": "Jack in the Box and Sprite® Are Bringing the Chill With an Exclusive New Smashberry Flavor",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLWZ0T2pYc0tMY1huNUgwSGdXU3NrUndtWmFEM2RSZTlCWFZrTVpROWtHNE5mZ0NKcC1KYzNOSWJOOW5WYUk5QmNwQjI5RkhvMHdWSlFzcllVOHNNTnBXNzdPTWpWN1FsTWFGTGw4RGRVQnFfeXhsVVhneHJhQzkyT3IzOTJwbG5tR1hKV21yUDYxamFtS1pXZElSYWpXQzlBb1ZGVUtoUUJ3dTM5LVBGS2VSbjVuNVV5enN0T0xRZUtqblFrdEo4aWxBZWFvY29uaU5oZjdfTzF2NzQyekRz?oc=5",
+  "fecha": "2026-12-16T17:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "aa1e3274f6ffbf",
   "fuente_id": "el-heraldo",
   "titular": "CCI pide garantizar la continuidad del dragado en la zona portuaria de Barranquilla",
@@ -3981,6 +4121,16 @@
   "fecha": "2026-12-16T16:59:29+00:00",
   "via": "rss",
   "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
+  "id": "bb2e0f1116e542",
+  "fuente_id": "business-wire",
+  "titular": "1AU Emerges from Stealth with $325 Million to Deliver Directed Energy Systems for U.S. Defense",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPb3RkNE11RnBPZHlLNUZhMHFXRy1xSF95ODlvdVJOWW4zQ3VuajkwUjA4WFVSN0I0SVZNRjlrWlVrV0xwZXFGU3U4VlV0aU1NNWhoR2llWWRkWXhnUXQ1MzBTcVN2NndVM0wwR0MzSTI0SVNGd0JUby16RUQ1V1Uzcm1VTUJJcEVCVS1ab0JuMmJLVFhvRlJSZktrWUg3ZWh3Y1QyaGlDZkI0c0I5QTQyUGRHQTRCdUxyZUZGWUdVNVc2b29DdkdNYTZRSFBDbTNXU2tEc1FQdFhCU0cybEcxLXBHLWI0ZFEt?oc=5",
+  "fecha": "2026-12-16T16:57:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "f6374c4f09e761",
@@ -4031,6 +4181,16 @@
   "fecha": "2026-12-16T16:52:07+00:00",
   "via": "rss",
   "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
+  "id": "a102f3d956093e",
+  "fuente_id": "el-universal",
+  "titular": "IA sin control: cofundador de Anthropic advierte que ya empezó la “singularidad”",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODJQX3RrT0RWRWh1alNycDlSUGR4UXZZRGpoNHk5MDBUWGltcFc3SGk5STc3VVRtYzhGOExKZVMwWWdnUFpWT1c1eFQ4X1Nja0EzSF91MVFfZ2xUbjA4RDBGZ1pqQUMzb1QtVV9HWDgyaHd4YmE1UmlZQzZEWVhiWGVrbnE4VnZ0bm1velg5RjFLdHZWSDZJSUdabTdwTVRKdDdjMUR4YURGWGp6QjkzR3hIZ1N1LTBWN2ZUNkJIUm9jalo4?oc=5",
+  "fecha": "2026-12-16T16:52:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "a66f5734337446",
@@ -4414,6 +4574,16 @@
   "fecha": "2026-12-16T16:26:10+00:00",
   "via": "rss",
   "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
+  "id": "540134ef3a192e",
+  "fuente_id": "yahoo-finance",
+  "titular": "Anthropic stock falls as states sue to halt advanced AI development",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVZvQ21pX1dNYzIycWVwVWNLX2MzeHU5Y0tqWUxhMHN6bjB2S01ENjdLWUpYZ0lOLUM3b0t2ODRXUUs5UGFUZUxIV1NvS205cU5yVDRSbmZLMjRjNXg2eG5zSGhOMm9rMnpxUzVOTDZxVFpnTDdKM2Vlb09qSkgxbFJzNlUzTW4yY0k4TzRybGN1Y1hTSXRlMVpNTEkxczNrLXJQOEpuaVM1N0pMOXFQZWdCcEFkZDJoSnhQZUZxaDlzWlFiMEE?oc=5",
+  "fecha": "2026-12-16T16:25:47+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "e2208e00be74c0",
@@ -5310,6 +5480,16 @@
   "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
+  "id": "acfa535e012285",
+  "fuente_id": "business-wire",
+  "titular": "Folio Photonics Raises $16M to Break AI’s Data Storage Bottleneck",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZEt4S1lKaDd1cTFwVC0tdk44bDRReHdHdG1TN2t4YkE3UnpGU3AxZThpcmJmUU9tYnVpME9RNndKc1JVT0RoeFlOWUV6c2tWVDBmVURkeDM2SlFHVzV1YlIybHEzdC1sZzVOUFY5SzN1TmVjUXlFbFp3WGtlN3N4QkFLRWdvSFc0WEtpbTdkUGIyN0RDcDRSblNBcDdhOW0tODFQU0tYZ0FJUTY2YkZGby1xNG54VEpTTG1icW91Xzk?oc=5",
+  "fecha": "2026-12-16T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "da84ba792a8b9c",
   "fuente_id": "beyond-fossil-fuels",
   "titular": "Siekierki, Poland",
@@ -5933,6 +6113,16 @@
   "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
+  "id": "11eb1e410f76a3",
+  "fuente_id": "business-wire",
+  "titular": "Coinflow Raises $42M Strategic Round as It Expands Global Payments Infrastructure",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVzhyYVpxUHo3ZVRzdlU5NGxIUzFscUJma2ZJaW1rVG1FWGVtaUdyY1B6RDIzaW93X1EyNEJBaDdwTFNaN0MzZTJqLVZ2WFdkR0NZNmluUEx2NEJvOWJKMDF2TXRDOGZpV1NjNlpvNndJMXotTWhUc2I5TEJ4dUx4X094VEtiRERQVHBoNlMtX0VZMlA1dVJHXy13N25EaloyemtUOS1BR3BjbVBzVFN0TjhjVnBKX0RrbF9RbDJvY2tUcExvLTVXLXQ1ZzJwb05fZk4zVWRMRQ?oc=5",
+  "fecha": "2026-12-16T14:03:37+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "75aec0c4de26f5",
   "fuente_id": "agronegocios",
   "titular": "Toyota presentó la nueva Hilux en Latinoamérica y fortalece su apuesta industrial en Argentina",
@@ -6496,6 +6686,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "72d7a4606bba02",
+  "fuente_id": "business-wire",
+  "titular": "Terrion Emerges from Stealth with $13.25M Oversubscribed Seed Round and $16.5M Department of War Agreement to Make Synthetic Graphite from American Coal",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNSEU1STRGUGduY2twV1c1MWtxWjFJV3VyQS1xUEFZS0d4QWZ3cXJ0U2dMcGgtVjdwU1FOY0c1QmNZaEtmb3JNZzV3Wnp6c0w2NDV4YzhRUXpPQVE4dFZpVW1nWFJkRzZwdzZ1azBmREFybUNLR1djdGd4Z2c3OExaanNGVWk0X1A4TElIX0phYldLclBxemxPdUp2TFI5TkxpTHMxbFoyeHRpTWd0X3lqNDlmWVJKcThsMEJ5ZF9IUVp0OTBublJlSUVYckEtcE9Dc09wMnFxd0tUVFJsTWxQRnpUN2N6clJxM3BWOWwzNV9qcHMxZHV3S19NNHFINGJpNFlVLTR4UnBBRFpiZm9Gd20zeENHcm9xVlhCcGNnSGJCdEh3TDVLY2IwMGYzbTdfQzZreHJ2WkY?oc=5",
+  "fecha": "2026-12-16T13:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "efe689e05062f9",
   "fuente_id": "cybersecurity-news",
   "titular": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
@@ -6524,6 +6724,16 @@
   "fecha": "2026-12-16T12:57:42+00:00",
   "via": "portada",
   "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
+  "id": "2cfb840f9fe532",
+  "fuente_id": "business-wire",
+  "titular": "Organigram Reports Preliminary Unaudited Fourth Quarter and Fiscal 2026 Results",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSWNmSVQxRXlLVzZfYjFGRTFoTjV2b3pmYnY2RFlqT2xuUXd1UnFqdHBIMloyRG9KTzIxdnVYdVduSlgtVUhiM0VLd01ibGdtOS1rT1hSMFhHZ0J1M2xUWXk3Q1ZKMm5fSGFDNEJWUk1yYjBSZE9DNE1TdWkzUWxHWGRMdTFIQlM2cjFsNzZMZm93VGtlR1hEX0lDZVZWTUtCYXhPNWU2WEFWNm0xSWdOd3ozdE51clZhSzZiTGJJSzlrQVRDSjhqMW5UVUQ5TEpZRWc?oc=5",
+  "fecha": "2026-12-16T12:55:43+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "48db02a894aa6a",
@@ -7016,6 +7226,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "ad1a26188ffaa3",
+  "fuente_id": "business-wire",
+  "titular": "Cyera Raises $1 Billion to Deliver the Intelligent Platform Needed to Secure the Agentic Enterprise",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa0IzUlpTN3RiaUJzWXZ5WXBMUk9CRDFuYnpfRTg3MHN5WWR1a3VzaUlkTHdhR3NfMDcwc1VldllSTjRLYVMwRXJtVDR6VEdJNEstSHJSVWh4WVJoaTMzc05WdGdYSkJxeE5RWU9ycl9IR2E3dnhQMU9hZHlHZkpiZFVJTU9ZNXZWVUVwSEs4YU5mSXl4MF9oSVh2MmZMRUdoZzUxSlJMMW00T3FjQV9aMHdmM1NxMDZrTTh0bHJKVFNqdEsyejdmdnI2dTZqcHFpOVVTTlFKYzVoNEdrTXZCM21QNGlGVnBnM0hKdVhCMA?oc=5",
+  "fecha": "2026-12-16T12:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
   "id": "0048fecc5eb1f1",
   "fuente_id": "portafolio",
   "titular": "Soacha amplía su oferta de comercio y entretenimiento para atender las necesidades de cerca de 900.000 habitantes",
@@ -7465,6 +7685,16 @@
   "fecha": "2026-12-16T11:00:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-17T17:02:17+00:00"
+ },
+ {
+  "id": "403c8c792e7676",
+  "fuente_id": "business-wire",
+  "titular": "BT announced as the UK’s first Sovereign Partner Cloud provider of ServiceNow",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUk40TXpRcEwtSGY0OV9nMmZFaEFwS1dVbExvbl9zSVhMbnRJeGdUcWdlWlVRQlZEYlNjUTNBcTRpb2l6cjlMRDNra0IwNjYzY2M0VkEyUTBqSE9qM1l3WHBUaDQ5alZ0YWlLT1FxLVRjQ1Z4MXkteTlFRVNnQlpYVkE5aml2QjRRUHdwTnhPUWpQLTdROUs3NjZwV1F3T3ZzenVaMTJrTkVzRDZxSUx1R181Y2I1OHpYQllSQmVoQlVVb1hHWVFFZFM4WW5vQQ?oc=5",
+  "fecha": "2026-12-16T11:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "4364e82c8871d0",
@@ -8367,6 +8597,16 @@
   "via": "google_news",
   "primera_vista": "2026-12-17T17:02:17+00:00",
   "enlace_google_news": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbDlXQTJOenk0WkhKbWo3OC1PNm5DVDg2VW9FYTRIZlNXb1RSTmZmcm4zbWNjdl93Z2JXTHEzMU0yVWk1aUN1WlgwSFVRd0ktQjJTaGN6Zk9xcUhfT21qbENIMWtjYWloRGc5SW44MDlXcEdibFhZVXRGSXQtbmhwVlFMUzduV1VRZnM1TXcwWTMzaHdVYTY1aE1qYlFvc053M1RPRWdZREZVajhXRmNQN2RneXBIWTlabXYwSFEwT2swQWZEM2hMNElaN3I3RHM1QkpsMkE2QQ?oc=5"
+ },
+ {
+  "id": "20a6e074f1e12d",
+  "fuente_id": "bbva",
+  "titular": "Ayudas económicas para pequeñas empresas en el Perú: programas y requisitos",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3l6cnJyM1o0eTRtWVJGNWlyTFlYOU85ZGZEaXlrSUxJWm43a2RJV3V5MFp6T255S1B3S0lfUEpJQzlhc1JJQUlYSEdZVndZTktoMGphbkhrdHVkLXlNSnlReHB6aWp4SUxJM1J6WmpOZTZRTWZicTBfWC1HT1RSbzkwYUQ4S0Q2blNoUjBxLTljR0VRblRJTVpGWmwxQng2dkpjZDhGNTJRZlljMl9aSA?oc=5",
+  "fecha": "2026-12-16T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "94478101382c88",
