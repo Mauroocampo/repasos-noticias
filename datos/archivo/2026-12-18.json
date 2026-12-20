@@ -81,6 +81,26 @@
   "enlace_google_news": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT1NRTFJ3YUs0TTFJVm1WU1JNWllaaFFUbmFJd1JfcExvc1Q2SWIyWmtMZ2NBVW9hdG9VUnRscWdwekdUNl9PdjY3ZGkxZDB5RnVLb2NiZzA0aGNQaDBTR3dpNU1wOGpWVWdNeTRNNTZfMkhVcUZCQVMyYWI3V1FoZGRqM3VUNXl2SGg1N3lucGIzZWxsd2JQM0tKWDFOaGNGdHVHS29wb0ROdFE4cDNNUFBOaFVoYW00ZFFza2J4Y0Q2Wl9ETDVPcE1ER3FmTG1X?oc=5"
  },
  {
+  "id": "8c731bc1043334",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdDlLdWFweVd4aFJUUG5rclAzWEp2alpxbUFCZXdmZ2FyV2FkRkEtblFtQWg5d0UtM1FqcUxkcHBaZFNva1pGV21ueUdDV00yd05velRKTTNnWGtiRkJvR3hYV0pub2hDMDBfelhGTWRLdExJR250MXoweHdPaVZGX09WQkVvSWI2cEV5QS12TExRVDZ6VUJTWTNPcDhUQ2dOM2s2MHJ5N0MtaDl4MHo5UlJGSExYa28xa3FEVzVVT2pWdHk3SkVPTjdPQzh5d1BfOXFBaFZJUzQ4UkpxUk9vZVNXSDM3ZGtfMVhjTjYzekFkV3loclJDdE1GZ2o?oc=5",
+  "fecha": "2026-12-19T03:57:36+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
+  "id": "a906f9ebefc2d0",
+  "fuente_id": "oms",
+  "titular": "Untitled",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQzQzUVl1T3VmWjJOQTR5ajBseThBbmUyQW5Sby1xanhMU01qaTBXVS1zbmRmdzRQU2NEWndDYnl3MzA3ZEk1Q3VWaHlWMVZGODFsbjFGeFB6ZjhOWFA5QnpKaWN4M0l5RVBSSXdBTXdnYl95OU9rSzJhWjAzX0V2Z0ZRaw?oc=5",
+  "fecha": "2026-12-19T03:41:13+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "267f8047d1d8ed",
   "fuente_id": "unite-ai",
   "titular": "Meta’s Muse Interests Connector Will Share Preference Summaries",
@@ -161,6 +181,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "7720b73650e457",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1S0gxTy1DWkY0ZTVydnJGM2pkdmctbXl3QlRTVVhDZlVqX09ZdUt0ODUtWExpVmRQUWdlUWhBLWk4b25hZXd6VGJVU0NoaVdPUmFxdktn?oc=5",
+  "fecha": "2026-12-19T02:56:23+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "6d13144f03cc54",
   "fuente_id": "forbes",
   "titular": "Need To Improve Your AI Skillset? Create An ‘AI Fingerprint.’ Here’s How.",
@@ -201,6 +231,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "21da2cd7ed4d82",
+  "fuente_id": "yahoo-finance",
+  "titular": "Elon Musk’s SpaceX Offers To Connect Hundreds Of Thousands Of US Homes To Internet Through Starlink Without Federal Subsidies",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRzdXNGdiM2g2dXctdkhPdnBMZE5JWF81TmVNd3ZmNHdYakFSYlduV0xiTXdySEJmN216RFpKand0d0xJWXZNbl9hOXNlVzY0WWVYWldITjl3aFBHMWlXTmNFSjlDa3JsN0IyWEp3VXhMejRrNmNmSlJHSThwb3hxOU9Gc01NOFFQNzkyeURTTWVEWEhDbmJN?oc=5",
+  "fecha": "2026-12-19T02:43:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "3ff52dc578615d",
   "fuente_id": "el-heraldo",
   "titular": "Sandra Ramírez se presentó ante la JEP tras remisión de su caso a la Fiscalía por presunta violencia sexual contra niñas reclutadas",
@@ -229,6 +269,16 @@
   "fecha": "2026-12-19T02:29:57+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "919343c18fcbb2",
+  "fuente_id": "oms",
+  "titular": "• • . .; ' . ‘‘ . . , ‘ ‘ ‘ . ‘ ‘ . • Г.‘‘ ‘.：：.‘ .. ..... \"’’‘",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMW5VOWFzUHVyRmpIbUMwNVhXQWJFcXdkVzl3RFozdnAyZmlVWnRudUJNUXVjT1g5eFhVbnRjaThPc2pvMW1IcDlaOHJYWTJ4ZTBzTGtwS1A4YVZlU2ZCa1l3RlZKM0FPbkRKaEdMdDhZOFpLTFMwYWZ5cTN2NzEycDBGaw?oc=5",
+  "fecha": "2026-12-19T02:17:23+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "6fd1d129760779",
@@ -341,6 +391,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "2d009e5873ebee",
+  "fuente_id": "oms",
+  "titular": "WHA9.42 Inclusion de Túnez en la Región del Mediterráneo Oriental La Novena Asamblea Mundial de la Salud, Vista la demanda de",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFRibXA0c0VVZU5iTFd3N3Q4VWxQQTJsYXV5MXNJWXRVYS01TS13RW52clVZRHhEeFM3QTBYTlpyR0kzMHYtWUdfakIyWEVia05IMjRyYjctcmlCSjRPWWZvN2hyQ2J0VkRHUFo4S2N3ZFVzMGhWaFloU3ZiZkEwMEFCUQ?oc=5",
+  "fecha": "2026-12-19T01:40:55+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "57d79e53e10f41",
   "fuente_id": "el-heraldo",
   "titular": "“No voy a permitir que nadie bloquee la Panamericana”: De la Espriella ordena despliegue militar tras ataque armado en el Cauca",
@@ -441,6 +501,16 @@
   "primera_vista": "2026-12-19T15:39:59+00:00"
  },
  {
+  "id": "f4561774cff319",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmYkZCNjJmQU41a2tTU3Y5TkFkV3h4eXpTaGVRYjl1SEIyRS1QeGNtTktOOGU1Nkk1MTZFSkJZN0lRbm4zQkN0UjRiZHI2d2hRbTBXZEV3?oc=5",
+  "fecha": "2026-12-19T00:52:38+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "2eebe1f57a2dad",
   "fuente_id": "bbc-mundo",
   "titular": "Sentencian a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
@@ -501,6 +571,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "026bca0446dffd",
+  "fuente_id": "yahoo-finance",
+  "titular": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWJOejlLUHRpOVBwSzF5UzRORTdaa21BSmF5NW1KWlVGSzEtRF9oZlZVdXRXeE01bWZFUjk3aFdjSXNqaTVFUjNOVFNZcEpGSTd4UU1JeE1HWjljV0g4MndMVVlKRG9ZT1lnSW9idEVsMm95SzRxYURxZTVvbjR1Ry04Q2xpbWN3c1p0OEladHZlUQ?oc=5",
+  "fecha": "2026-12-19T00:33:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "9207cef0a6783a",
   "fuente_id": "portafolio",
   "titular": "Habi lleva su negocio de créditos de vivienda al mercado de capitales: ¿cómo funcionará?",
@@ -509,6 +589,16 @@
   "fecha": "2026-12-19T00:29:26+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "3ee1bcbd3eeeea",
+  "fuente_id": "yahoo-finance",
+  "titular": "SEC scraps decades-old stock trading rule in major market overhaul",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWl96cGVNb1J5eEZwLWZPWjNGeW5OaWhoV2RIdWw5eVd0Q3UxZ2dFRnVvYVkwTjJYeGVqYUZJUEQxOUlfNEMyVTB3WUhpZFJGTXNGNm9ZOGsyZzFnX2tVY2QzZ01BaWZXem0wR2lNa0s4WVFOb3E0WTdJNjR0QlNvb3k4OE1SeUlLNTVtZ2MwZ3JVUlBWQURPVA?oc=5",
+  "fecha": "2026-12-19T00:28:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "f21188d2f23590",
@@ -529,6 +619,16 @@
   "fecha": "2026-12-19T00:25:53+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "4d1b3c1020bd98",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41X3kwWFpVaHdQZFJwM2Q3azh3TlBSWTF3YUJfZXVwRXVsazRLd3cxTG41bG1xR0pPQW9LU1NJUEpDcFV0NTBZbUE1OU5teTFz?oc=5",
+  "fecha": "2026-12-19T00:24:20+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "39215105bd1b7f",
@@ -1091,6 +1191,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "378d603f8e0ce8",
+  "fuente_id": "business-wire",
+  "titular": "Cornerstone Building Brands Takes Strategic Action to Recapitalize Balance Sheet and Position Company for Long-Term Success",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZmplOGhjVnZUbnRzYmhiVHJBWVFWUEJ5cDVLQzNyV0lrZDlPeWJZbTBJa3VkS0RMeFNFS0NyU2Zoa001OThMYnE5dDcwMmFQNkppRXFRcW9ZVjd3eWRPSVhvMENKdEUyV0F4MFB4b0p2RnBpRWdMYzJPVFhadVlDdmxMVkJmQktQSXZtbV81SDM2RHRHOVlmdHdMeHdyeE1mSkpOMktzVkJhTDAxUmZUSVVqcXcwNV9ySl9LZ1ppZURXaUZiMVdlSlhGTlNpODJwTkJBakdQbnkwZWVYbDA3Njg3TVItNExjaGVGcnp4WVR5d2MtY3FDcVhVLXdBdTBaR29KOWswVGtYaUlw?oc=5",
+  "fecha": "2026-12-18T22:38:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "161f06351a1cb3",
   "fuente_id": "yahoo-finance",
   "titular": "What Intel (INTC) Told UBS About Server Chip Demand",
@@ -1139,6 +1249,16 @@
   "fecha": "2026-12-18T22:26:05+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "d2b1251f47434c",
+  "fuente_id": "business-wire",
+  "titular": "Gencom Acquires Sheraton Grand Chicago Riverwalk",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnNodXF6dDhGUWcyOEUwTUVOUzdjMEFIekFfQ0ZtV2xMdld1QzVneGtmMmxnMmxkZkVUaU1EaGg3aE1wUng5eEpBd0xQRWFXcEdIb1lmQkdhakFnb2pKaGZIUTh6b2NQRjRUZ29BUXhaWXBMT0FRVTN5LWt2aWJ1cVRCbThENkFZS3d4OENJZl9yNTVRRFhjTWRxRlptREdPZVdrbm9aT0w?oc=5",
+  "fecha": "2026-12-18T22:25:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "f873847bb40716",
@@ -1209,6 +1329,16 @@
   "fecha": "2026-12-18T22:13:40+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "0f6ed622513526",
+  "fuente_id": "oms",
+  "titular": "EB42.R15 Fondo de Donativos para el Fomento de la Salud El Consejo Ejecutivo, Visto el informe del Director General sobre el Fon",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMDZ5TVBYVEFuMkZ4UmlPSEVGQUdQeDBqZ2I4YWwxVHNsdDVuU0UxM2dMd05xYWtWOFM3d3FLZks2MXFlQzdXVmsxOUhZSjhlTDU5WmhJZkhIWVlVWWxOeTZhUTdkR0tsRE5ldEJUY0hKcVlqZHJLbVR6MjVNVjB5emxDUQ?oc=5",
+  "fecha": "2026-12-18T22:10:52+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "84d3ace297cf9c",
@@ -1312,6 +1442,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "66650881874c4d",
+  "fuente_id": "yahoo-finance",
+  "titular": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYnZ5TV9xVHR4X0MyNU9KZ0szaXZ6N3ZOVnpwRWdINFNPLXRBc2J1YjdkRVlQX01vMnBfQl8xc2w3S2FSWlhTeHhXcjN3SUo4MGNSUFZmUDIzTHBDUC1mZkpudGswXzQ1OXVVemZRMXMza1Z1OEQwejBfbWhwbWMwSjNEbmw0clRXZGJ6QmtZOW9HZDVKQXB5QVU4V0FVcGZIc3RCaXVUNGpWWkRremZHdnB4Q2xzNE83amoxbkZlVW9xWXd1amtXM3RkRGtMWEk1VFl5eGRjUWo2emxCbXc?oc=5",
+  "fecha": "2026-12-18T21:52:51+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "c7f41df8cd3086",
   "fuente_id": "el-heraldo",
   "titular": "Energua presentará en dos semanas plan de gestión integral a la Superservicios",
@@ -1400,6 +1540,26 @@
   "fecha": "2026-12-18T21:41:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "244cd0c2f111d2",
+  "fuente_id": "yahoo-finance",
+  "titular": "Dow Jones Industrial Average (^DJI) Charts, Data & News",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53MklaLWlSV2JrNHpBa2pYYWg1UVVGOHE3UGxDUlZJU3RuZVYzdE1RY1A3Y0dGc1hDVXYxc3dGWm52Rk1MUlZyaXo2bllyTWxz?oc=5",
+  "fecha": "2026-12-18T21:40:41+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "2eb08d6c9e7465",
+  "fuente_id": "yahoo-finance",
+  "titular": "S&P 500 (^GSPC) Charts, Data & News",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05Vm8yM2lLRXFrWEhqVUdJZ3JhRWpCbjNiN3lDWGxXWkxXR1pNSzQ5S3lPcmIwYWxjRVVRN2p1Tkt6X29rWDIyaG1OLWxuODNmWFE?oc=5",
+  "fecha": "2026-12-18T21:40:32+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
   "id": "ab6ba420f454fa",
@@ -1500,6 +1660,16 @@
   "fecha": "2026-12-18T21:24:17+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "3ac1847b5608d0",
+  "fuente_id": "yahoo-finance",
+  "titular": "How major US stock indexes fared Friday 12/18/2026",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGtRYTZFaTFDRjhIelJ6QnlzWW16VXhoLS1TbFBHcU1xcVhyeW1pWm9KNlphTEJmUTVhaU50UjZqRzJ3VWgyM0lVVHdZSENfc0FianlEMndhMHZvM05rMmtXNTNScVNKZ0ozUDFGQXhST3I3YWJVYkxZYnAtY1pIZTI1LWxoeUROTU5KRXBwTFJDOGN6am1qVWwtSzFJVXB1aWc?oc=5",
+  "fecha": "2026-12-18T21:20:32+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "d425ff7a0d062c",
@@ -1723,6 +1893,17 @@
   "fecha": "2026-12-18T20:30:30+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "11d4610e8ef3a3",
+  "fuente_id": "el-universal",
+  "titular": "Más de 28 festivales en Bolívar: cuáles son y cómo vivirlos",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/bolivar-esta-en-ti/2026/12/18/mas-de-28-festivales-en-bolivar-cuales-son-y-como-vivirlos/",
+  "fecha": "2026-12-18T20:29:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGFpekRwQ2dDYVpYSFZ6S2NxMjZXVWNLbUdsLWFXRlpzRTRoa196TlZpV1lic2JjNWFQNk8yM2ZoM1NBMndkbWVNczNhLUdmTzZ2MUo0T3RVcmRtWHoyclY3akh5M2J3c0Z6c3dBenBFcVVqY2RkbEs1ZENtY1psOUd1ZFBfcTN6cDBHTnAxdDNiMi1ZWnNXOXV0UXBnTDBNSzdnSnZWVVp4MGJkdk9YUHJXc2VVdzhRVmNiUw?oc=5"
  },
  {
   "id": "50c89708d64a34",
@@ -1993,6 +2174,16 @@
   "fecha": "2026-12-18T19:48:39+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "df9521e9679ebb",
+  "fuente_id": "automation-com",
+  "titular": "UpNano Wins Major Industrial Order for High-Resolution 3D Production Systems",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ1N6b0lhNWpYS2dONjZhWWRPMHFmVk5nTG5qb25MM3E1SnF2ajVwaXN1bkhBM1BfZDFPbUQzTFh0LUJLUF9lMHdZYkhscVE4clBSMFFCcWI0cHQ1T1FmLW12cmIzUU5VNTdrNkd1RTFiNTdpenBtTUFzSE5UUVRuVE5zUUY2MXUzdlp4NUFIQlByVWtJMzFjUVhNYVk1S2F2am5Yd2RpV3Jac0VuajVqdQ?oc=5",
+  "fecha": "2026-12-18T19:47:39+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "afb05afa2f90b5",
@@ -3101,6 +3292,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "7879342213293c",
+  "fuente_id": "yahoo-finance",
+  "titular": "Coinbase says third-party vendor breach exposed some customer data",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVHI0YVlfSU51VlRBa1dmdVJiY01RZ3dNazQ0TXlmSzlyVTJoWGZxMk1vY2tjNFEyUXQ3bEgwbEREUXNaeHlQOWtfSHNUamJLZU9pQWFsMS1Wd3hDOThUY2p2NnlBSGRvMi12Q0Y3WEVtRXY1eVFpNEJqRk9EREhMVldiTXBwYlUzRFJBWDFzcXRRaGJESWwyTkIwZEtodw?oc=5",
+  "fecha": "2026-12-18T17:05:41+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "2563c6deb10c7f",
   "fuente_id": "el-heraldo",
   "titular": "‘La Navidad de Todos’ reúne a familias y visitantes en el Pueblito Cordobés, con entrada y transporte gratuitos",
@@ -3529,6 +3730,16 @@
   "fecha": "2026-12-18T16:22:05+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "bafb88a3dc52a8",
+  "fuente_id": "yahoo-finance",
+  "titular": "Darden Restaurants stock soars to a record high as Olive Garden partners with Uber Eats",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOVQ1b054b25qUHJ5NU16cXR3dndSb18ybDNPUWFCVGFOY1ZfSzVDLVVyMHZ2S2lCQlhRbS1PR3lybmtHREw1X2xMbk9DdUVzbHhYMDIxZjNaRXZ2NEFGUFZ2UWhXb09YMXF4UU01aE1IV3FLaE80UElKR0hHeEZ0MVFBWEx1aUNyd3hwbUx0NDdvVVFucVY0VnB1RTVPRFMxaU82UE5RNzJfSE9FLWpBMGJ3YVF6TFNsUk10OTlNTTJDX21pZVBzcW5PVVd0d0pFZE9yU2FqS2FQQVMwSHFzNTc0dGV6UQ?oc=5",
+  "fecha": "2026-12-18T16:21:54+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "f05476b1d974ae",
@@ -4434,6 +4645,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "a0b90d009ab68a",
+  "fuente_id": "yahoo-finance",
+  "titular": "Flight delayed or canceled? These U.S. airports ranked worst this year.",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYUpoTDQxUjVWbXNvdmI5ZHpXZEtLNG5HTndyaGNQVWdmeUVxZDR0ZUZXODNyVXhrcXdrYUdZMlU2TU9WcmQ3X2FDTVlnTGV2d1NsTVMtc3pzeHZaSWJ6OVRvRzR6V1BicjNKYjRBenhOUmoxSVZ3YXFQVmxzdlVLOUQxS3lvTjFZRVVORFJSc01IbklCMXRPQjVHVm54MjZvS0U5MFp5WjFlTXFPWVRydTZEbXA0U3JiYzIyNnJ1eG16dUFRMXZMdHZvdE9aQWpvNDVGQ2YyY3d3N1pHSDZB?oc=5",
+  "fecha": "2026-12-18T15:12:06+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "a622fba2c0983f",
   "fuente_id": "el-heraldo",
   "titular": "El dólar abre este viernes en $3.455 previo a la última reunión de tasas de interés",
@@ -4992,6 +5213,16 @@
   "fecha": "2026-12-18T14:23:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "37df5a250aeb34",
+  "fuente_id": "business-wire",
+  "titular": "Del Monte Corporation Names Mohammed Abbas Chief Executive Officer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaUQ5UjQ4ei1MTWVYb3ZSM3MzZ256d2d0WTltQ01DLXpZMjhzTjZlbGp6ZHF5MVVkRS1QZDNtOEFNWkNGeEtOVmpBVzhlU0ZIZWFSSzZjLUNoczlWZ3AxZDJ2WnhPeDZwblVhSVRzWjR6UzZ3M2NoTHBwcDB1OXhKczEzeUlJWEF5b2d1TWRGcDBfcWFCZzMyWkh3MWczYm9JVnNVM3pRVUlXMHdoaGg4SFh4SHJWVHBQdzg0VFVJUks?oc=5",
+  "fecha": "2026-12-18T14:23:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "fed95508799de6",
@@ -6435,6 +6666,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "4e14ba03ec3da5",
+  "fuente_id": "business-wire",
+  "titular": "TP-Link Systems Changes Its Name to Arqorem",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHdpUVluUXg5VWFER05oZUFMTUdhUkp3eUxfQ2RUSF9hYVhrQURsY2NvYzNEaEdVcnQwdHNHZzBvRlpFVU1CMDhnUEo5RjlzNTBzRHBmdllqbThIdWxvV243cGZWOGtHeDJkYWdfQUNIZmUyaHNaeS1RRFVmX1pSNTZLa3VYeFhLall1RFlDR1VvY3RqZFMwc21TZEZ3NzF2NXc?oc=5",
+  "fecha": "2026-12-18T11:54:06+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
+ },
+ {
   "id": "e80e594ced6fe2",
   "fuente_id": "yahoo-finance",
   "titular": "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History",
@@ -6773,6 +7014,16 @@
   "fecha": "2026-12-18T11:09:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "0b3ce1c13c39c5",
+  "fuente_id": "unicef",
+  "titular": "Search Jobs",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNTW1UeU5uaG9zSnJDU3pSZ0lMd2pnR2g2NFc4dTNlWlFMNjg3ZXFXV1RtVTJBSXlTcXBQQWdVQWNtNHREdTJucWNtQ190Z1c3ejJTZUxidDBYTVNsTEZOTi0xZnRyUHhuSlRaLV9ydEZTT2JBM1NVRmFoS3EwMHdvd04zWFlsYUNvckVXdHZ5bnlTZl9md0I5Z2NwWElqanFZaUpzTlJyeWk3T0ZxY19uVUR0Vk0zVHg4WnNrZDJuVTF5MWg3YU5lV0FRRy0wU0tnNThNd3Q3Q1VkeW9ta0E1bDBST1N6OExLTHg0cWx5YTF0Zk1ucVpBNTBDSWtTNmVmWUpvR3I0bHRMTFM4X0ppTVA4T1Q5UmJBcENZLVNPbXN3YVZtVEZKemRpT0xSM3VuS1VSMG92QklxLThZYXFzYWpfeWxHaklUcEJkOEhSUnZ5dDN2LVpYWA?oc=5",
+  "fecha": "2026-12-18T11:07:44+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
   "id": "469bf9f7db3a9c",
@@ -7452,6 +7703,16 @@
   "enlace": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
   "fecha": "2026-12-18T09:12:30+00:00",
   "via": "rss",
+  "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "4b748797f00238",
+  "fuente_id": "yahoo-finance",
+  "titular": "Micron stock falls despite handily topping estimates amid high expectations",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPanhINTgweExfc3N4VTFrWXRkSEg4czB2dVdjZGpVamUtcHlUX1N1M2dRVVByakhWRG44MU9EUDBZcjVXcWl0ZF9meld2RkdPUkxKV0FvV3ppMmZ4cmxOX3pLR1NPRDM0TjVZb2FtZ1BQc01FanFHTzBpeUN3WWtKYmpITkpfQTFhRFlrR2dVUE85QlBJelRnd09OeFp4aDlBRk5NTXNRQjBlWFR3ZW56allPZU9Ud2tfcmxuQWthTkJ1NXR0ZHJFTXQyRHdoUG5ZdUpfaEdR?oc=5",
+  "fecha": "2026-12-18T09:09:27+00:00",
+  "via": "google_news",
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
