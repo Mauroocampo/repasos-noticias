@@ -4686,6 +4686,16 @@
   "primera_vista": "2026-12-16T20:08:01+00:00"
  },
  {
+  "id": "b74283309ba3b4",
+  "fuente_id": "business-wire",
+  "titular": "Net Asset Value(s)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeER0ckdWb3BCRi1icE14dGttaF9wbHI2Q0VjdVMtNU16SHhyakZsVzhVLUs0MzB6SmVIUXVUSWVMSGFNYzdVWHZwT01JOFZfM2Z3clBvNmdsbUxSYzV4MlNJS0pKd2VfdTRKbXpmaG5Gb3Y5M0NlYWsxNzlpUG5tTG5jaExYSXFvbGVuZ0c0cTdMVzVHdnBDVE9abDEyalUtRldHeTIzU1dKN0FIbkFRcklXVFVRS3ltUlQ3bGl3clpSZDRDVUVQZw?oc=5",
+  "fecha": "2026-12-16T16:21:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
   "id": "b9c15dcd6640fe",
   "fuente_id": "yahoo-finance",
   "titular": "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
@@ -6353,6 +6363,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "894860b2e18fd8",
+  "fuente_id": "business-wire",
+  "titular": "Metaview introduces fillmore for founders: the AI recruiting coworker with nearly 400,000 hours of experience",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU0c1QXFYTVlDQ3NJY0F1UHMyemhyeGM1aG1DNnlxai1mU2N0Z2dzLUtwMUpTaUdBXzZGRVhlbTh1dldOMU9rYTE4MG80WnBQVG1UcDkxdS1FVnBtTi0weFV1VVVFd2xPaHFiVHdpaEFkWVJKTmZhOC1CSXNpdGlHdV9LelI5c1JDczN1bndabWU1NUR4VU5BRjlndnhNMmE0dnEtUFl0bnViRjNfMzBXT2tjMHctbUlaWjU0NFZkd3J2YV9kX29UU0hFM0c0Q1Y4SlMyVXRfZHppWFVJWDlKUUpJWmlMSlM2OGVQbThOaWN5NC1CVDE4?oc=5",
+  "fecha": "2026-12-16T14:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
   "id": "81e4a4a699baa7",
   "fuente_id": "macrumors",
   "titular": "YouTube Brings Back Classic iPhone App Icon After 14 Years",
@@ -6826,6 +6846,26 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "a52f797d945918",
+  "fuente_id": "business-wire",
+  "titular": "AHEAD Secures Significant Investment from Leonard Green & Partners",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUlaVTV6clJGYWs3NTk4QVRFRElMYXh5SWs1eF9PVzJldG1VaUlpTTBZaDQyV0o2Mklxd3RSbmVBcVM5OXp2ZW81dDhYUE5DR0thMzUtaktuRklXZ18tcmJ2TU1EbW05SUtnbENYWGhHaXRxdUhoWmNFM0ZRMkExc0FvMnU5QllYSUw4ZS1fbnVIWkVMMzV2cEtBTU82bV9PZURmY0Z2Z3kyQ25RTXFwbGwxbHRHdFlhRzZHRzRn?oc=5",
+  "fecha": "2026-12-16T13:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "2a41137337e276",
+  "fuente_id": "business-wire",
+  "titular": "Elevance Health Unveils New Health Plan Without Traditional Deductibles or Copays",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYUp1eVVZY296Q1JMTXhWbGU5c29hSkJyWXpyUFZ2UW5BVnNwbXJuUnBEaGMtamtEbkJlak1oYmR5UWRGR181UmhoajhQd056TXRMWGRIUGxFam42aHZfb0RGZmItRms1WTkteGlRd1pMMERPTmVpa3RHcjVfS2s0Z2VvQVJrVXhrdWx0Szc4QnFLOFg5Ry1Gay1JeG1qMG9Ydmpvay03VHVIcjNfTHNybThqT0pucFdNdXBpY1pWZF93bnhnYkZ0QTltaFh4dU80bHI1eA?oc=5",
+  "fecha": "2026-12-16T13:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
   "id": "efe689e05062f9",
   "fuente_id": "cybersecurity-news",
   "titular": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
@@ -7074,6 +7114,16 @@
   "fecha": "2026-12-16T12:30:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-16T20:08:01+00:00"
+ },
+ {
+  "id": "a6b00ae4d8b48c",
+  "fuente_id": "business-wire",
+  "titular": "Jabil Posts First Quarter Results",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1ZSb3F2OXFSY29XUnA2V0RsemIyUU02U2w3eHVfd3RHRzh6NVBTZXR5LVZqWW50Y1BRbURLS1diZ2hlNkhKTXRpU0dXaUFvVjZCMHg2UXBsLVdPS3R0bXdYVXMwTVZrWEpuQkhTSDdkcDR2cFpoamNyb05ZcUVsMXBPOE9LSXFaU0p3YVp0Z3BBRV9U?oc=5",
+  "fecha": "2026-12-16T12:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
   "id": "8cff4144fd8b1d",
@@ -8747,6 +8797,17 @@
   "fecha": "2026-12-16T08:00:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "2598f77f829cd5",
+  "fuente_id": "bbva",
+  "titular": "¿Qué es más sostenible en Navidad: un árbol natural o artificial?",
+  "bajada": "",
+  "enlace": "https://www.bbva.com/es/sostenibilidad/que-es-mejor-un-arbol-natural-o-artificial-en-navidad/",
+  "fecha": "2026-12-16T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-21T20:01:54+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaVRNZzdGNUxGQTJJc1hxY3hyNTFUbFFuekhYMGxuV1ZFLWJ6SG9kOC1rMmpOSTJHY0U3a0MyaXRtYlFCTVF5NlZNT0o0dlAyTWZPUFhUYXZBTGxxdXZjODczMWZkTjNiMGotYVN0clQzZTV5RmlDaVFNWTZHSG1DeUV5Ml9EQ3NWb2tXTmQ4NjVtM0cwOExmOQ?oc=5"
  },
  {
   "id": "94478101382c88",
