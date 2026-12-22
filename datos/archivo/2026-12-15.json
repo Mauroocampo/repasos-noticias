@@ -842,6 +842,16 @@
   "primera_vista": "2026-12-16T04:55:10+00:00"
  },
  {
+  "id": "fc3db1a51e8fe3",
+  "fuente_id": "marklines",
+  "titular": "Honda, Nissan release November 2026 new car sales figures in China, both down over 50% y/y",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40SHdNcjFZcEhwTXRLWnB5QjR0Tlp2dGpTOGUyQVdhTHd3cVZCLWpYSEl5OE9oS3dWdi00UlVPSy1GOVF2eUlRRGprcGEzVTdFbmc?oc=5",
+  "fecha": "2026-12-16T02:24:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-22T17:49:36+00:00"
+ },
+ {
   "id": "edcf1a1298240c",
   "fuente_id": "la-republica",
   "titular": "Panorama en Colombia de cara al aumento de más de 10% del salario mínimo para 2027",
@@ -10338,6 +10348,16 @@
   "fecha": "2026-12-15T05:01:21+00:00",
   "via": "rss",
   "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "04d321595148d4",
+  "fuente_id": "la-republica",
+  "titular": "Apps de transporte en Colombia: precios, elección de conductor y seguridad",
+  "bajada": "Elegir una app de transporte en Colombia implica algo más que comparar tarifas. Con quién viaja, cómo puede pagar, qué herramientas de seguridad tiene a la...",
+  "enlace": "https://www.larepublica.co/internet-economy/apps-de-transporte-en-colombia-precios-eleccion-de-conductor-y-seguridad-4547242",
+  "fecha": "2026-12-15T05:01:20+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-22T17:49:36+00:00"
  },
  {
   "id": "9f3ac312916b75",
