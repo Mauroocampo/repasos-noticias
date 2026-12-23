@@ -1,5 +1,15 @@
 [
  {
+  "id": "be488a9ccf3db5",
+  "fuente_id": "cyberpress",
+  "titular": "Critical Node.js Vulnerability Allows Attackers to Execute Remote Code Without Authentication",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2cVlHZTg5aHl0TGdxR0VGYVk0T3k1dGliY1lBQlhwVlZOUHFKV0pQS0REMlVPeGpQNnVOQlZBNDNwbEMxOFU2N19tYkVLMFE3T0puRXM0OHdHbmpYV0Yxbkp3dEvSAWRBVV95cUxQdnFZR2U4OWh5dExncUdFRmFZNE95NXRpYmNZQUJYcFZWTlBxSldKUEtERDJVT3hqUDZ1TkJWQTQzcGxDMThVNjdfbWJFSzBRN09KbkVzNDh3R25qWFdGMW5Kd3RL?oc=5",
+  "fecha": "2026-12-18T04:58:22+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "4a1bfb62cbbea4",
   "fuente_id": "bbc-mundo",
   "titular": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
@@ -18,6 +28,16 @@
   "fecha": "2026-12-18T04:48:37+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "5027dc263a9314",
+  "fuente_id": "cybersecurity-news",
+  "titular": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02QnYzZV9jRC1sSFI0RlJxb3F4RlFtQlNsN3RsYzYybWhNT0VUSnpDWUV5QndhVmd6ZmFsc0xaal9NQkR6VGNTMG5oQjF1YUxreV9Db0JLOEt5M2vSAWBBVV95cUxQR3NmUXhXOTc5eG9nSlRpbU0wXzI1SlNQU1lCNlNJb0U2elZqaTBydlFVbWplclNOUzFKNTVZTk9oMnl0c2QtN1lvNHQ4RXJQS0F2UG1GSzdBSlVXal9vbEY?oc=5",
+  "fecha": "2026-12-18T04:45:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "e377e0e7166ee9",
@@ -160,6 +180,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "da3408554f15e6",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HejNRUEhLTzVBV2FoMmcwV2czcHVLRzMwUjMwYm9tNF8wS1RCNkswSWd5cGdJYXZJbnN2eFV6Y05xWHBrZnRDcGRmLVZZTnNWRjNDbDdIR00xSUtEUlBiQWhiSdIBaEFVX3lxTE9lREdodWc2VzRDaF90QXdyNWdZOWJtNGFZRGY3M2ZqXzJzSVFZeXpELTFidS1jYmhxQVAwTWZxUTBqOGp0MEJwTEhlLTB0dXNDdi1lUmdhZnI3SzU1UVU1MmZGb003cUFP?oc=5",
+  "fecha": "2026-12-18T03:54:25+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "f1b99d14f8522d",
   "fuente_id": "ecommercenews",
   "titular": "China-linked hackers use AI to hit 290 organisations",
@@ -298,6 +328,16 @@
   "fecha": "2026-12-18T03:01:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "88636682a1e6bd",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WVFlCQl9NTXRnaWFtVjZZR0I0SXp1THhRdDFmUnFNODB1SmZRSHM1cUN3YUYxdW5rM2I2Y0pVZDdoMUszX0oybDlBcTRmSVBlMTdSSkxiRmRJNzlRemFiQXpadzdBb3ZtM0cwb2hMTTBkRE9BLUNXN0V30gF_QVVfeXFMT00zVDdaYVozdXo5dEs3aXF4TUpkV1plSkZJSUNMVU5OQ2ZNYXBYOVVsQ2ZoRENwN0stUGNtMEtaQ3lKUjlNNnlENDBiSzNGUHI3djdOd3lnSjgwelNiZ0tLM1VrZ2tnY0dqX09ENUhGUnRZM1VmbmZyazVhMVZoNA?oc=5",
+  "fecha": "2026-12-18T03:00:53+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "8c9ed2249a0b3f",
@@ -1954,6 +1994,16 @@
   "fecha": "2026-12-17T21:30:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "3abfa72025aa7e",
+  "fuente_id": "business-wire",
+  "titular": "MetLife Announces New Leadership Roles to Advance New Frontier Strategy",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMGI3ZFdZdVBlbEo3eWhKR0xkLXRGUWdtUnZyZWZkTnAtdHhWa3FobS1SamUtaEk1cldFb21oNG9aOG83MDRKSVBJUmlOTENaeWJXZmxzbjV1X0tJSkdsT3FJaUJuNmYwc3QzdXBSOXRUXzlnMnFTdWFTQS1JYy1EeVRoTW1Cb1ZxbHgyODZub1lTcC0zX0xEZllia0lpeWcyc0JDZHdJQmtJdnlVa1JCVENTQ0NFWTc1RTA5ZzNMa0VaX29rY1Nj?oc=5",
+  "fecha": "2026-12-17T21:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "d313f72a8af6e5",
@@ -3661,6 +3711,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "accd922f326590",
+  "fuente_id": "cyberpress",
+  "titular": "What Security Teams Still Get Wrong in 2027, According to Reddit",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1X0tza1NBYlNiWXBJX1JqR3R0NzI5RG8yd1VBQ1FkSWhFSkxBbTFveVpiMmEyMlNvMXA0b3BDcTFfckl3QWZmTkJtbFZqRVFnY2Rkd3FGWE0ySXRsMWR4c1B1N2ZYNUo3OUR6MGVOd0RSaE9JY2fSAXZBVV95cUxQdV9Lc2tTQWJTYllwSV9Sakd0dDcyOURvMndVQUNRZEloRUpMQW0xb3laYjJhMjJTbzFwNG9wQ3ExX3JJd0FmZk5CbWxWakVRZ2NkZHdxRlhNMkl0bDFkeHNQdTdmWDVKNzlEejBlTndEUmhPSWNn?oc=5",
+  "fecha": "2026-12-17T16:45:57+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "05edac945f2fef",
   "fuente_id": "yahoo-finance",
   "titular": "House follows Senate in passing China car ban bill, with Trump's signature the last hurdle",
@@ -4825,6 +4885,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "692ced22405a64",
+  "fuente_id": "business-wire",
+  "titular": "Aramark’s Avendra International Acquires Spanish-Based Coperama",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjZzSFNSS2p2UEJkMGJBTkVDUVlzcWlhMDdUV084bExpbEQtb2FMNnA5blV3LWJKUTAxa245UWxGZVEyWllSYnFhZDBFcHZPLXpSWGFmelEwWlZhdWxkWGcwRXR5WnZhcXZwVXh6dnh6Uld6S0hfWkdtbUU2Y0hXUkxZc2QxcldhSWx6SXR6YjNuODI2SnlXbEotUEdqVlRZZ1VZdUphT0ZCbmZNZmFwU2NJU0JiTGI1WVRF?oc=5",
+  "fecha": "2026-12-17T15:35:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "3ff9f33c1644a6",
   "fuente_id": "unite-ai",
   "titular": "AI Is Building Software Faster Than Engineers Can Understand It",
@@ -5654,6 +5724,16 @@
   "via": "google_news",
   "primera_vista": "2026-12-17T17:02:17+00:00",
   "enlace_google_news": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQejdMMFgtSGNjbkktV2M0LU1TVkpMOXc2eXZRZE5xLU5zLTlRaUtJQnlhdWtBLXNjNXRwNG9MRlhFeEVtNTY4VjdoV0tqckV6OVpyOU5XclNWYnltTDF3aHlPMHRHX2ItcmxiWUZhUENnWWFCWmt6dWVYREx0a1Zid29YNUNnMThObmJ0RjV4bWNodlhhV1NUWXRkaWZZNVJ5NVVkVjNLN2NiM1pYQXlCY2lmVWdpcUt4Q0pianc4REZoTlZ6U0U0?oc=5"
+ },
+ {
+  "id": "030c70824fcf7d",
+  "fuente_id": "cybersecurity-news",
+  "titular": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjZkRHdjFFT3IwdVdvOGl3RzliWWQyclp2S3U3YWI0d1NINlR4RTZvVUhmcUlUaGwyZWxaS3NmbUo0TmNWQ1JQempzdHl4MlF1bGVlQlNSVDktaXRaOWfSAWNBVV95cUxNVzNrREtKWU8wdndaQ3FfeWJGUkZvclN0SGZyQjk5UlVjYTQyWFhjRmp4UHBycjBEOVdwdkZpaVJRdjgtUmk0ZURWdV9Bd19hb3RaalZLZFljZGU2SDRGRjhBeDQ?oc=5",
+  "fecha": "2026-12-17T14:36:13+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "626574047cfacb",
@@ -7149,6 +7229,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "213ecf7fe7fe9f",
+  "fuente_id": "cyberpress",
+  "titular": "Microsoft Reports Active Exploitation of Critical IIS2Bleed Security Vulnerability",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Y3FXc0ZIRFB1U3BfeHVrb1c3X1pKYnlzckVyZ2lTNTY4QWR4YmJXbjRGVF9QdWRoNUI3MkNIY2dGN29RNHk1WGJSc05sb0E3UEFITWRSek1ENmF6QV94YW4wa3plSTdMbTVzbVctZDZYbnPSAXNBVV95cUxQdWNxV3NGSERQdVNwX3h1a29XN19aSmJ5c3JFcmdpUzU2OEFkeGJiV240RlRfUHVkaDVCNzJDSGNnRjdvUTR5NVhiUnNObG9BN1BBSE1kUnpNRDZhekFfeGFuMGt6ZUk3TG01c21XLWQ2WG5z?oc=5",
+  "fecha": "2026-12-17T12:24:10+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "c369d7b07c1c43",
   "fuente_id": "wsj",
   "titular": "Energy & Utilities Roundup: Market Talk",
@@ -7810,6 +7900,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "1f9204f6a7af01",
+  "fuente_id": "cyberpress",
+  "titular": "Microsoft 365 Outage Disrupts Multiple Services, Triggering Sign-In Errors and HTTP 503 Failures",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IR05KbmhXalQ5djV1RGFxLWd5dTlkQXN2WXhFSFhnYUZTM21JaUtaUXQ4RDd5dEE4TDl1bW1SY0NfTG1neVJJV1RldEpya05JX1U3SmVMVEhzQdIBWkFVX3lxTE1IR05KbmhXalQ5djV1RGFxLWd5dTlkQXN2WXhFSFhnYUZTM21JaUtaUXQ4RDd5dEE4TDl1bW1SY0NfTG1neVJJV1RldEpya05JX1U3SmVMVEhzQQ?oc=5",
+  "fecha": "2026-12-17T11:20:59+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "62d85201148d4b",
   "fuente_id": "portafolio",
   "titular": "A cuentagotas avanza la aprobación de la Ley de Rescate Económico en plenarias del Congreso",
@@ -7838,6 +7938,16 @@
   "fecha": "2026-12-17T11:15:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-17T17:02:17+00:00"
+ },
+ {
+  "id": "8b8a7812ec8a40",
+  "fuente_id": "cyberpress",
+  "titular": "Hackers Exploit FortiWeb Vulnerability to Create Backdoor Admin Accounts and Steal Credentials",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43TkFMQlpJRU5Nc2M1VE53NTJZSTNpX0ZJS2FBZnBrUEhINWVxeF8yMnEyaUszci1rbUQweHNZMTRJSlpDZkFUWGZXdEZYNkpmVWtEZWVTb0ZLd9IBWkFVX3lxTE43TkFMQlpJRU5Nc2M1VE53NTJZSTNpX0ZJS2FBZnBrUEhINWVxeF8yMnEyaUszci1rbUQweHNZMTRJSlpDZkFUWGZXdEZYNkpmVWtEZWVTb0ZLdw?oc=5",
+  "fecha": "2026-12-17T11:14:36+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "9aecbcebb47f5b",
@@ -8130,6 +8240,16 @@
   "primera_vista": "2026-12-17T17:02:17+00:00"
  },
  {
+  "id": "691ffd5bfcd1d5",
+  "fuente_id": "cyberpress",
+  "titular": "HashWhisker Windows RAT Packs 22 Commands for Snooping and File Theft",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pMjdHN0lyUXpZd0o0TEl1UlVhaUt3NXRQdFRLLS13UG14UlZNOExYVmFSOEFBaW45Wm16dU43N1diNVRHQjQ2NDZnd3B0cW9saHVxTU10cDlkRmcxMHBZVkJmakgtbmfSAWdBVV95cUxPaTI3RzdJclF6WXdKNExJdVJVYWlLdzV0UHRUSy0td1BteFJWTThMWFZhUjhBQWluOVptenVONzdXYjVUR0I0NjQ2Z3dwdHFvbGh1cU1NdHA5ZEZnMTBwWVZCZmpILW5n?oc=5",
+  "fecha": "2026-12-17T10:01:23+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "a59feaab7e2bf4",
   "fuente_id": "wired",
   "titular": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
@@ -8318,6 +8438,16 @@
   "fecha": "2026-12-17T09:24:54+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-17T17:02:17+00:00"
+ },
+ {
+  "id": "6b4d004cf2b295",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Critical GitLab Exiftool Flaw Lets Malicious Images Trigger Code Execution on Servers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0QXgzSDMtTFJrS0Jwa1hUSEotSktOSDRodjBDMmlYM2pkYURtQ0NlamZ3SzVlZVg2YzVrcUcySC1yTF9iVjl4MlJnSkVlQnZvQUNBcTRhaHhUYWowUFpEbdIBZkFVX3lxTE5PU1pGVHE0XzdteGVlRDNwS2tlWGZJdjJyT3ZYeG1OZHExUGlpNEJtblpFdWRDSkpfNjlMSDJ1U2ZuZ0ZBdVlpX3FpQjlDTjg3YmNUcG82cEFBZ0JwRlBVeVhDRUMtQQ?oc=5",
+  "fecha": "2026-12-17T09:24:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "84c9c895a80a85",

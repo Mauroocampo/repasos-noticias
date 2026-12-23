@@ -161,6 +161,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "04c58b3761c8d8",
+  "fuente_id": "cybersecurity-news",
+  "titular": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmJhblZuQzVvUkZaaUM1ZzBsQmFZYWZENU01azU4REZBODRYSmdMWVB0dmZfOXhHQ2x4dmhuN0dOUTN6cEY3UlNQd3Q4SjhnZzdJZWhPbWVCb0pRcUpFZWVPOUpnNXVKUjRJRW9lUnBxSnZDa25QOXpRa2d1dUVUMFh6bmF0LUnSAYwBQVVfeXFMT1lsT1RJNksxcUNDNG4wZC1xY1hoLVVucF94MFZNQTQ1TENkSUtuRUZUNHNGWEU2a3JtMnBDWmZ6eDdGSm1QOXQ2WWNrdGFSdlE0Q1VEY0Y0bzdoOFlxQ0dZRGdBUzZiY1VLUWVZMTk2dEJ5QVZpNXQ3UE5QeHF1andyU2JVclUxOGRVQ2Q?oc=5",
+  "fecha": "2026-12-19T03:02:05+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "3de8b7876887c3",
   "fuente_id": "thehackerwire",
   "titular": "CVE-2026-128891: Critical Format String Flaw in IBM Netezza Exposes Appliances to Remote Code Execution",
@@ -219,6 +229,16 @@
   "fecha": "2026-12-19T02:49:03+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "452b38dada1b6f",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIbHluajV5dEpROEZBRWozd1Q0YVB0UDZ6REIyMENMRmpqZkhCSUdCMWdRRGM0WV9aQkFfWVVGZUxZa1N6VUZIdGZTQUxiTERVTlBOQUd2V3ZGVmw5aVVtc2w3NW13c3o4c1RsOWtwZGZabVJMLWdZ0gGUAUFVX3lxTE9tTC0tU09INmtXS0djbzF2SzZSZzBzdEVoRXdQVlc2Uk9zeWxJSzZ2Wk9uOEZjN1hSNkVkZ0c5Tk5qakw4SVRZNkdfcnBveG45YnR3YnNRM3VOdGREc29rbklZdUp3bnBINnF3bEd2bGc1WkxGTjdUazBZSHdRUF9oMHM2V0NrY2dKSVd5STFwS1U4R04?oc=5",
+  "fecha": "2026-12-19T02:49:03+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "95f4cb276a04ec",
@@ -3542,6 +3562,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "1a974db4166417",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hdm1oYXB6VFZHaWpjdGZ5M2JHZmRsYWJIeFBhNENWaUhfQkxaZjY4ay0zYlZkcG16eUdBSXVzaElMMjhKQ2ZmOXFHSXZydHREeHlfZ2JjeTY1VGNnV3MwdURIVkk0VHlxbHfSAW9BVV95cUxNcnVNTVpQNWV5V0hUT2VMM0g1RXdBY21VSnFOWFFEM2hKaG04U2lXUG1pWVFXWW1DbHhSekZOcnkxME9xcTRIcHh4Z3VSamU0cm5kZWROSWRSNGFvZHNlYUc3WlNqb1Blbm5haThYQjQ?oc=5",
+  "fecha": "2026-12-18T16:51:57+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "f003d558359c07",
   "fuente_id": "el-heraldo",
   "titular": "Salwa Maloof presenta el video oficial de ‘Pa’ Todo el Mundo’, una apuesta al ritmo del Carnaval",
@@ -4985,6 +5015,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "5429fe6adf1d04",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yY0ZBUjRPUXI5bkpKNDdxd0RzR1BrWWhsQ2M1aURrS1JQcGFnSTV3YmY1NjdmTGNUeTV4b0E3V0wzc2s1VjJKNUhOa29KWlNJMlB4LdIBWkFVX3lxTFBNY2ZkVmFxZ0tmZE82dnRObHVLQ0t0QzdWWkJlWjZxR1ZqbmJ0bEdhWWV3elpvM0NwRmFOY1F3V1ZyaWtzc09wb2o5TmNwckdCZ1M0UGtta1MyZw?oc=5",
+  "fecha": "2026-12-18T14:57:25+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "fed4fee9f77f42",
   "fuente_id": "portafolio",
   "titular": "Colombia, un país marítimo: seguridad, competitividad y desarrollo",
@@ -5625,6 +5665,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "1a3388fff3463f",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TYW02aHF5UEVQci1haXMtVVdRUDh5d1VuR3hyVGRxekstVGRQazNaSzRMLXRMVno5ZVNWb2lVS2oxc0F4MFdaNVBaR3FRSjBYc1JNMGllVnZidC13MTNUVXpicFdreXFuUUZR0gFwQVVfeXFMT3BkWk9TOUJ0QTctMFhqZldPOGo1MENXdE1sdXNWbXJoTjRZWU1lOS1Ha0F1YlhsZlhsaGRhQjVqY09ydEZBVW8xNE5FcUJiZ3hvSE5sY3V3Vlc0c1BKLVJkV2Jfb3JjcElOOU5NRlprMw?oc=5",
+  "fecha": "2026-12-18T14:01:53+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "95eab374467050",
   "fuente_id": "wsj",
   "titular": "Crude Futures Mixed in Choppy Trade After Rally",
@@ -5896,6 +5946,16 @@
   "enlace_google_news": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUndIenRNaFVXbk9MMk1sUXN5aGx6Zmg4SnZUS3VXVWl4MnUzakZaZVN6SlpZWHlRNnota3JBSTBHaC1yNlh2cnNaRklwaDRSeDl4RVVXZzFDUnVWQ1hiemRyelNucTlXd01hTUhpOFJpR3J0aklkdXhVMDVpYlRpalVEVmJpR1Zoa1VidkRINmhIdklRLTJDd3lTZFRlcjBEVTJBZkF3Q29WNnZkSW1LUXY1amFfWGczblBrTm5fZzh3T1h1MHJVUXVzVQ?oc=5"
  },
  {
+  "id": "75d1b44ddc0a73",
+  "fuente_id": "cybersecurity-news",
+  "titular": "AI-Powered Cyberattacks Could Disrupt US Banks and Threaten the Financial System",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tcE1NV1pvczdhYUpWVEVoaGtxbTY5YlBsNkVHTVdIc3JyOFg4VmZwZUpRX2MzRmhfMW83VVBWYWxEWTVxZktPSVhGOWN5eXVUcy14WFJieTVpbmpUUUpCSnpiRnY1X1dIUmpkeS1fZHhlSC14?oc=5",
+  "fecha": "2026-12-18T13:36:03+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "444c09508b026f",
   "fuente_id": "yahoo-finance",
   "titular": "Micron's monster quarter came with a nasty surprise for AI investors",
@@ -5964,6 +6024,16 @@
   "fecha": "2026-12-18T13:31:30+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "8466b06c9f6413",
+  "fuente_id": "cyberpress",
+  "titular": "8 Best Data Security Posture Management (DSPM) Tools for Every Business Size (2027)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyWW1ONlh6TldhR2huM2VWTjJKSEl0VFNENjB3dThvSjRna083aGQyYURkTklWenAyWWZ3cmNZWVlOdThOOXJma3pvN2lPS3JIOHpiWEZnTFlGbkozTUFjeWVkRHZBRHPSAWdBVV95cUxQMlltTjZYek5XYUdobjNlVk4ySkhJdFRTRDYwd3U4b0o0Z2tPN2hkMmFEZE5JVnpwMllmd3JjWVlZTnU4TjlyZmt6bzdpT0tySDh6YlhGZ0xZRm5KM01BY3llZER2QURz?oc=5",
+  "fecha": "2026-12-18T13:31:30+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "753fdf383b745e",
@@ -6486,6 +6556,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "800e0c01fd583a",
+  "fuente_id": "cyberpress",
+  "titular": "Abbott Cancer Diagnostics Breach Impacts Nearly 14.5 Million Individuals",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ibVBuLVcyaVRKM0pUWncwV3Z4UHBTXzFSUUZrWnlYazJ1V0h0N1NCM2p5NE5sYTN1cGJIQ0pxUHVNMWkzQ3NQQy1RaW9IaEN2cExyMHVnVmkxMzl3Qi1zelpOdXdfWUXSAWdBVV95cUxPYm1Qbi1XMmlUSjNKVFp3MFd2eFBwU18xUlFGa1p5WGsydVdIdDdTQjNqeTRObGEzdXBiSENKcVB1TTFpM0NzUEMtUWlvSGhDdnBMcjB1Z1ZpMTM5d0Itc3paTnV3X1lF?oc=5",
+  "fecha": "2026-12-18T12:40:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "650b200dec624e",
   "fuente_id": "el-heraldo",
   "titular": "Angie Rodríguez está en Estados Unidos: la exdirectora del Dapre declararía contra Gustavo Petro ante la justicia de ese país",
@@ -6684,6 +6764,16 @@
   "fecha": "2026-12-18T12:16:46+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "e55f60528a1780",
+  "fuente_id": "cyberpress",
+  "titular": "Acronis Confirms Active Attacks Targeting cPanel & WHM Backup Plugin Vulnerabilities",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfaHVJRE5jMkZRcDJtWGRZc1Z5aEd6ZDhRTDdPVUZGRlljZ21VVnh5UjZ0ekduRFRYczlJV1VHendNQ1kwZ2l5SnhBcTVQQnZ1VUdId1BMZ19LWXgtSDBlR1R0NGpiT3plUlNQTXpvalc4U0J3Nm5IN1FJanLSAXxBVV95cUxQX2h1SUROYzJGUXAybVhkWXNWeWhHemQ4UUw3T1VGRkZZY2dtVVZ4eVI2dHpHbkRUWHM5SVdVR3p3TUNZMGdpeUp4QXE1UEJ2dVVHSHdQTGdfS1l4LUgwZUdUdDRqYk96ZVJTUE16b2pXOFNCdzZuSDdRSWpy?oc=5",
+  "fecha": "2026-12-18T12:16:46+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "7ba96543487867",
@@ -6934,6 +7024,16 @@
   "fecha": "2026-12-18T11:49:55+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "2ba621ef5a9730",
+  "fuente_id": "cyberpress",
+  "titular": "Microsoft Confirms Repeated Windows 11 Update Failures With Error 0x800f081f",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PMHdlUTVzZmNJY2o0bFJFVHVqaGRuWkVrOWZDT1pnRHJNOVg5OW9aMXlJNFl1SEtYMGhLSk9rTlZPbThSSXU4N1dNQjF0ZEpvSDY0NnFmWktWM0FRZmo2UGJxb9IBY0FVX3lxTE1PMHdlUTVzZmNJY2o0bFJFVHVqaGRuWkVrOWZDT1pnRHJNOVg5OW9aMXlJNFl1SEtYMGhLSk9rTlZPbThSSXU4N1dNQjF0ZEpvSDY0NnFmWktWM0FRZmo2UGJxbw?oc=5",
+  "fecha": "2026-12-18T11:49:55+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "bc3c058c49c39c",
@@ -7506,6 +7606,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "39311c74a74190",
+  "fuente_id": "cyberpress",
+  "titular": "Home",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LdWd6MUxjR2tDdDVDUVVEMTlfc2U4LU5GQWp3T2phdHBhVjhKSEt5YzlleE9ram1yTGhmb3dLTEhITGdfZGlHTw?oc=5",
+  "fecha": "2026-12-18T10:35:21+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "81b020b48eb8d7",
   "fuente_id": "yahoo-finance",
   "titular": "Nike's earnings disaster shows its turnaround is going nowhere",
@@ -7534,6 +7644,16 @@
   "fecha": "2026-12-18T10:31:33+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "5caf356e9a8384",
+  "fuente_id": "cyberpress",
+  "titular": "Google Chrome Vulnerability Allows Attackers to Execute Remote Code Through Malicious HTML Pages",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vWElQbVd6TVZFSWZzYU5qbl9OSVpYLU4yWFc1SHpvWTlRbnFwbXdPS00xcG8wVjI3Z3ZQTUJ2aWNmbFk5VGdSa0lmQm5aNWpxTkdCVWUtcGhNZzNrX3VVTNIBYEFVX3lxTE9vWElQbVd6TVZFSWZzYU5qbl9OSVpYLU4yWFc1SHpvWTlRbnFwbXdPS00xcG8wVjI3Z3ZQTUJ2aWNmbFk5VGdSa0lmQm5aNWpxTkdCVWUtcGhNZzNrX3VVTA?oc=5",
+  "fecha": "2026-12-18T10:31:33+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "0c6972bbafa1bc",
@@ -7594,6 +7714,16 @@
   "fecha": "2026-12-18T10:29:40+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "173f515d2deaca",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Windows 11 Update Fails at 99%, Microsoft Says Some PCs May Need a Windows Reinstall",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10T0Q1X2gtVko5elc2QTM4VWM3Mm85cnY1S29sX29oQnJSckJsbmlhVDFVX0xLRzd4NjdaOHNDRVpYckhoam10ekE5aFlFQzFIVGpoTXFjQi1mVG5XYllwaVoyTXXSAWpBVV95cUxNOHhGcncwblBqLW54VXVvSlNjV3JwMHg1SWpxNFprX0dSemptRkpZeXFEbllneUFPdE5HaU9ISEVfUENVTVdsS0VvemdGd1FWdnRNbXg5amotWHZwQ0JrbGpFUEhvdFBJLU93?oc=5",
+  "fecha": "2026-12-18T10:29:40+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "7e808c52d21af4",
@@ -7696,6 +7826,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "544b40c553e45f",
+  "fuente_id": "cyberpress",
+  "titular": "Hackers Could Exploit Critical SonicWall SMA 1000 Flaw to Gain Unauthorized Access",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PeFMzQmVjNnZfWFcwMWo5T2w2Rlk5Zzc5UXFtYjNyY1pMV3JkYWJDa19aOWNpOEJtRDhYSzFDZU9vajRPMUw2b2g2dVBDbGJRUENCUVZycEswUjNLemhzOTBYRHQ2eknSAWdBVV95cUxPT3hTM0JlYzZ2X1hXMDFqOU9sNkZZOWc3OVFxbWIzcmNaTFdyZGFiQ2tfWjljaThCbUQ4WEsxQ2VPb2o0TzFMNm9oNnVQQ2xiUVBDQlFWcnBLMFIzS3poczkwWER0NnpJ?oc=5",
+  "fecha": "2026-12-18T09:51:38+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "91abcafebd22f5",
   "fuente_id": "help-net-security",
   "titular": "Upwind positions itself for the next phase of AI security as the market consolidates",
@@ -7756,6 +7896,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "6636d803e824ee",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HNFdjclN6bTFDUGZnTXctQU1zZUJqcE53SHFTd1E1WmtWeV9xQktTR0k5bHJ6c29oaE0xTTNjcTZZbkxZNzlVS202LXJ3S3RJRE1qQnhRWlZ2UG5sQy1uaUJZZmJnMUdXVEg2dXEzQ3lQNDNvWmfSAXtBVV95cUxON3lrNWloSUZ4WXFGaU15M2xocWZxTlN4YjlqdV9mY0xUelY2MVo3Y01teFotZXVvemdVY0M0UWlxRTBiVlFxNy0tb1ZBenVONjlqaXJ4NFdPS25ZbUZITXVvSlNncTlfX2N4dldkZnBQemRLRE91NnVDUnM?oc=5",
+  "fecha": "2026-12-18T09:39:35+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "b93df7039eedc4",
   "fuente_id": "abc-economia",
   "titular": "Las hipotecas se desploman un 19,6% en octubre, la mayor caída desde 2023, y confirman el frenazo de la compra de vivienda",
@@ -7784,6 +7934,16 @@
   "fecha": "2026-12-18T09:36:40+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "5d8926572e1e3a",
+  "fuente_id": "cybersecurity-news",
+  "titular": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXc1OWVEbTNvWFlBSGFkSzNEU2tTUzlJY09lb0Q5YU9KRlJvaC1abGlyWVNHdjc4ZlB4QmdqUFNHS0hKWkNSUFRYMUhoS2lXMWFmN2lqeGRkaTdNaDQwU2hwSmMyc1g1QW9XczU0QVYySWVWZnJnalJaakZXWFQzT9IBhgFBVV95cUxQTkRtMWx1aGRYZmR5dUUtWmZZRWRyVElxYWUxV1lqU0NlMzl5YTNzTG1uTC13LXNzQnlhR3NVVnpzSmQ4dFVDbW83d2VEd05jMFc1UTB1aG1ENTBORDlPX21McU9SMGpveVhEM0hsc1lGeFZwX2FmdXNXZHJxdE5DQ2I5Q0VzQQ?oc=5",
+  "fecha": "2026-12-18T09:36:40+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "28b3616ef7491c",
@@ -8036,6 +8196,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "452e6631ab3d28",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Critical SonicWall Authentication Bypass Vulnerability Actively Exploited in Attacks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTE1sY2tybXdDb2JwZ3M3NkF0N250dDNzOUdqcmR0U3hqZFZYZTZDNEtRUnFMZm9fNzEyanRIN0tzdnRmOUw4QXFiZUZ1VWhmQjMtOEtTTWVLQmZOTnFUZF9RY1hlZ3A5bUsxNUpHeUV5ZFkxRkVXVTAzN01KczhkR09OZVY1S3ZyR1FhRF84a9IBlAFBVV95cUxNX1RwMHkyekpTdGJONTFlU3YwaEVlYWFESS1ZaFl5S2E2cUZ1RmVpQ0VDYW9IbF9lMjRJZU1scUpDMWRqb20tTHo2THVKeHVVaUxLUkJjY0pQMTVVQ1VBaUU4Zmh2SWFqbnY4VkRlY2NwMVUzeXRJNXNmdHl0Z1cydEkxOUFhUlFMcDVYbkhmcEFwTlIt?oc=5",
+  "fecha": "2026-12-18T08:50:19+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "00c9cd0ddf589f",
   "fuente_id": "unite-ai",
   "titular": "Truecaller Pact Would Add hiRobin Voice Agent to Its Platform",
@@ -8044,6 +8214,16 @@
   "fecha": "2026-12-18T08:48:05+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "29128f884b3ef5",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82TTBKTi1nZ0p6QW85WjBkSDM0elpOUkNmUG1PWEpBSHc1VVV5aXRGR2dUTXlxWGpvYU1mZHExcGwyRkhOZ09Uby04MzJWTDN6cWttcV9wTFM2aTV1ekVGZEZkN0xLTnBKZlI0ZW5HV3BQTVnSAXhBVV95cUxQcGIxUjVBUG92TEw4eWhIZE84VjlDLWo0YWxWWHRzanVNcmVaRy1DbFUyV2dCZjB1NTF2ZmV2RnV5TmFYQWZKR3VsSXRONTZKaW9DTXYxZnp4NEdnak5hTFIzb0V5VTNtckI0a1U2a0Z4QlJ2aVBXdFQ?oc=5",
+  "fecha": "2026-12-18T08:45:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "17a74250ba3ba5",
@@ -8064,6 +8244,16 @@
   "fecha": "2026-12-18T08:38:29+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "bff411345a5129",
+  "fuente_id": "cyberpress",
+  "titular": "Critical VMware Flaws Could Let Hackers Escape Virtual Machines and Execute Host Code",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1RHAwb1hOdzdicEVHQjF1NGp5MzBEQ216UzRaN2hZbzJYcDZRSFFVWHFhLTVieENCS3ZyOGJsN2M1dmJlZTd0Y1NvaWp1NGMyMWlTUUZVUTLSAVhBVV95cUxQdURwMG9YTnc3YnBFR0IxdTRqeTMwRENtelM0WjdoWW8yWHA2UUhRVVhxYS01YnhDQkt2cjhibDdjNXZiZWU3dGNTb2lqdTRjMjFpU1FGVVEy?oc=5",
+  "fecha": "2026-12-18T08:38:29+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "2ad0f6587d6a00",
@@ -8307,6 +8497,16 @@
   "enlace_google_news": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObzQ1aWJxZ05kY0phTWstQ3h6Smx1ckRmS0pHTjgtRURZbjZoNnl4bWxCeXd1dDBZSUtfM1JET21DNjV0V0hKRmZwRWw1WTZta2w0XzVZczZJMU1xZ2FVRVRPNmRDWFA1bWJ2TGdBMGdWaTYtS05VSWMtVjhVOVdtZTVXQVEyRnh6S0lUQXV1SC1nd1BzM2JNb2c2cFQxeHNybUh0dk85aUU3Y2lv?oc=5"
  },
  {
+  "id": "fdf02947f62fcd",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NeGx3R3pOR181U3ROUWNZVlVIbnRMTlE5Znh4S08tWkdqOVpyQWEwNlFxQm1LMXRyeGJtY3pQU0NRSU93YkEyOTBveEwxcUVQeGFKdUNFN1N6bXJEVDZpZ1dIbFhPSlBEWEZWRnFGalJrNlRqVkHSAXtBVV95cUxNYVBIamRNZFNKdmEyTHl2ZTZicjJSN0xyQ0VzQnZTR2l6b1NFVkdwRlIwLTU5Sm5vdmQ2R2VJQmlCNVVEM0xkSzNRY04wNGFPdWpOVFFEOEl0WnJ0aUk1ZEd5aHgyckdxUjBqeW5lTVJHOXR5ZHpadzBJakU?oc=5",
+  "fecha": "2026-12-18T07:59:12+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "fa53a7c3e3fde4",
   "fuente_id": "unite-ai",
   "titular": "Accurx Acquires TORTUS to Bring AI Scribe Development In-House",
@@ -8347,6 +8547,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "8a6bfee0541bc5",
+  "fuente_id": "cybersecurity-news",
+  "titular": "10 Leading Cisco Alternatives for 2027: Power Rankings",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIWk4tNmZVZVNQd3pzMnV5b2dlb0lLUUN3dnBSVmxmcHRjeDVKMmhVa1hoNW92SWFEQjNORzRHeXZ0SlJ0VnU5YmFsOGJlVGlyVkdLT3cyaUJWRzlROUFRaG1KTlTSAWpBVV95cUxQbXJjbGExNHI4elRvTlBJRV9hSkxsRnBZYjZjRE42WFVQTUdOaHBzb1RpQjdMNXY3cmZOSHczN2RObDBGSHZaVUtIdzBtckhIeGdjenRrT2lqcDNmYkxweEdzVGl0ejI5QTRB?oc=5",
+  "fecha": "2026-12-18T07:44:39+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "af96b47ef96887",
   "fuente_id": "cyberpress",
   "titular": "Top 10 Best SOAR Tools for Startups in 2027",
@@ -8357,6 +8567,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "cefa1ecf244c34",
+  "fuente_id": "cyberpress",
+  "titular": "Top 10 Best SOAR Tools for Startups in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2YU93bTFtaFBtbllSZXhBZkdzalJaTnhwcFVNX1hUVjJWSkJMYmE4dTRETm91NzNHLUhwOXd3MXNxTWh3cnZ1VDBFV3NrRm82aDg3eFB5UkUyUFlITXRiRTRn0gFiQVVfeXFMUHZhT3dtMW1oUG1uWVJleEFmR3NqUlpOeHBwVU1fWFRWMlZKQkxiYTh1NEROb3U3M0ctSHA5d3cxc3FNaHdydnVUMEVXc2tGbzZoODd4UHlSRTJQWUhNdGJFNGc?oc=5",
+  "fecha": "2026-12-18T07:41:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "ff4cdad47be55f",
   "fuente_id": "cyberpress",
   "titular": "Top 10 Best SOAR Tools for Enterprises in 2027",
@@ -8365,6 +8585,16 @@
   "fecha": "2026-12-18T07:37:06+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "d53d27a31b8172",
+  "fuente_id": "cyberpress",
+  "titular": "Top 10 Best SOAR Tools for Enterprises in 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HaHRBV0c3X1c3VkxmaWJHYkpCMFppSHVCZzg5VnBpSEtJb2pJV3hrMTZ4bkotWHlFWnJBTnoyREF0emhyWmlnQllNa3AzU20tZWMzZTVySWpldmxuVkZsaDRSNUhKLXVBaXhSX9IBbEFVX3lxTE1HaHRBV0c3X1c3VkxmaWJHYkpCMFppSHVCZzg5VnBpSEtJb2pJV3hrMTZ4bkotWHlFWnJBTnoyREF0emhyWmlnQllNa3AzU20tZWMzZTVySWpldmxuVkZsaDRSNUhKLXVBaXhSXw?oc=5",
+  "fecha": "2026-12-18T07:37:06+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "bee3e175f64ad5",
@@ -8397,6 +8627,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "f8da17fba3d5df",
+  "fuente_id": "cyberpress",
+  "titular": "Hackers Target AI Gateways to Steal API Keys and Gain Access to Cloud Accounts",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwMEhTc1JfSVBObFBFelkza3QySEJkMlNyaFFSQmdzcy1RLWRzLTlyM1ZvRWtvVW5ycWpzZmFmOVp5NW1GQWExa1pSU2MwYmNSZG1ROHZfZVNDUXYwU1Fn0gFfQVVfeXFMUDAwSFNzUl9JUE5sUEV6WTNrdDJIQmQyU3JoUVJCZ3NzLVEtZHMtOXIzVm9Fa29VbnJxanNmYWY5Wnk1bUZBYTFrWlJTYzBiY1JkbVE4dl9lU0NRdjBTUWc?oc=5",
+  "fecha": "2026-12-18T07:29:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "4b45a85b27c25a",
   "fuente_id": "unite-ai",
   "titular": "Black Box Wins More Texas Data Center Work for AI and Cloud",
@@ -8405,6 +8645,36 @@
   "fecha": "2026-12-18T07:23:02+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "aac2a9ff675109",
+  "fuente_id": "cyberpress",
+  "titular": "Self-Spreading XRed Backdoor Drives Surge in Cyber Threats Against Industrial Control Systems",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzRklWZ1BOaTRJTkhvbUZYZGVGS2FKQ0syLXFrMkZ6anF4MVQxdml0X3NzWTdaT3J4NmZBNkZWbEE2czl0MnFVUXFoTFlyQXpCN21FZUZnRDhPcHE2MGdqctIBYEFVX3lxTFBzRklWZ1BOaTRJTkhvbUZYZGVGS2FKQ0syLXFrMkZ6anF4MVQxdml0X3NzWTdaT3J4NmZBNkZWbEE2czl0MnFVUXFoTFlyQXpCN21FZUZnRDhPcHE2MGdqcg?oc=5",
+  "fecha": "2026-12-18T07:22:54+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
+  "id": "99be0b1f7e4d9c",
+  "fuente_id": "cyberpress",
+  "titular": "ServiceNow Patches Critical AI Platform Vulnerability Allowing Unauthenticated Remote Code Execution",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12Yk1XTlNPeDJxNkxCVE5JWXVWYnN5Q3BzRGRNNnYxb0FFbGFPekd5NjNrYTdvXzZ0eTdQemFEY3ZNQVlyRS1FZkIzaW1NckwwZzRmSTJBWUliZS15X2w2QktFUElXNVlMTEUwRNIBbEFVX3lxTE12Yk1XTlNPeDJxNkxCVE5JWXVWYnN5Q3BzRGRNNnYxb0FFbGFPekd5NjNrYTdvXzZ0eTdQemFEY3ZNQVlyRS1FZkIzaW1NckwwZzRmSTJBWUliZS15X2w2QktFUElXNVlMTEUwRA?oc=5",
+  "fecha": "2026-12-18T07:17:31+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
+  "id": "59e8902096751c",
+  "fuente_id": "cyberpress",
+  "titular": "Fake CBS News Invitations Could Let Hackers Remotely Access Mac and Windows Computers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSEdOcGt4WTE2UFpSMTVWRVA2QzlMNnVHTDNNVkJlTThZcXZfM3VqUE1HR2dtdFRldnd4SjItMXR3Zkl0RF9JZzUtX1R5ZVdNOGlLMW5vOTVUV2NDMFpQdWJaNTVvbm1tRURDQkpn0gFuQVVfeXFMTXNIR05wa3hZMTZQWlIxNVZFUDZDOUw2dUdMM01WQmVNOFlxdl8zdWpQTUdHZ210VGV2d3hKMi0xdHdmSXREX0lnNS1fVHllV004aUsxbm85NVRXY0MwWlB1Ylo1NW9ubW1FRENCSmc?oc=5",
+  "fecha": "2026-12-18T07:16:30+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "0094bd353362d8",
@@ -8417,6 +8687,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "a20e1d451c53c9",
+  "fuente_id": "cyberpress",
+  "titular": "Fake Ballet Voting Scam Lets Hackers Take Over WhatsApp Accounts and Read Private Messages",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDZGFwRXVrVU50WHhzdzZOZ0lROXN0ZGhVZ2E2ME1xY1VHRWtnaEdWTUR3SlpmR1hEVmVGaHA1d1hOQXdLRUlCME1EaDE1eEt5OW90MUI1VkFPZ0N5R3NYWkp30gFiQVVfeXFMUENkYXBFdWtVTnRYeHN3Nk5nSVE5c3RkaFVnYTYwTXFjVUdFa2doR1ZNRHdKWmZHWERWZUZocDV3WE5Bd0tFSUIwTURoMTV4S3k5b3QxQjVWQU9nQ3lHc1haSnc?oc=5",
+  "fecha": "2026-12-18T07:03:45+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "582eb1826bf74f",
   "fuente_id": "sustainabilityonline",
   "titular": "Half of APAC communications professionals would avoid employers over poor sustainability records",
@@ -8427,6 +8707,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "5ab5975831ab3b",
+  "fuente_id": "cyberpress",
+  "titular": "North Korean TraderTraitor Hackers Use Fake CITA Lab Jobs to Steal Cryptocurrency",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1INDBtMHYtR0NyVGdPWGpXTHJPbHNrV2lzZG5pNnNpb0dTZEZDYy1ySGFISkF1V1ZoMDlVQ1BlbG5HNUM3eVVFcVZDcnp2azktal9Z0gFTQVVfeXFMTUg0MG0wdi1HQ3JUZ09YaldMck9sc2tXaXNkbmk2c2lvR1NkRkNjLXJIYUhKQXVXVmgwOVVDUGVsbkc1Qzd5VUVxVkNyenZrOS1qX1k?oc=5",
+  "fecha": "2026-12-18T06:56:42+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "6e9ca8aef6e611",
   "fuente_id": "uicn",
   "titular": "Implementing the",
@@ -8435,6 +8725,16 @@
   "fecha": "2026-12-18T06:52:20+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "c93a36c0bb556b",
+  "fuente_id": "cyberpress",
+  "titular": "Storm-3358-Linked Hackers Use LOLA AI Agent and ARTEX to Target Banks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yZUNPX2phTF9jcmJPMEtuRmFiWUFxQW1KNVlMWlRvRzZIOWEyN18wd2RSRXd4TWpEbldySGVUdV9ScDg5bEpjQ0tqOHdLaHhrT0c2eUdPOGbSAVhBVV95cUxPMmVDT19qYUxfY3JiTzBLbkZhYllBcUFtSjVZTFpUb0c2SDlhMjdfMHdkUkV3eE1qRG5XckhlVHVfUnA4OWxKY0NLajh3S2h4a09HNnlHTzhm?oc=5",
+  "fecha": "2026-12-18T06:48:28+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "424280ee2ae7f7",
@@ -8468,6 +8768,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "91e48118283d74",
+  "fuente_id": "cyberpress",
+  "titular": "PHP Releases Security Updates to Fix Critical RCE and Command Injection Flaws",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CVTZoTFNvZFFPS05RNmFWZ2M1Nkc1YjdIYmNTTEtySlBFa2NsVVhKN0Zuc0xHYkhWb3J6SEcxQk85bGdLVU0wb2ozdjBIQTFoZHB0ZFdVZE5LaFVUZEtVSEM0WdIBY0FVX3lxTE5CVTZoTFNvZFFPS05RNmFWZ2M1Nkc1YjdIYmNTTEtySlBFa2NsVVhKN0Zuc0xHYkhWb3J6SEcxQk85bGdLVU0wb2ozdjBIQTFoZHB0ZFdVZE5LaFVUZEtVSEM0WQ?oc=5",
+  "fecha": "2026-12-18T06:14:12+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "09ecc685a110b5",
   "fuente_id": "the-register",
   "titular": "Three critical VMware vulns allow attackers to execute code on the host",
@@ -8476,6 +8786,16 @@
   "fecha": "2026-12-18T06:11:16+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "ea6d2649e9a529",
+  "fuente_id": "cyberpress",
+  "titular": "Fake Website Verification Tricks Users Into Installing Malware That Steals Browser Logins",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xX1E4S0NmeG9FTHBDakd0ZGpyYWEwTmZYbVh3ZVJKN2dhOGRUNUVWYkRhck1HNTY3dXk4OHRQS0EwSm1YOFVyMklqX0hQaHh4TDlhNDVkOTk3Q25icjFMWWNmaHJOZ9IBZkFVX3lxTE5xX1E4S0NmeG9FTHBDakd0ZGpyYWEwTmZYbVh3ZVJKN2dhOGRUNUVWYkRhck1HNTY3dXk4OHRQS0EwSm1YOFVyMklqX0hQaHh4TDlhNDVkOTk3Q25icjFMWWNmaHJOZw?oc=5",
+  "fecha": "2026-12-18T06:07:03+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "1cd8a463c6b194",
@@ -8568,6 +8888,16 @@
   "primera_vista": "2026-12-18T16:35:42+00:00"
  },
  {
+  "id": "9abd692d6c45ee",
+  "fuente_id": "cyberpress",
+  "titular": "Candiru Spyware Uses Zero-Click WeChat Exploit to Remotely Hack Android Devices",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9acEJIM0g4azRYYllQMU54MjB5cDNYYmZSZUNmZjFWVG40YXNJVFdaMjRjU3k4SG0tYzNmRkpCWlNRa2JMeEFad1dxSV80TVR0czdWazFmZ0xUbGZOdXB5Q1Nua3pPdk9TOU94dFNWWm1fZUHSAXNBVV95cUxPWnBCSDNIOGs0WGJZUDFOeDIweXAzWGJmUmVDZmYxVlRuNGFzSVRXWjI0Y1N5OEhtLWMzZkZKQlpTUWtiTHhBWndXcUlfNE1UdHM3VmsxZmdMVGxmTnVweUNTbmt6T3ZPUzlPeHRTVlptX2VB?oc=5",
+  "fecha": "2026-12-18T05:44:13+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "db7fbee7ccfc14",
   "fuente_id": "securitybrief",
   "titular": "Securing Asia Pacific's software factory at machine speed",
@@ -8656,6 +8986,16 @@
   "fecha": "2026-12-18T05:18:19+00:00",
   "via": "rss",
   "primera_vista": "2026-12-18T16:35:42+00:00"
+ },
+ {
+  "id": "fc4ae89cf75754",
+  "fuente_id": "cyberpress",
+  "titular": "Critical Kubernetes SSRF Flaw Exposes VMware Cloud Foundation to Cluster-Wide Access",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zaGl1QS0xVTQ1Z0tyY29XVFh5U1htbGZnM1JkZk1oc0tKbVRxTmx6OUl4WWVDZ29aVmZkdkNxaERlalI2Z3ppTmpudVdYY1l2RkZxcFJnYVMyR1RxUEhUZ3B4c9IBY0FVX3lxTE1zaGl1QS0xVTQ1Z0tyY29XVFh5U1htbGZnM1JkZk1oc0tKbVRxTmx6OUl4WWVDZ29aVmZkdkNxaERlalI2Z3ppTmpudVdYY1l2RkZxcFJnYVMyR1RxUEhUZ3B4cw?oc=5",
+  "fecha": "2026-12-18T05:15:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "2a1c364a20304b",

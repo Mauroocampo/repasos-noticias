@@ -714,6 +714,16 @@
   "primera_vista": "2026-12-20T15:56:00+00:00"
  },
  {
+  "id": "8303cac50bed52",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Google Chrome Flaw Exposes Users to Remote Code Execution Through Crafted HTML Pages",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiZDNLMThfb3VacGo5Qm4tcjR2aW5WSWs2UlpGMnVwMEtFeDZRUE5NN0hWdUZ0NDYyaUJUMEl6cjcxdXo2UHRZOThGSEJEajFxaWFPQm9TM2JscnVtSjVlbWVRS0N0VmFMX3gya2RpQUNmQdIBd0FVX3lxTE9oOWY2RHNsakc4N1BEQ1JZQ1k4WmFIbmZWbmxzQzVxWmlVX1ZMNl9ISjltT0c4Y015YkRHSzhtRUI0WnBCc210Z3h5aVYxMVdOUmpKY1NHTUk2YWFqRXJIUC1uOW5Xb09YaEdkNWEydE1kN092R2Rj?oc=5",
+  "fecha": "2026-12-19T21:48:26+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "c72b8a36830da8",
   "fuente_id": "portafolio",
   "titular": "Las relaciones de Cuba y EE. UU. tocan fondo en 2026: entre opción militar y diálogo discreto",
@@ -3115,6 +3125,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "ca9fc737c5c518",
+  "fuente_id": "cyberpress",
+  "titular": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYMDNzaEJXWTBRY3R4ckNvNk9NY0JBTGxHOTNNdlFKTG5DUXhIR3hZU2JEbjFjWlhiSFhzSUxWU3Y1dDltc0JqbTRwOGd2SGh2R1Y1WDdhM0tvajdkSWpudVl5cnc4eUJvNGfSAWpBVV95cUxQWDAzc2hCV1kwUWN0eHJDbzZPTWNCQUxsRzkzTXZRSkxuQ1F4SEd4WVNiRG4xY1pYYkhYc0lMVlN2NXQ5bXNCam00cDhndkhodkdWNVg3YTNLb2o3ZElqbnVZeXJ3OHlCbzRn?oc=5",
+  "fecha": "2026-12-19T07:41:10+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "613cb40b44f8b3",
   "fuente_id": "thehackerwire",
   "titular": "CVE-2026-153054: LXD Instance Import Path Traversal Enables Host Root Privilege Escalation",
@@ -3205,6 +3225,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "d92a2b48a1f297",
+  "fuente_id": "cyberpress",
+  "titular": "Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9telhEdk1Fdm9kcGVWNVRmeE44WVVmMDNVLVR4VTFCNVlJX0RzWjJUYWJOM0JBT0g1TEpCVUFnV1U0T3RjcnhpUzF1NVJGUmdGUXFocDJNYkhtRm1pOFdzUXJTMVFWTWdsMVpCYmM3ZmUwZDJMR0HSAXZBVV95cUxPbXpYRHZNRXZvZHBlVjVUZnhOOFlVZjAzVS1UeFUxQjVZSV9Ec1oyVGFiTjNCQU9INUxKQlVBZ1dVNE90Y3J4aVMxdTVSRlJnRlFxaHAyTWJIbUZtaThXc1FyUzFRVk1nbDFaQmJjN2ZlMGQyTEdB?oc=5",
+  "fecha": "2026-12-19T06:59:27+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "2bccd793874989",
   "fuente_id": "the-hacker-news",
   "titular": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
@@ -3255,6 +3285,16 @@
   "primera_vista": "2026-12-19T14:46:54+00:00"
  },
  {
+  "id": "7fba5d9cfc2960",
+  "fuente_id": "cyberpress",
+  "titular": "Critical LiteLLM Proxy Flaw Enables SSRF Attacks and Unauthorized Admin Access",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsUDFJZ3N1T2ZPMW96a1M1V1F5Sk00czBaVE45QTIzTVU0cVZEZHh6eFhya1hPdFU0Nmh4T05uenFwZ0VuZ2ZJNUVUblRkRXo2OGMxUWJGbjd0Rzl4TzJyNdIBYEFVX3lxTFBsUDFJZ3N1T2ZPMW96a1M1V1F5Sk00czBaVE45QTIzTVU0cVZEZHh6eFhya1hPdFU0Nmh4T05uenFwZ0VuZ2ZJNUVUblRkRXo2OGMxUWJGbjd0Rzl4TzJyNQ?oc=5",
+  "fecha": "2026-12-19T06:43:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "18609404c27b7e",
   "fuente_id": "yahoo-finance",
   "titular": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History",
@@ -3273,6 +3313,16 @@
   "fecha": "2026-12-19T06:00:47+00:00",
   "via": "rss",
   "primera_vista": "2026-12-19T14:46:54+00:00"
+ },
+ {
+  "id": "7b5540ba551100",
+  "fuente_id": "cyberpress",
+  "titular": "Apple Fixes macOS securityd Flaw That Exposed System Keychain Passwords and Private Keys",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LeWxMblgyTmhkcW5zSS1DVWVzRzRHQldjdzZGYlhqS2tGdHZjM09SSUx3ZGpGWVpITUtyYWxHR2xvM0NWcjlCT0REVFpkcjdyNTd2bkhRMVl5ZzJPMFk40gFfQVVfeXFMTkt5bExuWDJOaGRxbnNJLUNVZXNHNEdCV2N3NkZiWGpLa0Z0dmMzT1JJTHdkakZZWkhNS3JhbEdHbG8zQ1ZyOUJPRERUWmRyN3I1N3ZuSFExWXlnMk8wWTg?oc=5",
+  "fecha": "2026-12-19T06:00:47+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "c2577acbc83afd",

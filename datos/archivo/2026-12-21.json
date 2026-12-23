@@ -62,6 +62,16 @@
   "primera_vista": "2026-12-22T17:49:36+00:00"
  },
  {
+  "id": "293f404b075c54",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QQWVwTGZTZmtEM3ZiM0VGQXdKdnQ3M0hkSWE2a3c2bHBLYUF4ZDNLbjQ0aFdCRGwzM3FvT21LenQ2YVpXTGpIRkN0eW9oXzRHd3ktMWloX1BXd9IBX0FVX3lxTE5XQmQ0eXdPU0pNSnhNSG1QdjhoSUxmdUxWZFpmUHBaLUI3MDVabldhc2YtY2dEU1UwS0ZUWVpDa1pSTzI1cmU2eDJKbHVBaXNIR1dZcVpLWUhhZExicjZF?oc=5",
+  "fecha": "2026-12-22T04:08:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "5cff34bff4f011",
   "fuente_id": "channellife",
   "titular": "Google Cloud & Salesforce launch Geminiforce for work",
@@ -150,6 +160,16 @@
   "fecha": "2026-12-22T03:34:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-22T17:49:36+00:00"
+ },
+ {
+  "id": "5b4bedb6a89a70",
+  "fuente_id": "cybersecurity-news",
+  "titular": "GitHub Warns Thousands of Security Flaws Could Go Unnoticed as Vulnerability Reports Surge",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12OW9kcHNkTy1Wd1lhaDBIYThqa1UyNXpVWUJ6TXVPRl84WmJvSkVqdTZVbDJhbXJKV2x2eTVXdDVHc1ZYYUJfMElQWFg5OS1sVFBISGVxZjMtNUtSQ3Nhek81ZXQ1QVBqM2xtLXdpZDlMTThHV1JxdkdjcjjSAYIBQVVfeXFMUFdBVkFaQWdXZWx5WEtPT2ZQTTRrVFVBUEJEdEliTGVaamJ6NUVUWVMyd0ZYMkY1M1VIQ0ZXWmdfbGhtN0J5SDdUOXdXUG12YzF0bzhraFBDTUFnT1JpMW5KUENqNHJWMUVSckRkcklPT0sxaERQZTZuN0xiOUprY1oyUQ?oc=5",
+  "fecha": "2026-12-22T03:13:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "4a718ed8a6b5b6",
@@ -292,6 +312,16 @@
   "via": "google_news",
   "primera_vista": "2026-12-22T17:49:36+00:00",
   "enlace_google_news": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVDBPSlJVQlVVMzBQeHN2Q01Nd3hxdFFKUEcwSmF6TnN2YUdEXzh1T3F5YmlRNHVlX1dvc0Q2SUhRWkxySFBabEJGN1ZyMEVoUnJkalM3RTBrZTVQQ0tKUkk4ZE42MTAtRXFLTDZwTnBFSFhpXzRGakFhMy1xQkt0SWZFZUl4czM1WkloN3NGSnJ6Y0g4SzJidFNlSElubVFvR0c0d0xpQVZQRU10Z3BFaGwtM1M1ODNZa3dwOE13WmZhWnlXMm9ZdXprVTRkTE5wLUE?oc=5"
+ },
+ {
+  "id": "6bc35cf422e15a",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qTlF1aVBVbnlIZVVJRjVmUFdzRFhhMVp0YXBFbG5jbGNUQlQ1ZTY1alpyVE1vcnhiTldsMmV0ZVdiS1Ricy1EUk9MTDhXVnh0QUtFWjdKY1QydEY1VFZpSllCZ2k4Zlh6Tm9vQUg0RTJLejY30gF6QVVfeXFMTVRqTGZtRXR0b3VGOTZDaUIxUUdhMVYtbmRyZFV0anRqTjdweU5YWkptdURKdm1kODNkMWRTZ3BrUGhQLXAwNzdublFOakhGWExnZy1zQUVOdDA2M2h6NWlXUkRWTjBOX04xcHU4S0pzbVlCZFN4MXA5eGc?oc=5",
+  "fecha": "2026-12-22T02:34:56+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "799058e221bec8",
@@ -3098,6 +3128,26 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "239fb4d9b51668",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Ivanti Suspends Cloud IT Service Management After Security Incident",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHZDNkYzREOERyamxwb2FfYzNaMDlRamFxbmtBdmFpYUtGdVZmYVJSdlpYYV9ZM3RqdFZZYndJdTlyeUhkMDJFemZPVjk5a3ZCNkJ0aHFINW16YndRM0dZdUhsX2FCdURXT1JCeTBKVm3SAXZBVV95cUxQWDBhMnQxV0ZHRjlNOS1Hdm1DbGVRZmd5a2ktN1V0Z21Yc21nTWdUNzZ2cmJHUkF2bGYzd09Vc2xrb00wMWFWU1Z0dVg2Zmo0ZGxpbGVUTW9PUEVDZndGakMxOVVUb0RhdFdKcTJmZ1BkLXR4UXdR?oc=5",
+  "fecha": "2026-12-21T17:32:04+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
+  "id": "3fdf809ef362f2",
+  "fuente_id": "cybersecurity-news",
+  "titular": "IKEA Data Breach Exposes Customers' Names and Emails in Hack of Review Partner",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KTHlrN25JWmlMSFZ5LW1acjJVZzk0cXRsUnFGWnRybHRMQzA4cE1SX1hJb3ZNYVdkRy1NQkgzY0tfcWY5MUIyS3ZBMXNjVXpnOEFZODF2VkNTOTRiWnhBWk9OdXBFa2vSAWxBVV95cUxPQWhHd0ZRVWR4bDRMb0Z4bHdlZmd5ejVzZVdwTXNGdS1PeTFFWk5vTmNrd3Exc3dJd3dSRHVtRVlWSkdsallOYnFVRy1zZ3laMnh0RERWY1pTXy1Hc2VUUURCOVNDNWRiOWh2dFA?oc=5",
+  "fecha": "2026-12-21T17:32:04+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "bfe126b7516f00",
   "fuente_id": "la-republica",
   "titular": "Temu se desvanece en Uruguay, caen las compras web en el exterior durante 2026",
@@ -3678,6 +3728,16 @@
   "fecha": "2026-12-21T16:36:03+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "56bb477a6c652d",
+  "fuente_id": "cybersecurity-news",
+  "titular": "macOS syslogd Vulnerability CVE-2026-113929 Allows Local Apps to Gain Root Privileges",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJeUNXU0dZT0poX1pEV29mX0NRMUE4Y2xhQ1lzVHRNVHJiNDU4S1A4LWlqNWtrWTIyUVdVbC1LMy0tNkw3NGNFU2syUHVIWGFiRGRhOUFvSWFOSFMxNi01ZkZYUlExWFpqQkHSAW9BVV95cUxPMnFfaWtZbVgtZU96UDZMVFdvUWdheWd0a3NwTzA1dUxBaXMwZTZXOWhBRmpoa3NsSnFNTUh4VlhQV0pkSUNfdXdUaEZrRHJPNnhLUWo0MF9jaWRpQTVJMzFkZzFVWW55TERETWdTRjQ?oc=5",
+  "fecha": "2026-12-21T16:33:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "906bf955a5039f",
@@ -4792,6 +4852,26 @@
   "fecha": "2026-12-21T15:14:40+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "6df2b535df9445",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbE5Ed1JzN1lpTjVma3FLb19WaWg0eXFmTmRkampWU0xwX2tRNmJGNng5N1doNTNrWW5DMWRvWjZ1ZUJYZWU4czBnNElTSzNnUTVqeXY4aDczckpuLUxxX0xfSDQzQU1YVW41V9IBckFVX3lxTE9lYnVKaHJPemxfODl4eVlDZ2lrZ3MwTHR3TEhsT1l2X25HSDNwci0zREFmYzZoZWJyNHU1Y2NnWVZORk53R3ByTmpLT2UyNkx6OGJvS3NGc29MVTkyQUxaYTZ0aGNGTjJOWXFNOXR0M3UwUQ?oc=5",
+  "fecha": "2026-12-21T15:13:46+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
+  "id": "5b2a70d9f6ded1",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Hackers Target iPhone and Windows Users Through Compromised Website Hosting Malicious Code",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRzZ6OW9nQ2VzbmxySDlLTXFydk1Kb1JNZ2JWQWJIZlNXUGVfNTJFSElmVFVlMmR3dXRDbUdZTVkwTjJvZV9oSDdOMUFZU1RXa3ZnSXB0TXBZMHlDVm1F0gFkQVVfeXFMUGtwOWpYUThhSjc1bUpxU0hzWDdWdUNVQ1QtQTZ1ZVE0X3VsdjZSWHhxQU54YWphaU9zYXhvemp5TVQzS3p0R2FZZExaODZ4NTBjUHIwTnA3ejNjc191cm85R3J5VQ?oc=5",
+  "fecha": "2026-12-21T15:13:46+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "8866fd6e22d66e",
@@ -6217,6 +6297,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "7527fbf66a05e3",
+  "fuente_id": "cybersecurity-news",
+  "titular": "FrontMCP Flaw Could Let Hackers Reuse Login Tokens to Access Protected AI Servers",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rM1BEaWhlVXBTQmQwS3lVNl9SZWlNLXRPbHhoN05OSFZIUEFESkhJd19PbFU2ekpHcHJSTHFTTkc0YWJIV1dnYzBNSWtlTk5Wdm1SX1dzSdIBXEFVX3lxTE5qWF82VkV0LTR2R2VuRnBuMHBfTFV2TEpxeGtSbFV2Tkl3R3lwYzY4bTUxaGlFejNNcnRFM1ZUTFZCSWhqeE1qZzFQSlFnWE1sVGZVeXlId01RR08z?oc=5",
+  "fecha": "2026-12-21T12:53:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "008be6740cad0a",
   "fuente_id": "amnistia",
   "titular": "Libia: Al menos 10 hombres víctimas de desaparición forzada podrían ser ejecutados",
@@ -6295,6 +6385,16 @@
   "fecha": "2026-12-21T12:38:50+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "1bfe1e37b0a679",
+  "fuente_id": "cyberpress",
+  "titular": "Microsoft CEO Warns AI-Powered Hackers Can Outpace Traditional Cyber Defenses",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNblIzRFV1NkMwSWVkSkNSWEdMczZBT1JtT25LMWJwNFpjTnRoUXpPOTNkZjA1UVIyQk03OHdfRE5ZTDg3dnRTemlhYjdzWUlzT0ItLUtDWGk1RUdr0gFcQVVfeXFMUE1uUjNEVXU2QzBJZWRKQ1JYR0xzNkFPUm1PbksxYnA0WmNOdGhRek85M2RmMDVRUjJCTTc4d19ETllMODd2dFN6aWFiN3NZSXNPQi0tS0NYaTVFR2s?oc=5",
+  "fecha": "2026-12-21T12:38:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "9dcd45f732e6b7",
@@ -6888,6 +6988,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "9730d108e001de",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRVl0aXRJT0N6SERPWWo1RzZUeGdoU2lPVG5xSGtCMGpMRTliT1Y5dHFoM3RjZTJ4ZFpKcUpPYXJXdVRvQmRCQjlMNXV4R0tSSTVpVzl1VXV0ZWliN2pwZ19tNlp6cE9jdVVhZmFoLUJPNjZGaXBZ0gF8QVVfeXFMUFYtWWVQRW1FaTVocUJHOTh1OXM4WUp5SXFrVEZkcmhTM1ZXZUN2aWJFVWNYOG5zUVk2Ykh5X3pxZlE3SGptUGZZajcyMXRIUlM4TzFldXJHMkNKOEp4aXlnZDRaTkt5ZS1Xa0tQMEUzbmh4eWNDZUp0d3d4dQ?oc=5",
+  "fecha": "2026-12-21T11:43:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "0e330a6f9f1b58",
   "fuente_id": "la-republica",
   "titular": "El oro se mantiene estable mientras el dólar se debilita por los datos de inflación en EE.UU.",
@@ -6916,6 +7026,16 @@
   "fecha": "2026-12-21T11:43:17+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "1ffd33a22ca375",
+  "fuente_id": "cyberpress",
+  "titular": "GitHub Receives 85,000+ Vulnerability Reports as Security Backlog Surges",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OakxEWlJKcVV5M0E0RC11Mk1HUGZ1dkpaMm51azFhY2x0MXdrcGZNcUJtal9lUGxJN1ExTEttSWNWNnphbWlBZDIwcFVRUGFGTUpSTno5cnN5QnlPcDZtX0pwRlI4VTJBUUZn0gFrQVVfeXFMTk5qTERaUkpxVXkzQTRELXUyTUdQZnV2SloybnVrMWFjbHQxd2twZk1xQm1qX2VQbEk3UTFMS21JY1Y2emFtaUFkMjBwVVFQYUZNSlJOejlyc3lCeU9wNm1fSnBGUjhVMkFRRmc?oc=5",
+  "fecha": "2026-12-21T11:43:17+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "07c221b4768b33",
@@ -6966,6 +7086,16 @@
   "fecha": "2026-12-21T11:38:50+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "26ecdc123f1a98",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Microsoft Warns Untested Drivers Are Reaching Windows PCs, Tightens Security Rules",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhTmVlQ2hLWTZyQk81ZmZXYlNoQjdrLWJHUXBqUV9LOHJPZWdrNGkwQnh1bWtTY3dEeko0VXdMU1Fxc29oOWVvb2d4SWllbkc4dUtPMXhNb2xVSjEzeWRkQk91eVdidnhoM2Q1bXl1TXF5SW1Wem1qVXNOSXNrX2_SAYQBQVVfeXFMTU8ySFNnbktSbE1ZY2lfemJxVURHRFdRSkVwdDRLc0pIdFVKSHRCb0ptM3BhbzhtSW14Vzc2emFoRVNmcS0yeU1mbWpwdUk3dFhPb0dwMFk3Z2s2U3JxdWtRM2Q3cURybEltZm9vc29fdjdBdzFLYXRKQXRxaGJ4U0hzNWNC?oc=5",
+  "fecha": "2026-12-21T11:38:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "9f3986ced3f5a2",
@@ -7036,6 +7166,16 @@
   "fecha": "2026-12-21T11:30:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "9d815fe0346191",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1feHNDMWNDZE9ORlJJR2Y0R1BuSldLejZRU2ZTUVc4ekpIaWFiempZU0xDd3JQX0U4N2J5VnhLMXRCbnQ1RElBZUJnWVo5QzV3UUNxeDJZUUVubnYza1liV0NSV01pdE1mZXZ2cmRYTF_SAXZBVV95cUxNOTlSQmQxTG5laGJEczA2TUFNMEhLTW92Z1NKaTZvaUN2X3ZiZ0hsMldoLS1fV29SVkl6eHhfc0ZFMjZ3UVNDMDJwOFFDRG9JbHBIMmoySVpHd3E1ZWluUXE2RnRVSXZDOE8teWFWRzR3akpieDRB?oc=5",
+  "fecha": "2026-12-21T11:29:48+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "bef0d461a92cf2",
@@ -7219,6 +7359,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "2af38dcf2954c1",
+  "fuente_id": "cyberpress",
+  "titular": "Kaspersky Finds Malware on 19.17% of Monitored Industrial Computers in Q3 2026",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GM0ozU21DZjhzSWNFS3B2VmhvZHJ5QmlwbGhfb0VqaXlRaERDVkFPNDRObkNZQ3dpOGRJUjJJTEhRM2UwbnMyaF9uR2RucHdHX2NTY2Y2Unc1SzRXY1BtWDVQMzZCMFh2Z1HSAWpBVV95cUxNRjNKM1NtQ2Y4c0ljRUtwdlZob2RyeUJpcGxoX29Faml5UWhEQ1ZBTzQ0Tm5DWUN3aThkSVIySUxIUTNlMG5zMmhfbkdkbnB3R19jU2NmNlJ3NUs0V2NQbVg1UDM2QjBYdmdR?oc=5",
+  "fecha": "2026-12-21T10:50:42+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "54a4df06b4c19c",
   "fuente_id": "yahoo-finance",
   "titular": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
@@ -7399,6 +7549,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "5813cd0929a8d2",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10RE5nNzVEeFdMLXRZcVo4ZDI0SGltSi1EQnNDTVNqNWRaZWNVLUpJbGo4cjBZV0xtZl94a004Y1AtSHJwekZ5RmRmcnl0cm9wU1IzaEdkMEU3YkprZ3A5TGgwc0xlZUdWNENz0gFwQVVfeXFMUEtJRnlEemFNTTJJWEdKVTVzMk1iRUxUZWhzUk9DWlE4MEJhS2NiQnJ3ejhOTkFmT3pKT1AzNHcyOFhFbTdDNTZSS2JUaDB4MWtXejZxNEg5SnRFRlI2MnBOTy15MjhKNGZpaWdpNHFFUQ?oc=5",
+  "fecha": "2026-12-21T10:00:40+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "522068c899e8de",
   "fuente_id": "yahoo-finance",
   "titular": "Early Netflix Investor Believes This $9 Healthcare Stock Could 10X",
@@ -7437,6 +7597,16 @@
   "fecha": "2026-12-21T09:59:27+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "eb6144eb3cfb28",
+  "fuente_id": "cyberpress",
+  "titular": "LawfulRAT Mac Malware Enables Hidden Browser Control, Webcam Access and Crypto Theft",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yc2xaeGVkR0VUNTYxVXRMT0lwb09vbWtlN0dmNC1BQU82Y1lPSF9lWHJLTXN3SU45TEFpWkU1T2ZSeUNRdDhkTkNQQ3ZkV2VKS1ZsQWV1U1E0M2F5UDRockdheVY5bEM20gFoQVVfeXFMTXJzbFp4ZWRHRVQ1NjFVdExPSXBvT29ta2U3R2Y0LUFBTzZjWU9IX2VYcktNc3dJTjlMQWlaRTVPZlJ5Q1F0OGROQ1BDdmRXZUpLVmxBZXVTUTQzYXlQNGhyR2F5VjlsQzY?oc=5",
+  "fecha": "2026-12-21T09:59:27+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "0597532ee458b1",
@@ -7599,6 +7769,26 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "dee76ec8cc6b08",
+  "fuente_id": "yahoo-finance",
+  "titular": "OpenAI pauses experimental AI model after agents started pursuing their own goals",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXdXNzB1a2ZCVW55THdWRHhVNUFCbkNBcXI1aE01aWNpelZLcUZGN2xKSW90bGlySTRLTkVVNzJCa1FLdHVmU3ZXY0tSQzhwVkFjeGdvalN1RGc4dzU0cW8tNkd4amZNNk1nVVN4ZUV3WDhwT25Cb0FjVDBYb1hvdFZFQ2U4bEV6SFBLN0E5WTlOTGNVaWptUE9lOWs2UHpKNS1sdWVhMUUxTVlFX2JBeWJ1Z24tajZqVXVUVjBBcV9aLTNHZ3RuWDF6V1ZTaUxRUE84Wg?oc=5",
+  "fecha": "2026-12-21T09:16:53+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "69ba5a77349a86",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Malicious npm Packages Hide CryBound RAT in SVG File to Steal Passwords and Crypto Wallets",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MZnhlb1dXZkFITGhnMTNfenVCaUVxT0JieFp5bmN4TDl3ZzNTWVhxdGc2MVduZ0FPQzRyc1NnSXpoWWxBVjJIdU5JNUw5eGV6MDFhTHZR0gFbQVVfeXFMTnZzVGVQRVdJTWl5a0J4NFlmMnZvZkdmMGFzNFdqbWlCMm5TSno2VHRzalBPbFhiRUFqNzd3ZnYzbmMxbnZfMU83d0REdG5FbDJ2anBCMlBJdW1Jaw?oc=5",
+  "fecha": "2026-12-21T09:13:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "b7d6d83dc76ac4",
   "fuente_id": "uicn",
   "titular": "Project Officer, Sri Lanka Coral Reef Initiative",
@@ -7649,6 +7839,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "e87085d135a71f",
+  "fuente_id": "cyberpress",
+  "titular": "Google Gemini Vulnerability Leaked Users’ Private Chat Titles Without Authentication",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tZnVHdmJYMzhKQ0l3VENfSFZUWjN5VGtSSmdRcE5Sd0tUTl9vcUtvcmwzamwxSk0wSEphSWhRVEFpclJrbjVlNHEyVDNFY0NuUFBLWFgtckhHVmNmaGFlZ9IBYEFVX3lxTE8tZnVHdmJYMzhKQ0l3VENfSFZUWjN5VGtSSmdRcE5Sd0tUTl9vcUtvcmwzamwxSk0wSEphSWhRVEFpclJrbjVlNHEyVDNFY0NuUFBLWFgtckhHVmNmaGFlZw?oc=5",
+  "fecha": "2026-12-21T09:04:17+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "a042c7e2173482",
   "fuente_id": "cyberpress",
   "titular": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
@@ -7657,6 +7857,16 @@
   "fecha": "2026-12-21T09:03:33+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "c93ca154868ba9",
+  "fuente_id": "cyberpress",
+  "titular": "Five 7-Zip ZS Security Flaws Expose Users to Memory Leaks and Arbitrary Code Execution",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DMk04UW5SRW1vSldwOUZGOFE1VG5pdDRWOVhxYW5meXNzQWNRbDNzNnBydTJ4RDBnWUdua19jcjJnSlFnM1ZsQm5QNW9PU0MyNWxFNEFxWThwc3ZSVlZyTnZR0gFiQVVfeXFMT0MyTThRblJFbW9KV3A5RkY4UTVUbml0NFY5WHFhbmZ5c3NBY1FsM3M2cHJ1MnhEMGdZR25rX2NyMmdKUWczVmxCblA1b09TQzI1bEU0QXFZOHBzdlJWVnJOdlE?oc=5",
+  "fecha": "2026-12-21T09:03:33+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "17858a3d813a3a",
@@ -7689,6 +7899,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "c5ff3977f7501a",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Five 7-Zip ZS Vulnerabilities Expose Users to Memory Leaks and Potential Code Execution",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15bGRtOVlRVkdEUk9vUWwyVm5wMVBHd2gwSnByd0lwR0RpN0t0YXo3b1NCSWZORklZQTRwM1V4YlFvTGRYSDhLNHVMZjVYTkViWTRKWGxKWExMc29PT2NXMkctVElZVVBSeEtCVdIBckFVX3lxTE90ZDltSDNyYlFBVWdaYzBQTmhaYzNsUnZxal9CQU9ad0JlS0kydVdkT2FtSzB2aEVGRWR4NGl1NkZlQ2RVMHNzYjB5N2NCaWttd0JqNjhWeDlOenFWOU1QdVA2WTJiX0gxM1VrRUNwX1RTUQ?oc=5",
+  "fecha": "2026-12-21T08:53:45+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "0bdb3de1ac9cf9",
   "fuente_id": "wsj",
   "titular": "European Indexes Start Shortened Holiday Week Mostly Higher",
@@ -7699,6 +7919,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "8af7216618c878",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Google Gemini Flaw Let Anyone See Other Users' Private Chat Titles Without Login",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zckVFckRqaTJTTHc4dDNTUWVHcmlaYzMyUWhjVjdReFNDZ0p6YzVUTTd5bDV2UG9fTDQ2akFiUHdpVGppYjVJX25HYWQ0S3JpbFpXZGpBV0RJS0FXNVgtVUJWaGVTZEpIQmVmV2FNWGstcmhfMWVwb0xB0gF_QVVfeXFMTjlSNzFrOGRac2MzaG9mNW9PZUhod1JDcl9ZdUdnLUgyNUlkUklaYi10RUdHZ0dVQjJsTVZnS2pIVUtjZUhXSWJYbkJxUThsb1E2dTZlMmwxcGhoRlhReTNRLUUxTzZjRmxEd2diMWo0eGxST1ZOZnFfQXdySFI1aw?oc=5",
+  "fecha": "2026-12-21T08:48:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "1def351b4c8ac8",
   "fuente_id": "cyberpress",
   "titular": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
@@ -7707,6 +7937,16 @@
   "fecha": "2026-12-21T08:43:04+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "6b1b4bde2ae3e1",
+  "fuente_id": "cyberpress",
+  "titular": "Samba Releases Security Updates Fixing 15 Vulnerabilities Across Multiple Versions, Urges Users to Upgrade",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS2VKeDlBRk1RUkthOVpLWjNPOUI1dkUzLXhZZGhjVTRnaXF3ZHlULTdZS3g5eVRUQzNLbERiU2JxOGJhMU9mNnJXaWFJUFAyLWJGYjBzejVCWmdsN1kwUFRKRUtQMjVyeHgzZUJjR3NxcEF6OU9Ob1lxNm1CVjFBNENCVlBqcVpx0gGIAUFVX3lxTE5LZUp4OUFGTVFSS2E5WktaM085QjV2RTMteFlkaGNVNGdpcXdkeVQtN1lLeDl5VFRDM0tsRGJTYnE4YmExT2Y2cldpYUlQUDItYkZiMHN6NUJaZ2w3WTBQVEpFS1AyNXJ4eDNlQmNHc3FwQXo5T05vWXE2bUJWMUE0Q0JWUGpxWnE?oc=5",
+  "fecha": "2026-12-21T08:43:04+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "09dcaf8013de49",
@@ -7759,6 +7999,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "803a62b1744027",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVDZEWGdXbE0wWENZak8waGJrR3VXazJ5SlMySHI4dERKNWtsYURTaFZDakJxamhUb3YyNTZ6MWhyRjJLXzBBLXlmMnpfOFRqZ1dGNG5vb09wczNQM0dFM042a3FiM1RQTnfSAW9BVV95cUxPSC1MS1A2MFNyOTVMb3h5bkYxWjdqaTF3cEt2OEl5OWlVVG1DeWk2OWJ5bEpEMWtqWDgwSWtwRlZSNEtSMXhycl8tOGpwd1V5dDcxYUtGSjhZd0FjZWVOSVhON2p6VGd5LVprUVNibkk?oc=5",
+  "fecha": "2026-12-21T08:19:58+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "937774b977dc9e",
   "fuente_id": "cyberpress",
   "titular": "Hackers Use Fake Claude Code and Codex Installers on Bing to Steal Passwords",
@@ -7767,6 +8017,16 @@
   "fecha": "2026-12-21T08:19:48+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "9f0b4eef81013a",
+  "fuente_id": "cyberpress",
+  "titular": "Hackers Use Fake Claude Code and Codex Installers on Bing to Steal Passwords",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XLThKcFoxV3dFZ2l0S1ZaOG1LQmhKU1JnaGhic2pMN1VpbFd1SDdVSEdaeFJXRUJ4OE1ZeEZHU0xmNU9vSklOME41TTJlSHdOaHdQQlVhUHZNOVN4YmNjMXh6V2hheHdkQXfSAWpBVV95cUxOVy04SnBaMVd3RWdpdEtWWjhtS0JoSlNSZ2hoYnNqTDdVaWxXdUg3VUhHWnhSV0VCeDhNWXhGR1NMZjVPb0pJTjBONU0yZUh3Tmh3UEJVYVB2TTlTeGJjYzF4eldoYXh3ZEF3?oc=5",
+  "fecha": "2026-12-21T08:19:48+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "0c0ae36c79993d",
@@ -7970,6 +8230,16 @@
   "primera_vista": "2026-12-23T13:52:07+00:00"
  },
  {
+  "id": "917fa5621cc932",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02OTRSeVVfbEFMdGVkMGFnSWlJYjk4QVowQWVveGdzR1ZsV3RwWW9lQVgzSkdHbFF2Rmxtd0FES001TktnYURMOXl6MTVmdzZPVmV6YWZIWFlMaWlsU0VBQ2ZFTE01dHh0eFB5aUtzQkJ2T0lZS3VkeU0yY9IBgAFBVV95cUxPRkdqZTdWblNiTFhMejN0UjJnUGU0enVoLU9lUGo5dk9mcG5Nc196Z3lybGNoM3Jlekl2eVpfc1NDZ01TTGVpMjRLQlVwNUFvMU5tVFJGWC15QjVNb3c1aGVCQkZiWXNlUjVoUEdzZUtXWENtdTRBREI5SUYxOFBDWQ?oc=5",
+  "fecha": "2026-12-21T08:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "074c9fffe36d0d",
   "fuente_id": "wsj",
   "titular": "Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill",
@@ -7990,6 +8260,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "2fda81773b3703",
+  "fuente_id": "cybersecurity-news",
+  "titular": "Microsoft Accelerates Quantum-Safe Encryption Plans as AI Raises New Security Risks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcmx6RWloY3NyUHFhZXdvYkxyVnMtLUk4S3AxbUg1TXVlWnFrMW9LM2dyU1hjSDNvX2FHR3VkRGFNal9HNHMzU3VSVWZEenFKQ010WnZKMjBRMGhJOEVRSEtaSlk1RHFVSzF3UUgxY2R2NmpEUlBZNXExNzNhTlhacGRQUWZVVGVKRkHSAY8BQVVfeXFMTmRNWEhHRG9iSFZmcF9zdG9JZmxuc3hKVGFtd1B6VnRlWXJfbzRoZlZCa05xdkNHOHpSelcyY25oR1ZwbTdkT3pvd2dHZmpVSmhqbk44SUs1QkQ5QVNob0VYZ3RmV3hvUkN6SHJXTDRadnZNQnNyZ1BYN1hLWjlweEZWTjcxaFF2cmEzZkJBeWc?oc=5",
+  "fecha": "2026-12-21T07:43:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "e1586cbe1f276d",
   "fuente_id": "wsj",
   "titular": "Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand",
@@ -7998,6 +8278,16 @@
   "fecha": "2026-12-21T07:40:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "56e39472eacfa9",
+  "fuente_id": "cyberpress",
+  "titular": "Microsoft Tightens Windows Driver Security Rules to Prevent Untested Drivers From Reaching PCs",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kS3UtdEQ4ZGhnampUM1NhMHJUaXJySlpEUjdOMUJNQXZmaWF2RUhISnVQRHcza2tRTjhOUUxuNDhSTUVHZmRBMXphQi1ZRy1YRFpUYWpRaTg4Ymw5dm9XUDJ0LTd1c3Q40gFoQVVfeXFMTmRLdS10RDhkaGdqalQzU2EwclRpcnJKWkRSN04xQk1BdmZpYXZFSEhKdVBEdzNra1FOOE5RTG40OFJNRUdmZEExemFCLVlHLVhEWlRhalFpODhibDl2b1dQMnQtN3VzdDg?oc=5",
+  "fecha": "2026-12-21T07:33:11+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "72535867c5bbec",
@@ -8110,6 +8400,16 @@
   "primera_vista": "2026-12-22T17:49:36+00:00"
  },
  {
+  "id": "cbd12b914bf95c",
+  "fuente_id": "cyberpress",
+  "titular": "TrojanPony Malware Found in 499 GitHub Forks as Hackers Compromise 20 Repositories",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10MFF5WmtGWkVXUVo4WlpJanM2MEdTLWdQYVhpTGg0NWJyejU1XzM1S0NZQjYwOWhLdUd2ZkhLQ1FDRC1lN0lhR1dVOWRxSTlldmt2UjB3eDdSSDZPMTZtaXNB0gFiQVVfeXFMTXQwUXlaa0ZaRVdRWjhaWklqczYwR1MtZ1BhWGlMaDQ1YnJ6NTVfMzVLQ1lCNjA5aEt1R3ZmSEtDUUNELWU3SWFHV1U5ZHFJOWV2a3ZSMHd4N1JINk8xNm1pc0E?oc=5",
+  "fecha": "2026-12-21T06:44:57+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "d11779443d4d6d",
   "fuente_id": "bbva",
   "titular": "BBVA Seguros supera los 12.000 millones de euros en provisiones gestionadas en vida (+8,3%)",
@@ -8121,6 +8421,16 @@
   "enlace_google_news": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY05Xcktudmo2YkdCTlc3RzhFUWRBVzM1MkZQY3BHd280N01rQlVZZ0VlcVJ0UGVkVFR0cjRZdzZfOWJEZlh1M2E4ck4xdVFwZ1pDdVRob1pCNEN1MWxFT3VTS1l2LWNZbXppUFRQWEZVQjg4bDhHVHBiblR0cWxHcEpWY3lxRGRrZElvaEU3UV9VQ3NMRHVGc1RWemZ6b21FemhZUjBUQllDR0VEVS1zZU5Cd2hva0kwcFVLY3QybUgyTHkyQndfdFpHX1I2ZTA?oc=5"
  },
  {
+  "id": "513df342590559",
+  "fuente_id": "cyberpress",
+  "titular": "Hackers Hide Password-Stealing Malware Inside SVG Images in npm Packages",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTXh2ZGl1Y3lZRmQyMmVldjdNODRjRWdiQVNva0FLUk9tQzFkUVowVmFuQ1RiV2lVR19zQjFJTlA3WlZTUnJCc3Fwc1J2WmVSR3BaR3U4dDRKa05kY3EwY2VyRmdqc2Yx0gFoQVVfeXFMTldNeHZkaXVjeVlGZDIyZWV2N004NGNFZ2JBU29rQUtST21DMWRRWjBWYW5DVGJXaVVHX3NCMUlOUDdaVlNSckJzcXBzUnZaZVJHcFpHdTh0NEprTmRjcTBjZXJGZ2pzZjE?oc=5",
+  "fecha": "2026-12-21T06:37:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "6c6ca477c9f13b",
   "fuente_id": "help-net-security",
   "titular": "RedAmon: Open-source AI penetration testing",
@@ -8129,6 +8439,16 @@
   "fecha": "2026-12-21T06:30:56+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "627edd54408d69",
+  "fuente_id": "cyberpress",
+  "titular": "Rolex Australia Warns Customers of Phishing Scams After Data Breach",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZ3gtNTJBbXNySVYwMDZ5bEVUR2gzLUlCZ0xHNlVSNi1pOFVPRENxUmRRemhmbi1kVDU3MHgtZFR4azlRYnpISHI1SzE3NjYxZWFOTUxEZjJxQTNzc1BTMdIBYEFVX3lxTE1wZ3gtNTJBbXNySVYwMDZ5bEVUR2gzLUlCZ0xHNlVSNi1pOFVPRENxUmRRemhmbi1kVDU3MHgtZFR4azlRYnpISHI1SzE3NjYxZWFOTUxEZjJxQTNzc1BTMQ?oc=5",
+  "fecha": "2026-12-21T06:16:36+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "c6888004d5487e",
@@ -8151,6 +8471,16 @@
   "primera_vista": "2026-12-21T20:01:54+00:00"
  },
  {
+  "id": "a69a48ad86c985",
+  "fuente_id": "cyberpress",
+  "titular": "Eurostar Hacked: Cyberattack Exposes Customers’ Personal Information and Booking Details",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqbXJvRWkzOHk5dFVFdjNQYjloRjRBUHVjdnFrcnFubFViQUN4Q3AySVQ5cWlmVnFBNXc2UThPd0JiWnl6ajQtWW00ZHpwakd0WlpTVGhYZ1hSdm5CTlpCTdIBYEFVX3lxTFBqbXJvRWkzOHk5dFVFdjNQYjloRjRBUHVjdnFrcnFubFViQUN4Q3AySVQ5cWlmVnFBNXc2UThPd0JiWnl6ajQtWW00ZHpwakd0WlpTVGhYZ1hSdm5CTlpCTQ?oc=5",
+  "fecha": "2026-12-21T05:38:26+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
+ },
+ {
   "id": "b3426cdc98da01",
   "fuente_id": "help-net-security",
   "titular": "Why fake a customer when you can hijack a real one?",
@@ -8159,6 +8489,16 @@
   "fecha": "2026-12-21T05:30:52+00:00",
   "via": "rss",
   "primera_vista": "2026-12-21T20:01:54+00:00"
+ },
+ {
+  "id": "18551c05455d23",
+  "fuente_id": "cyberpress",
+  "titular": "Wireshark Fixes 17 Security Flaws Allowing Code Execution and NTLM Credential Leaks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95RmRvNG9EY1EyTUp6bXluV05FVHNiSWpoR3ZmVFpuN2R0T3IwS3Ytc1N2LWY2djZkdnRiRTZhLXh2MEVjbFZ3WnRWRnF4azZhV1c0dFRTZFlnNWlweGYyWk84NTJ2dkU30gFoQVVfeXFMT3lGZG80b0RjUTJNSnpteW5XTkVUc2JJamhHdmZUWm43ZHRPcjBLdi1zU3YtZjZ2NmR2dGJFNmEteHYwRWNsVndadFZGcXhrNmFXVzR0VFNkWWc1aXB4ZjJaTzg1MnZ2RTc?oc=5",
+  "fecha": "2026-12-21T05:23:28+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-23T17:41:59+00:00"
  },
  {
   "id": "4c9258ef1dde3a",
