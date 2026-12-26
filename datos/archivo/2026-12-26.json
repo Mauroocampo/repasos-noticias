@@ -1,5 +1,356 @@
 [
  {
+  "id": "5cdae5ff66b175",
+  "fuente_id": "el-heraldo",
+  "titular": "Miller Soto cuestiona denuncia de Iván Cepeda sobre reactivación de Pegasus: “Es una acusación grave e irresponsable”",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/politica/2026/12/26/miller-soto-cuestiona-denuncia-de-ivan-cepeda-sobre-reactivacion-de-pegasus-es-una-acusacion-grave-e-irresponsable/",
+  "fecha": "2026-12-26T16:33:49+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "acd8ba1440301d",
+  "fuente_id": "la-republica",
+  "titular": "La banca renuncia al mandato de competitividad del Banco Central Europeo, BCE",
+  "bajada": "Las entidades bancarias buscan otras vías para que los supervisores tengan en cuenta la competitividad de su negocio",
+  "enlace": "https://www.larepublica.co/globoeconomia/la-banca-renuncia-al-mandato-de-competitividad-del-banco-central-europeo-bce-4554708",
+  "fecha": "2026-12-26T16:30:39+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "7292b971a8a237",
+  "fuente_id": "thehackerwire",
+  "titular": "CVE-2026-160227: PGYER CodeFever Weak TOTP Reset Algorithm Enables Unauthenticated Account Takeover",
+  "bajada": "Critical Threat Advisory: Assigned a 9.8 Critical severity rating. Successful remote exploitation can lead to complete host takeover or severe data compromise. Immediate security evaluation is strongly advised. PGYER CodeFever before commit 21078db contains an...",
+  "enlace": "https://www.thehackerwire.com/cve-2026-160227-pgyer-codefever-weak-totp-reset-algorithm-enables/",
+  "fecha": "2026-12-26T16:30:19+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "cede01af965a8e",
+  "fuente_id": "el-heraldo",
+  "titular": "A la cárcel nueve miembros del grupo criminal ‘Dinastía’ por crímenes y homicidios en Villavicencio",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/26/a-la-carcel-nueve-miembros-del-grupo-criminal-dinastia-por-crimenes-y-homicidios-en-villavicencio/",
+  "fecha": "2026-12-26T16:20:44+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "af45aa46db55ef",
+  "fuente_id": "el-heraldo",
+  "titular": "Murió Eddye Arango, reconocido bailarín del Ballet Metropolitano de Medellín",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/26/murio-eddye-arango-reconocido-bailarin-del-ballet-metropolitano-de-medellin/",
+  "fecha": "2026-12-26T16:18:24+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "ff3fb051535b2a",
+  "fuente_id": "thehackerwire",
+  "titular": "CVE-2026-160235: Ycode Authentication Bypass Enables Unauthenticated Site Takeover",
+  "bajada": "Critical Threat Advisory: Assigned a 9.8 Critical severity rating. Successful remote exploitation can lead to complete host takeover or severe data compromise. Immediate security evaluation is strongly advised. Ycode 1.8.0 before 1.43.0 contains an authentication...",
+  "enlace": "https://www.thehackerwire.com/cve-2026-160235-ycode-authentication-bypass-enables-unauthenticated-site/",
+  "fecha": "2026-12-26T16:15:23+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "ce8d50ddf6cdf1",
+  "fuente_id": "investing-com",
+  "titular": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
+  "bajada": "",
+  "enlace": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+  "fecha": "2026-12-26T16:04:27+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "55f67c03b1d601",
+  "fuente_id": "techcrunch",
+  "titular": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+  "bajada": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "enlace": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+  "fecha": "2026-12-26T16:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "e19f2a3552df78",
+  "fuente_id": "portafolio",
+  "titular": "Colombia estaría en modo racionamiento eléctrico: estas son las medidas que advierte el exministro Amylkar Acosta",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/energia/colombia-estaria-en-modo-racionamiento-electrico-estas-son-las-medidas-que-advierte-el-exministro-amylkar-acosta-509033",
+  "fecha": "2026-12-26T15:59:33+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "d1c8071c1b8a5a",
+  "fuente_id": "investing-com",
+  "titular": "Is Wall Street too bullish for 2027?",
+  "bajada": "",
+  "enlace": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
+  "fecha": "2026-12-26T15:51:21+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "ec37501113f48e",
+  "fuente_id": "forbes",
+  "titular": "Mapletøn Golf Club: A Scandinavian Retreat On The South Dakota Prairie",
+  "bajada": "",
+  "enlace": "https://www.forbes.com/sites/break80/2026/12/26/mapletn-golf-club-a-scandinavian-retreat-on-the-south-dakota-prairie/",
+  "fecha": "2026-12-26T15:48:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "2dc956f85c046b",
+  "fuente_id": "investing-com",
+  "titular": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
+  "bajada": "",
+  "enlace": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+  "fecha": "2026-12-26T15:46:22+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "fee1b562ae7075",
+  "fuente_id": "forbes",
+  "titular": "Jane Wiedlin Of The Go-Go’s Doesn’t Hold Back In Her New Memoir ‘TMI’",
+  "bajada": "",
+  "enlace": "https://www.forbes.com/sites/davidchiu/2026/12/26/jane-wiedlin-of-the-go-gos-doesnt-hold-back-in-her-new-memoir-tmi/",
+  "fecha": "2026-12-26T15:45:08+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "c3addb9a03b354",
+  "fuente_id": "forbes",
+  "titular": "‘Emily In Paris’ Stars Lucien Laviscount And Ashley Park Weigh In On Mindy And Alfie’s Romance",
+  "bajada": "",
+  "enlace": "https://www.forbes.com/sites/melody-rivera/2026/12/26/emily-in-paris-stars-lucien-laviscount-and-ashley-park-weigh-in-on-mindy-and-alfies-romance/",
+  "fecha": "2026-12-26T15:40:16+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "2f96d92ebb9c75",
+  "fuente_id": "el-heraldo",
+  "titular": "Estas son las emergencias en Barranquilla y municipios ante las intensas brisas",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/atlantico/2026/12/26/fuertes-brisas-causan-danos-en-viviendas-de-dos-sectores-de-soledad/",
+  "fecha": "2026-12-26T15:35:50+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "5366af2fc20832",
+  "fuente_id": "portafolio",
+  "titular": "Vuelve la exención del IVA para transportadores: así podrán renovar sus vehículos y reducir costos de operación",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/impuestos/vuelve-la-exencion-del-iva-para-transportadores-asi-podran-renovar-sus-vehiculos-y-reducir-costos-de-operacion-509032",
+  "fecha": "2026-12-26T15:34:10+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "b1977aee3a8b42",
+  "fuente_id": "forbes",
+  "titular": "Former Phillies All-Star, World Series Champion Goes Viral After ‘DUI Arrest’ Response",
+  "bajada": "",
+  "enlace": "https://www.forbes.com/sites/peterchawaga/2026/12/26/former-phillies-all-star-world-series-champion-goes-viral-after-dui-arrest-response/",
+  "fecha": "2026-12-26T15:32:47+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "2a148fa3320115",
+  "fuente_id": "el-heraldo",
+  "titular": "Alerta en el Atlántico y otros departamentos costeros del Caribe por fuertes vientos de hasta 44 km/h",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/atlantico/2026/12/26/alerta-en-el-atlantico-y-otros-departamentos-costeros-del-caribe-por-fuertes-vientos-de-hasta-44-kmh/",
+  "fecha": "2026-12-26T15:30:38+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "b76c91f55c2107",
+  "fuente_id": "el-heraldo",
+  "titular": "Náfer Durán y Rosibel Escorcia, un largo amor de película musical",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/sociedad/2026/12/26/nafer-duran-y-rosibel-escorcia-un-largo-amor-de-pelicula-musical/",
+  "fecha": "2026-12-26T15:26:01+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "aa9749c58dccbd",
+  "fuente_id": "el-heraldo",
+  "titular": "Tragedia en Brasil: van 14 fallecidos tras incendio en ancianato",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/26/tragedia-en-brasil-van-14-fallecidos-tras-incendio-en-ancianato/",
+  "fecha": "2026-12-26T15:25:39+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "9de0c48fced22e",
+  "fuente_id": "thehackerwire",
+  "titular": "Springer Nature Hit by Cybersecurity Incident, Taking Major Publishing Systems Offline",
+  "bajada": "Major academic publisher Springer Nature is currently dealing with a cybersecurity incident that forced the company to shut down several of its online platforms. Springer...",
+  "enlace": "https://www.thehackerwire.com/springer-nature-hit-by-cybersecurity-incident-taking-major-publishing-systems-offline/",
+  "fecha": "2026-12-26T15:24:18+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "3581ec7088f36f",
+  "fuente_id": "la-republica",
+  "titular": "Ley de Rescate Económico podría sumar hasta 0,70 puntos a la inflación",
+  "bajada": "Los mayores impuestos a los combustibles y la nueva contribución parafiscal a la energía eléctrica explicarían cerca de 60% del impacto directo sobre los precios al consumidor",
+  "enlace": "https://www.larepublica.co/economia/ley-de-rescate-economico-podria-sumar-hasta-0-70-puntos-a-la-inflacion-de-2027-4554679",
+  "fecha": "2026-12-26T15:23:42+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "1b4990da4eeeca",
+  "fuente_id": "el-heraldo",
+  "titular": "Video: avistan frente a la costa de Cuba un buque de guerra de Estados Unidos",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/26/video-avistan-frente-a-la-costa-de-cuba-un-buque-de-guerra-de-estados-unidos/",
+  "fecha": "2026-12-26T15:15:57+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "fdaf3d6bff19a1",
+  "fuente_id": "forbes",
+  "titular": "‘Harry Potter’ TV Series Vs. Movie—The 18 Biggest Changes In HBO’s First Two Episodes",
+  "bajada": "",
+  "enlace": "https://www.forbes.com/sites/monicamercuri/2026/12/26/harry-potter-tv-series-vs-movie-the-18-biggest-changes-in-hbos-first-two-episodes/",
+  "fecha": "2026-12-26T15:15:08+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "39018fd0d48e42",
+  "fuente_id": "el-heraldo",
+  "titular": "Qué le espera a cada signo del zodiaco este sábado 26 de diciembre, según Mhoni Vidente",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/horoscopo/2026/12/26/que-le-espera-a-cada-signo-del-zodiaco-este-sabado-26-de-diciembre-segun-mhoni-vidente/",
+  "fecha": "2026-12-26T15:11:54+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "cda86abbae5ea4",
+  "fuente_id": "portafolio",
+  "titular": "Estados Unidos restringe durante 24 horas el tráfico aéreo hacia Miami y otros aeropuertos del sur de Florida",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/internacional/estados-unidos-restringe-durante-24-horas-el-trafico-aereo-hacia-miami-y-otros-aeropuertos-del-sur-de-florida-509031",
+  "fecha": "2026-12-26T15:11:12+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "7ba82dff67d926",
+  "fuente_id": "portafolio",
+  "titular": "Diciembre y enero, una oportunidad para cuidar los ojos: estos son los controles que no debería postergar",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/regiones/diciembre-y-enero-una-oportunidad-para-cuidar-los-ojos-estos-son-los-controles-que-no-deberia-postergar-509030",
+  "fecha": "2026-12-26T15:09:47+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "4f2813c656e6d9",
+  "fuente_id": "forbes",
+  "titular": "U.S. Diesel Prices Set An All-Time Record In 2026",
+  "bajada": "",
+  "enlace": "https://www.forbes.com/sites/rrapier/2026/12/26/us-diesel-prices-set-an-all-time-record-in-2026/",
+  "fecha": "2026-12-26T15:08:59+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "9b16c41bd63d28",
+  "fuente_id": "portafolio",
+  "titular": "¿Le ofrecen un lote barato en Bogotá? Estas son las señales de alerta para evitar una estafa",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/infraestructura/le-ofrecen-un-lote-barato-en-bogota-estas-son-las-senales-de-alerta-para-evitar-una-estafa-509029",
+  "fecha": "2026-12-26T15:03:49+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "5fb781c5e6acdf",
+  "fuente_id": "techcrunch",
+  "titular": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+  "bajada": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+  "enlace": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+  "fecha": "2026-12-26T15:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "cc84451abf6f8d",
+  "fuente_id": "forbes",
+  "titular": "The Biggest Bourbon Stories Of 2026 And What They Mean For 2027",
+  "bajada": "",
+  "enlace": "https://www.forbes.com/sites/emilyprice/2026/12/26/the-biggest-bourbon-stories-of-2026-and-what-they-mean-for-2027/",
+  "fecha": "2026-12-26T15:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "5544d7739465fa",
+  "fuente_id": "portafolio",
+  "titular": "Los destinos internacionales que disparan las búsquedas de los colombianos para viajar en 2027: ¿cuáles son?",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/los-destinos-internacionales-que-disparan-las-busquedas-de-los-colombianos-para-viajar-en-2027-cuales-son-509028",
+  "fecha": "2026-12-26T14:57:56+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "e53f845e55b9d6",
+  "fuente_id": "el-universal",
+  "titular": "Alcaraz, Djokovic y Zverev encabezan el torneo de exhibición más millonario del tenis en Riad",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/12/26/alcaraz-djokovic-y-zverev-encabezan-el-torneo-de-exhibicion-mas-millonario-del-tenis-en-riad/",
+  "fecha": "2026-12-26T14:56:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-26T16:45:27+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQWlxbTBQckJUSmloODM1WlQ4Yy1HRFhrT19JQzF3T2JWTFIzaDRzd3JqRzdUTmRLUW1XdTBraURZYldPQWd2R1VFR2l1R29IdHZFUm9aWkk0dmZCU3BPb1BXdUVfd1NHVWRJMWllUWZUM0czcnFzRU1YS2FVY2d6LTRRMmRWVmZVS2k4RUpJSUFyRkQ4NS1PVm5OVEhvVzFkbG44b1FyM3lzWEVmb2JLdldCT0dJcllvVzhPSG1tYV9tSmFiak9hNUdybGI0NU9ndnNGbVlVRXJmVm5S?oc=5"
+ },
+ {
+  "id": "4bd7e2ffd2d3f0",
+  "fuente_id": "el-heraldo",
+  "titular": "El Niño golpea a Latinoamérica con inundaciones, sequías y temperaturas récord",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/26/el-nino-golpea-a-latinoamerica-con-inundaciones-sequias-y-temperaturas-record/",
+  "fecha": "2026-12-26T14:50:42+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "906b8c9a289dc5",
+  "fuente_id": "portafolio",
+  "titular": "Los nuevos impuestos de la Ley de Rescate podrían elevar la inflación de 2027 entre 0,65 y 0,70 puntos porcentuales",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/impuestos/los-nuevos-impuestos-de-la-ley-de-rescate-podrian-elevar-la-inflacion-de-2027-entre-0-65-y-0-70-puntos-porcentuales-509027",
+  "fecha": "2026-12-26T14:39:16+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
   "id": "be599d7bbfb011",
   "fuente_id": "mongabay",
   "titular": "Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño",
@@ -59,6 +410,16 @@
   "fecha": "2026-12-26T14:15:54+00:00",
   "via": "rss",
   "primera_vista": "2026-12-26T14:36:14+00:00"
+ },
+ {
+  "id": "98e9ebf5b8f857",
+  "fuente_id": "portafolio",
+  "titular": "De la burbuja de la inteligencia artificial al desplome del petróleo: los ocho riesgos económicos globales de 2027",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/internacional/de-la-burbuja-de-la-inteligencia-artificial-al-desplome-del-petroleo-los-ocho-riesgos-economicos-globales-de-509026",
+  "fecha": "2026-12-26T14:13:30+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
  },
  {
   "id": "02ec517a8ee97b",
@@ -191,6 +552,16 @@
   "primera_vista": "2026-12-26T14:36:14+00:00"
  },
  {
+  "id": "0b829963226885",
+  "fuente_id": "forbes",
+  "titular": "The Size Of China’s Economy Is The Only Limiting Factor To Its Imports",
+  "bajada": "",
+  "enlace": "https://www.forbes.com/sites/johntamny/2026/12/26/the-size-of-chinas-economy-is-the-only-limiting-factor-to-its-imports/",
+  "fecha": "2026-12-26T14:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
   "id": "f0053d579742e8",
   "fuente_id": "el-heraldo",
   "titular": "Quedó en firme la prórroga de 375 cargos de la Contraloría para vigilar las regalías hasta 2028",
@@ -259,6 +630,16 @@
   "fecha": "2026-12-26T13:48:43+00:00",
   "via": "rss",
   "primera_vista": "2026-12-26T14:36:14+00:00"
+ },
+ {
+  "id": "b8ef18f77aa088",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbE9NcnZ5d09yUFNza0RYSjdhV2M5R1lnaGt2REhqa2FkbmZvdjRFaDNfYWhZQTBaZHI3UElRN0pzQzE3VXk5QV9KaTluOURoa0JNbm40V2VoWEJxd05kZ2JnUUNiMGg4bm01Z1g2OWktZlhlWmhRZTF0SUZyaGdsX2xMTDNZRzZ1M1Bj?oc=5",
+  "fecha": "2026-12-26T13:43:43+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
  },
  {
   "id": "e79ca1e899c276",
@@ -612,6 +993,26 @@
   "primera_vista": "2026-12-26T14:36:14+00:00"
  },
  {
+  "id": "bd47d16220b6ba",
+  "fuente_id": "yahoo-finance",
+  "titular": "Donald Trump Says ‘I Don’t Want to Preside over a Depression’ When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang’s Return",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ3hUbDJRWmdmc08yMVIzYlpJRzhuSUV6LXN6WmNZUkhpZEcyUU9jWmlxdzAzbWh2NXI3SktzWUJ3dFhxWk9aMDNWVDQ1VmJYSEVyQkZvbU14X0hVMnBDaXBOSm0yMWN5YnE0VVhPenNHbVdMSHpmN19TekpZR0x5aDZGS1ZPZmNBOUw0YWloSWhuZw?oc=5",
+  "fecha": "2026-12-26T10:45:05+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
+  "id": "c2924064bfbcf9",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZR3Q4U3ViMVAwZUJMWEVQQUFzVDRxaGFqakwyeEJoYUhXdDktX1BTdzZLcjVsT3UwQTNQMXJqbWMtS2pZMXFlbFNXN3VVWnFBRkRhbU14MHpYZnU1cEVPbVdVUlgxVzluNmZBWE5laW9sRk1ydUlV?oc=5",
+  "fecha": "2026-12-26T10:36:45+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
+ },
+ {
   "id": "0d13cc1d98d496",
   "fuente_id": "forbes",
   "titular": "‘Focker In-Law’ Sputters At Box Office And Shifts To Digital This Week",
@@ -670,6 +1071,16 @@
   "fecha": "2026-12-26T10:25:37+00:00",
   "via": "rss",
   "primera_vista": "2026-12-26T14:36:14+00:00"
+ },
+ {
+  "id": "7011d58683609c",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xNmY2VnFmVmYxLTFlOUpKR3BkMnhrU19HYkRtb0pqZWppWkdYeGtjQVAxYkNjVTBzdWlPdFJIX09NNDBmV1R6QXM2VDNUc0p4VGZVTmFwcWY2dGN6SlNpRVBoNmIybGtYY2VwLVNld01odw?oc=5",
+  "fecha": "2026-12-26T10:04:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-26T16:45:27+00:00"
  },
  {
   "id": "b346bae425a338",
