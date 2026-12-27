@@ -330,6 +330,16 @@
   "primera_vista": "2026-12-25T17:28:25+00:00"
  },
  {
+  "id": "a02059a629a8c4",
+  "fuente_id": "el-universal",
+  "titular": "El Niño amenaza con más calor en Cartagena: así estará el clima en 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjB3SFJPX1h6M1lhQ010TGNyVm5QbmtzdUhWOFdrWUhnRFVxVkJFRDlNMEppR1FFb3dmSTB2bXNXdGVpVllSaXA4NWFTRTNZeWgwWGFLUnlwdzNqTUNObF9TWDRaWG5YZERrZVBtY0VhSmhjQ2pPQU8xZXdRSHUwUjc5Vm93T0ZQM2o0bE1aT0xrSDd4Y0Yxam1Dcm9yMDJLd09aVHF4cnZTVS1fUnI5UGRKWkFYWDVUWFNQQksyYjg?oc=5",
+  "fecha": "2026-12-25T01:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
   "id": "fd169176263d6e",
   "fuente_id": "la-republica",
   "titular": "El gabinete japonés aprueba un presupuesto récord de US$937.000 millones",
@@ -1301,6 +1311,16 @@
   "primera_vista": "2026-12-26T14:36:14+00:00"
  },
  {
+  "id": "bb896ccc279865",
+  "fuente_id": "yahoo-finance",
+  "titular": "AstraZeneca PLC (AZN) Stock Price, News, Quote & History",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBya1lvbC1vUEVCbFJIZUUzbWRONzlrMzdVdHdUNXhsOUVWQ2tnRkZjUy1KQTdsR0wwX0h4ZUpYN1ZLS1FHVWt5cmdXQ2U?oc=5",
+  "fecha": "2026-12-24T18:00:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
   "id": "fb2069b196b0c2",
   "fuente_id": "business-wire",
   "titular": "Cerebras Systems Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - CBRS",
@@ -1309,6 +1329,76 @@
   "fecha": "2026-12-24T18:00:00+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-25T17:28:25+00:00"
+ },
+ {
+  "id": "7a6af6892b8645",
+  "fuente_id": "yahoo-finance",
+  "titular": "Enbridge Inc. (ENB.TO) Stock Price, News, Quote & History",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuYXl6SWViVnJKZFpGdEtCd3hsX3NWQXE1elFOTTR5VnpER3ktVXlvWlQ3TGhBNTI1QTdFS1FRaU1QWmdHbDVtUzBLUVU1OGg3YjR6UA?oc=5",
+  "fecha": "2026-12-24T18:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
+  "id": "a276d887edc91d",
+  "fuente_id": "yahoo-finance",
+  "titular": "BCE Inc. (BCE.TO) Stock Price, News, Quote & History",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mMkJvdW83TEZ1QjhSc0xNbENxMVA5TmxvLWJjTThvVkxVblJMaEZEelJPQ2FWQk1Nb1J1TU5tQTQwWVBMa3R0N3VLT2pkSU1IUkRNQw?oc=5",
+  "fecha": "2026-12-24T18:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
+  "id": "e09d4ccedf23d9",
+  "fuente_id": "yahoo-finance",
+  "titular": "Vanguard S&P 500 ETF (VOO) Stock Price, News, Quote & History",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Mc05Ua1Zjb0I3UVNoSGlBZUV3TGlOZEZIaXc1Rm5hQ3ZyVDYtYlFDRzhPRWFwSUdEVFVtWW1oNm5jNERoUEljSVJKTEF1RDVG?oc=5",
+  "fecha": "2026-12-24T18:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
+  "id": "55f2dda18155b1",
+  "fuente_id": "yahoo-finance",
+  "titular": "Aurora Cannabis Inc. (ACB.TO) Stock Price, News, Quote & History",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SVWFjUE1hT2xZV0N3ZVI3b24zQ3JpTE1GWlJPRFFpU1JhTmY1b08wdXpSU3liUkR4RE1uWWRueTVoTmlVdWdieUZDdDU1UEdBZ2hxSg?oc=5",
+  "fecha": "2026-12-24T18:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
+  "id": "f96bca68aa31d3",
+  "fuente_id": "yahoo-finance",
+  "titular": "WELL Health Technologies Corp. (WELL.TO) Stock Price, News, Quote & History",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NSXowaWdQQUptVk9zMTJyR0J3M053UGp6Y0I5cDk4clRJb3BtcnNtV0lxQm12bUs1U0VwamFlcHkyelpQWUJaWE9jSEVmSkhGUUIyVHhn?oc=5",
+  "fecha": "2026-12-24T17:59:59+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
+  "id": "dfe41497574105",
+  "fuente_id": "yahoo-finance",
+  "titular": "Whitecap Resources Inc. (WCP.TO) Stock Price, News, Quote & History",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmN0tWWXpfZ0kybmVsTUNDOEdkdnYxQUZxSUxkOUVPMTdqZjc4N01IZFNyRnFoM1ZfNEl0T0ExUUpvQlVRQ2loZlJIcnNJY3FzS1AyMA?oc=5",
+  "fecha": "2026-12-24T17:59:59+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
+  "id": "ac62c2d929b6f1",
+  "fuente_id": "yahoo-finance",
+  "titular": "Quantum eMotion Corp. (QNC.V) Stock Price, News, Quote & History",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWaDh2Nnc4MmsxS2ZlN0RrQUNiMi1GOXNWWFl4RE93WFhvbDd0NkJ6b1dzc2hiV0VQYzFhTG8tbm9mWW9FaUxHeGRoMi02SkRndjBv?oc=5",
+  "fecha": "2026-12-24T17:59:59+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
  },
  {
   "id": "7b626fa67262a8",
@@ -2172,6 +2262,16 @@
   "primera_vista": "2026-12-25T17:28:25+00:00"
  },
  {
+  "id": "e23a6891767409",
+  "fuente_id": "yahoo-finance",
+  "titular": "META_TITLE_QUOTE",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51a3VxT2tPQmxzazVJZk04RG9WZE8zVGFoT1BFTUIyejNhU0QtclFXblk5T0VVRjVmaVhSaTFKcDgzWXV6cDVMcGtZWVlHZw?oc=5",
+  "fecha": "2026-12-24T16:05:40+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
   "id": "65b628687ed37a",
   "fuente_id": "cybersecurity-news",
   "titular": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
@@ -2940,6 +3040,16 @@
   "fecha": "2026-12-24T14:10:43+00:00",
   "via": "rss",
   "primera_vista": "2026-12-24T17:30:39+00:00"
+ },
+ {
+  "id": "5e90f29da18901",
+  "fuente_id": "yahoo-finance",
+  "titular": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3poQy05NWtvT0lwcUN0YUlNa05kQkFTengzaXN1cDJFNHluZTFCM2Y0dkh2QTkzVUNXcmVhVTBtVV94NFpNSTMwQWdidWgyWXkycjloWGVSUXlVNkhKSXFRbVFZbHlBQjJaRDJMaFl5R0IxdkluYmlnZDc0bjlQLUZXTU5ZWk9neXJfY0xfTUF4MC1PVWNFMDZkN2FtLV84WUdqTDRrZ0FaUXpaYWlzM0F0TEZFODY4QUdTTC1OcEZ2QQ?oc=5",
+  "fecha": "2026-12-24T14:10:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
  },
  {
   "id": "73e4d178bfff48",
@@ -4151,6 +4261,16 @@
   "fecha": "2026-12-24T11:39:56+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-25T17:28:25+00:00"
+ },
+ {
+  "id": "bb25331cb47a80",
+  "fuente_id": "business-wire",
+  "titular": "Net Asset Value(s)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWNfMllRZ2ZwaTJRV2pTa0szRkhJZWFFc3ZuTnpvSlZPWmY3RDRibVpqZW0xQjhPM1d6bU1YYkRCMUd0SVZYanZoRGZaWlVOdVlhTVJnNGlyaG1JS294ZV80WnQtWWpzbFNJUGJkc3IycVNMOHJKNnNEY3dBZl9Fd0I1c0kzS3F1NWg1Nms5Vzc1d05qTUtMdFEwMDBDZVVibHpROWpHNDlNckEwbERUeFdyOERyMUhvN1lQY1BUWlhCQ3BsN1R2ag?oc=5",
+  "fecha": "2026-12-24T11:39:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-27T17:15:16+00:00"
  },
  {
   "id": "dc42df5488ecf6",
