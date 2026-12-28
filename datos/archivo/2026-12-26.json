@@ -441,6 +441,16 @@
   "primera_vista": "2026-12-27T17:15:16+00:00"
  },
  {
+  "id": "e27616b9da3a2b",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zMEtHTnozcFVFXzhSVzlid3dOb2VsdThIbzRMcGc5bHdiREdvVjNJdmFDVUQxaWh4dzZEUlFwWGU5Z2RRTTQ0MHFBNWlBWDFoM3BLcmRBbGRrN19hbnVRNEhBQzlsc0VQSUZGZ29xeVMtQQ?oc=5",
+  "fecha": "2026-12-26T23:15:39+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-28T21:19:29+00:00"
+ },
+ {
   "id": "0fe3a501f14d84",
   "fuente_id": "thehackerwire",
   "titular": "CVE-2026-160415: Volumio Socket.IO Unauthenticated RCE Threat Analysis",
@@ -2569,6 +2579,16 @@
   "primera_vista": "2026-12-26T14:36:14+00:00"
  },
  {
+  "id": "0fc1b7aea8ab2f",
+  "fuente_id": "cybersecurity-news",
+  "titular": "TrustedRouter vs OpenRouter for Uncensored AI Models: A Business Buyer's Guide",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQncta2U0Tm01RjczR0p1VlJpd09wQlV0NHM4eGxMWXVIZktDalBDdXFnLURsZUxreGNMM1B6QzY5RUdVQWxsaUdZeXRBMlVMZkpTVDlMYXhJN0hnc3loR2p6T09BT3ZfUVJSeUUyUHUyWnJ0MmlIVTcyRzBMTVhSWFJKU3pBM05PZEM00gGLAUFVX3lxTE5Cdy1rZTRObTVGNzNHSnVWUml3T3BCVXQ0czh4bExZdUhmS0NqUEN1cWctRGxlTGt4Y0wzUHpDNjlFR1VBbGxpR1l5dEEyVUxmSlNUOUxheEk3SGdzeWhHanpPT0FPdl9RUlJ5RTJQdTJacnQyaUhVNzJHMExNWFJYUkpTekEzTk9kQzQ?oc=5",
+  "fecha": "2026-12-26T09:25:22+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-28T21:19:29+00:00"
+ },
+ {
   "id": "2d1a73edec9f98",
   "fuente_id": "macrumors",
   "titular": "How to Collect Christmas Photos From iPhone and Android Users",
@@ -2658,6 +2678,16 @@
   "fecha": "2026-12-26T07:57:13+00:00",
   "via": "rss",
   "primera_vista": "2026-12-26T14:36:14+00:00"
+ },
+ {
+  "id": "15f1fe62fcde0b",
+  "fuente_id": "cyberpress",
+  "titular": "Hackers Leverage AI-Powered Offensive Frameworks to Accelerate Cyberattacks",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qa0p4MWtLeHJCZVZTZFNnX3VmbjEwYUhuMFdaVER2UUVXbmNLVDF0cFJnVldEbXhkZVVlSm54a25Id05hSVRick9EWFB2R295VlN1aUYwZ2FyMFBMdlBtck9MNFlSZ9IBZkFVX3lxTE1qa0p4MWtLeHJCZVZTZFNnX3VmbjEwYUhuMFdaVER2UUVXbmNLVDF0cFJnVldEbXhkZVVlSm54a25Id05hSVRick9EWFB2R295VlN1aUYwZ2FyMFBMdlBtck9MNFlSZw?oc=5",
+  "fecha": "2026-12-26T07:57:13+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-28T21:19:29+00:00"
  },
  {
   "id": "55508eae967693",
@@ -2770,6 +2800,16 @@
   "primera_vista": "2026-12-26T14:36:14+00:00"
  },
  {
+  "id": "f3ba2f6cd97806",
+  "fuente_id": "cyberpress",
+  "titular": "Microsoft IIS Vulnerability Exploited to Compromise Over 110 Servers in Just 34 Hours",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qZHd6WHVCQk9LajFNU1A0VUpRRXotQVRkQmFtenVBbm85azJaM1NhVGRydkV0OU9WWkU2ZWppVGdwcUpxZFlnQWVHOWNNVXhRaVBVNldIMWRiSEpBSEl6N2pld9IBY0FVX3lxTE5qZHd6WHVCQk9LajFNU1A0VUpRRXotQVRkQmFtenVBbm85azJaM1NhVGRydkV0OU9WWkU2ZWppVGdwcUpxZFlnQWVHOWNNVXhRaVBVNldIMWRiSEpBSEl6N2pldw?oc=5",
+  "fecha": "2026-12-26T06:32:42+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-28T21:19:29+00:00"
+ },
+ {
   "id": "6c00e88ab5ddf9",
   "fuente_id": "cyberpress",
   "titular": "New Rekoobe Linux Backdoor Variant Uses Stealth Techniques for Encrypted Remote Access",
@@ -2780,6 +2820,16 @@
   "primera_vista": "2026-12-26T14:36:14+00:00"
  },
  {
+  "id": "56985d47f556e4",
+  "fuente_id": "cyberpress",
+  "titular": "New Rekoobe Linux Backdoor Variant Uses Stealth Techniques for Encrypted Remote Access",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ROXJpeHdIQ0QxdlhrdlhpLU02M19FTnd2djZRblV1UzhHQmhRM2tVcEs3bTVFMHBCaHlUcm15MmlZTzAweW9RZDlOMkpxY0NwUGNjazQ5RUNhVk9wU04w0gFfQVVfeXFMT1E5cml4d0hDRDF2WGt2WGktTTYzX0VOd3Z2NlFuVXVTOEdCaFEza1VwSzdtNUUwcEJoeVRybXkyaVlPMDB5b1FkOU4ySnFjQ3BQY2NrNDlFQ2FWT3BTTjA?oc=5",
+  "fecha": "2026-12-26T06:17:12+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-28T21:19:29+00:00"
+ },
+ {
   "id": "3ffab33e20da3a",
   "fuente_id": "cnbc",
   "titular": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -2788,6 +2838,16 @@
   "fecha": "2026-12-26T06:00:01+00:00",
   "via": "rss",
   "primera_vista": "2026-12-26T14:36:14+00:00"
+ },
+ {
+  "id": "12905a54ef17c7",
+  "fuente_id": "la-republica",
+  "titular": "Trump prohibiría transferencia de fondos de asistencia social \"saqueados\" a Somalia",
+  "bajada": "“Esto se implementará por completo próximamente mediante una Orden Ejecutiva”, destacó el primer mandatario en su red social",
+  "enlace": "https://www.larepublica.co/globoeconomia/trump-planea-prohibir-la-transferencia-de-fondos-de-asistencia-social-saqueados-a-somalia-4554871",
+  "fecha": "2026-12-26T05:03:34+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-28T21:19:29+00:00"
  },
  {
   "id": "e15adb31de80a5",
