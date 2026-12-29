@@ -20,6 +20,16 @@
   "primera_vista": "2026-12-27T17:15:16+00:00"
  },
  {
+  "id": "3119b26bf181a8",
+  "fuente_id": "unicef",
+  "titular": "Perspectiva - Unicef",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYeU5Mb3Q4TnR1aUFPUnExM3R5S2wxS3ZpVVRuN1g0UXU3MWM5ZWhsZXpBTUhVZm5MQXFIQkktZWdxVFZDakJOMTBQYkQyN3lvMExQa2Q5NHJESDJHNzd2RA?oc=5",
+  "fecha": "2026-12-27T04:29:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
   "id": "c720309cea2374",
   "fuente_id": "yahoo-finance",
   "titular": "Netflix subscribers face a surprising $216 question",
@@ -1294,6 +1304,16 @@
   "fecha": "2026-12-26T16:49:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-27T17:15:16+00:00"
+ },
+ {
+  "id": "ff84347eb4fed2",
+  "fuente_id": "yahoo-finance",
+  "titular": "OpenAI Is Planning Its Own Retail Stores to Sell AI Devices, Job Listings Reveal",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGxHeGZ6SkwzNGN5cm9veVhpRlZBTDFSaFU3aVlKSXRXQTgyak1qTzZVelc4aWxTLWVVRDZJXzBzU2Nvbmhqa0RvMldBSmpBTHRMdjdRTXNDaklTMXU1ZG5wZUMtT1hXSWRTeDFLREZ4SFhhZlZtM25JdlZVcjNha1ItWDdhY2NrTnZRR0lSSlQ5eC1NblI2UGNXaDhOUQ?oc=5",
+  "fecha": "2026-12-26T16:44:35+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
   "id": "a801df9ed83c6e",
@@ -2587,6 +2607,16 @@
   "fecha": "2026-12-26T09:25:22+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-28T21:19:29+00:00"
+ },
+ {
+  "id": "3efdf1cce5bb6a",
+  "fuente_id": "oms",
+  "titular": "Child Survival: A Strategy for the African Region",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5USVZ5X2o2bVp4WWMxTGV2SHBjZll4cGt6dzBlR1ZxSVBBUkFFVmVkTWttSjBucXE0M3F6Smt5T0lRZW9qR3U3aUh3UGx3aWZlRnVMSFhyT2tmTmhaR01UeUxiWDE?oc=5",
+  "fecha": "2026-12-26T09:17:43+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
   "id": "2d1a73edec9f98",
