@@ -210,6 +210,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "cfcae3a50929e4",
+  "fuente_id": "yahoo-finance",
+  "titular": "About 500 US data centers set to open in 2027 could draw nearly 4 times New York City's peak power",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY25oWUlmaGVMX2Q2R3VVUmd5cDFaendWem42eWdoel9xdEMxYkk5dWRuYWl4YUg1R0RaOFg2Z1dJN1YzdlVuMU1yeTUwNm9JQVRSc0FWelFGbGQ1WnB2dVJhU2xjVFBKdzdPaDA5VVdoVUwzZUtwTU50cmkwUU9zWDd1ZVN1OTQ?oc=5",
+  "fecha": "2026-12-29T03:18:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "b6e5344697363d",
   "fuente_id": "the-hacker-news",
   "titular": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
@@ -501,6 +511,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "553de8762c8003",
+  "fuente_id": "marklines",
+  "titular": "Mercedes-Benz developing large-battery hybrid model for Chinese market, with production expected to start in 2030",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43Q0Y1dURwTVA4aVQzRndkSmM4cUMyeXdlX1Q4anAxbk4tdG1XZlAyQ0l3N1lVa1E2N0R6OTkxM0JmeWh5cFRnZk1Edm1vdlB2Y1E?oc=5",
+  "fecha": "2026-12-29T00:43:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "73f7ad7efe6cd0",
   "fuente_id": "yahoo-finance",
   "titular": "Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him",
@@ -529,6 +549,17 @@
   "fecha": "2026-12-29T00:33:57+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "46eae4d7803f93",
+  "fuente_id": "el-universal",
+  "titular": "Gobierno anuncia línea de crédito para mecanizar 550.000 fincas ganaderas",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/colombia/2026/12/28/gobierno-anuncia-linea-de-credito-para-mecanizar-550000-fincas-ganaderas/",
+  "fecha": "2026-12-29T00:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS2xVVHM1QjE5azdjdkRNTUs4RUVqYmw0V3pBbkZrd2l1UnFuUjZudmpaNm94emxTWmJ2anlwM2VMT3JaVEV3emQzdjBvWEY1dDdhNXVHaTdxRTNXcmhiNFptTktIdXNuay15U1l1MW1waWtqV19UNUxCc0hKeXo2X2xubWdoclRaWFdPRGlxM2d6SmlLZm0xdXo4ZlZ4YVNuYWY5b2ZHcm03RG1xMFNzMUNIRzUzd3JzbThZRXU4a29mZw?oc=5"
  },
  {
   "id": "c2201b82120aa5",
@@ -829,6 +860,16 @@
   "fecha": "2026-12-28T22:03:09+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "b3e4ca39b650c9",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] U.S., China extend trade truce by six months, Trump considers AI chip export bill",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVEM1YWpmSThyMER1RU4zMkRNRkdnejhlT0JONHdReVA1aC1oNDBoS1lIcVNEUG0zOUFYVmV5TjIySmcyeVFvVG83ZS1RUFF6MEE?oc=5",
+  "fecha": "2026-12-28T21:59:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "fef67e4db66d2c",
@@ -2089,6 +2130,16 @@
   "fecha": "2026-12-28T19:23:44+00:00",
   "via": "portada",
   "primera_vista": "2026-12-28T21:19:29+00:00"
+ },
+ {
+  "id": "6585a150cf812c",
+  "fuente_id": "portafolio",
+  "titular": "‘Cuba lleva décadas sin ser amenaza militar real para EE. UU. y el ataque es ilegal e ilegítimo’",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/internacional/cuba-lleva-decadas-sin-ser-amenaza-militar-real-para-ee-uu-y-el-ataque-es-ilegal-e-ilegitimo-509153",
+  "fecha": "2026-12-28T19:23:23+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "28a39fc2af54fc",
@@ -5247,6 +5298,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "de3786eb43ffc6",
+  "fuente_id": "business-wire",
+  "titular": "Tempus to Present at the 2027 J.P. Morgan Healthcare Conference",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWnRBNElrM2d6WS00Z1BZQ25Pb2F2QnFabHlnSl9iYXJOTDI2WHJ4TVhESlZsbHN5OWNua0VBeE1Ram9lVnlMazF3NmFBcThaTkltTGVadFM5LU44TXRnZ2NDaldncElHU3ZGRmJHeHNUSnU0RFd4WlhkOTNqeDlLeEh5aXVnZ29hNDRsOWpYakw4a2o4TjVfS0w4TmdXTS1mSUVfMTdva3R0dDVYdlNYZU5fSjhFT094bklBMw?oc=5",
+  "fecha": "2026-12-28T13:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "5f7a6e53941148",
   "fuente_id": "portafolio",
   "titular": "El dólar inició la última semana del 2026 en el mercado bancario con una tendencia al alza",
@@ -5335,6 +5396,16 @@
   "fecha": "2026-12-28T13:21:22+00:00",
   "via": "google_news",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "eaabfbeb6fa584",
+  "fuente_id": "bbva",
+  "titular": "Banco Bilbao Vizcaya Argentaria, S.A. (“BBVA”), de conformidad con lo establecido en la legislación del mercado de valores,",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFA2WDFyRExvX0taRjR4SEVJUEdiZno1VTI1aU5RMUV3N19fdHJ1UVc3NHdBOUtYbE51bHhVMnZmTDBiM3luajh1Ty02MmhyU2pfeXJRTUpxLWJCUy01WHFQeDFUVzBDVGlLdGFTX25IRzkycVRrSVFxM2NEZXU3TXJ5NENkNjVydzNHd2ZuMDMxY2VvRVJLQUl4QjFoOGhZZjQtd2ZXbk1XN0ZsY2YxN0ZJeXBRMjdC?oc=5",
+  "fecha": "2026-12-28T13:18:38+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "18e9c43db642e7",
@@ -5658,6 +5729,16 @@
   "primera_vista": "2026-12-28T21:19:29+00:00"
  },
  {
+  "id": "f0865e2d324d2a",
+  "fuente_id": "business-wire",
+  "titular": "Surgery Partners’ Special Committee of the Board of Directors Determines Unsolicited Proposal from UnitedHealth Group Reasonably Likely to Result in a “Superior Proposal”",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPYkZybVAtd21sb1Q4SUhac003TGprcGJFWmNCZW5ISEZQQXhDRG1vLWV1UlBaTE1QdXM3dmFTdUxpVmg1VzR4MGRsclEtNVppWnpWMUNhSDIzeElfUjVGUTJadHVjYnhYajBZRGJDYzM5dE9LMUVzaEl4N194NEg4RGpXd0RIdzJobG5iYVMwNEpqZDREUlQzUVZjcDU1ZVloMTJpVUxMX2ZUd2V5QVBsOXAyR21KdlFEQ0RoV2JreE9SRWJxeTBfeUtndzJVZVFMUmxMTWdVRzdwM3daQ0drWndzdjFhdmpQc3N6QXhVTEJkRDJuWU43bmlTZjNWODNHRlUwMVlUTDV0anZGcE5xSnFNTGVydEo5VG9FMW9lUFphWGFNY1dvT2pPdFdGUXJyN2pYck9tSWgzbUo3MGpMdnFQem5TRTQ?oc=5",
+  "fecha": "2026-12-28T12:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "f29a46d787d563",
   "fuente_id": "el-heraldo",
   "titular": "Tres personas resultaron heridas a bala en el barrio Villa Olímpica, Galapa",
@@ -5806,6 +5887,16 @@
   "fecha": "2026-12-28T12:01:29+00:00",
   "via": "rss",
   "primera_vista": "2026-12-28T21:19:29+00:00"
+ },
+ {
+  "id": "e55f7868189799",
+  "fuente_id": "business-wire",
+  "titular": "Forafric Global Completes Acquisition of AL NASR, Putting Defense at the Center of Its Growth Strategy",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdzc5c2d1X3R1bGttY1B6NXhBNTY5c3N2UEJabUlxNzJNSlBnVlJXUldWU1VWSThEeHVHUWxRRmo2ZC1yYzZUcFNDQUl4ek5JT2djNzhUbDV0a0RUUnZSdEY1S19Cdy1ka0pmZndGcEhDQlU3OFlzUkRfeFlTOGU3eDNhbU1WLVBlODlTa3djVnFiUFE0UXBuT0I3RHFmOThWY2h2RThLdkM5cDhIbW0wY3lmUDNONlJvSjVZSllIZ19lWENuOUJKNmVlaVZzQ2ZESW9LVUpfY3VDVG01RkJuOUNCM2tLcExaQ0JmN1ltbw?oc=5",
+  "fecha": "2026-12-28T12:01:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "0fd5e8eadaa1da",

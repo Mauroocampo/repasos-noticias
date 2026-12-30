@@ -1,5 +1,1972 @@
 [
  {
+  "id": "4e8103e373db1f",
+  "fuente_id": "bbc-mundo",
+  "titular": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+  "bajada": "Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba.",
+  "enlace": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-12-30T04:58:22+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "35777ecaf10386",
+  "fuente_id": "cnbc",
+  "titular": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+  "bajada": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+  "enlace": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+  "fecha": "2026-12-30T04:51:27+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "6ed512277d289c",
+  "fuente_id": "yahoo-finance",
+  "titular": "3 Key Takeaways Investors Should Know About USA Rare Earth Stock",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHlPX1dkck1ZclBYNnBpNVZEWmpLeEYwZzJvbnd4UjhLeHFQUnYybnlZWEptaXJIMlBBMzdmcmJtSFoyQVRhR05YREFtWVNmNk1kZ05mTC04RjFHQzd2c1VXUmRYQWRTNndhWEJYenJ6bS0zd0J0X1NrMlk0LWtYYmZjdXdrdTAzRXd5ZXhtX084UFUydFBydG9pdw?oc=5",
+  "fecha": "2026-12-30T04:48:53+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d81fdae8343e78",
+  "fuente_id": "el-heraldo",
+  "titular": "Ataque con drones del ELN deja un soldado muerto y dos heridos en Amalfi, Antioquia",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/30/ataque-con-drones-del-eln-deja-un-soldado-muerto-y-dos-heridos-en-amalfi-antioquia/",
+  "fecha": "2026-12-30T04:33:39+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d954a62b74556e",
+  "fuente_id": "securitybrief",
+  "titular": "Huskeys tops CISO Whisperer's 2026 edge security list",
+  "bajada": "Security teams are under pressure as cloud sprawl and automated attacks make central control of edge defences more urgent.",
+  "enlace": "https://securitybrief.com.au/story/huskeys-tops-ciso-whisperer-s-2026-edge-security-list",
+  "fecha": "2026-12-30T04:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4f1033d8c2a767",
+  "fuente_id": "channellife",
+  "titular": "Huskeys tops CISO Whisperer's 2026 edge security list",
+  "bajada": "Security teams are under pressure as cloud sprawl and automated attacks make central control of edge defences more urgent.",
+  "enlace": "https://channellife.com.au/story/huskeys-tops-ciso-whisperer-s-2026-edge-security-list",
+  "fecha": "2026-12-30T04:30:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "68bbd740ccd1b4",
+  "fuente_id": "fuels-lubes",
+  "titular": "SKF acquires Indian lubrication systems maker Luberr",
+  "bajada": "Swedish bearing maker SKF has acquired Luberr, an Indian manufacturer of automatic lubrication systems, to expand its lubrication business in India, the company said on December 22. SKF has completed... The post SKF acquires Indian lubrication systems maker Luberr appeared first…",
+  "enlace": "https://www.fuelsandlubes.com/skf-acquires-indian-lubrication-systems-maker-luberr/",
+  "fecha": "2026-12-30T04:27:06+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "932767837babfd",
+  "fuente_id": "fuels-lubes",
+  "titular": "Enilive completes purchase of 318 OIL! fuel stations in Europe",
+  "bajada": "Enilive, the mobility and biofuels business of Italian energy company Eni, has completed its acquisition of OIL! Tankstellen, a fuel retailer with 318 service stations in four... The post Enilive completes purchase of 318 OIL! fuel stations in Europe appeared first on F&L Asia .",
+  "enlace": "https://www.fuelsandlubes.com/enilive-completes-purchase-of-318-oil-fuel-stations-in-europe/",
+  "fecha": "2026-12-30T04:27:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "79e90470b15de4",
+  "fuente_id": "fuels-lubes",
+  "titular": "Grupo Simpa picks ELF motorcycle oils for 14 brands in Argentina",
+  "bajada": "Argentine motorcycle group Grupo Simpa will recommend ELF lubricants for servicing the brands it represents, under a strategic alliance with TotalEnergies’ ELF brand announced in Buenos Aires, Argentina, on December 21. The deal takes ELF from a... The post Grupo Simpa picks ELF…",
+  "enlace": "https://www.fuelsandlubes.com/grupo-simpa-picks-elf-motorcycle-oils-for-14-brands-in-argentina/",
+  "fecha": "2026-12-30T04:26:59+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "b42775f8ce84dd",
+  "fuente_id": "securitybrief",
+  "titular": "Entrust buys PlainID to boost AI authorisation controls",
+  "bajada": "The deal adds runtime authorisation to Entrust's AI security tools as businesses race to limit what autonomous agents can do in critical systems.",
+  "enlace": "https://securitybrief.com.au/story/entrust-buys-plainid-to-boost-ai-authorisation-controls",
+  "fecha": "2026-12-30T04:25:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "9ea7d3625e248d",
+  "fuente_id": "channellife",
+  "titular": "Entrust buys PlainID to boost AI authorisation controls",
+  "bajada": "The deal adds runtime authorisation to Entrust's AI security tools as businesses race to limit what autonomous agents can do in critical systems.",
+  "enlace": "https://channellife.com.au/story/entrust-buys-plainid-to-boost-ai-authorisation-controls",
+  "fecha": "2026-12-30T04:25:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "dcb51ab66d89d6",
+  "fuente_id": "yahoo-finance",
+  "titular": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmFTZ2VKVUFoYmpGVmpEX1JsMVNtWWVrTWwyLW1HUEg1bHRoLTltR1NRV01zenNoVnVXN0xFaGJaVVdQX3lINGVvb3FNMGpnOE9zSjhtdVhvaHBsNmpVN2t4MEpaVWxUWGdTd2ZhX0d5RzhpN0dQQ3FKbVI4b3JCdkdSUkdIbUswbnNlanlYUVJKZTFBTXVUNG1mNkJicWs?oc=5",
+  "fecha": "2026-12-30T04:02:24+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "078dbd4b2c9735",
+  "fuente_id": "el-heraldo",
+  "titular": "Copa Airlines reanudará este miércoles 30 de diciembre sus vuelos a Cuba únicamente en horario diurno",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/30/copa-airlines-reanudara-este-miercoles-30-de-diciembre-sus-vuelos-a-cuba-unicamente-en-horario-diurno/",
+  "fecha": "2026-12-30T03:42:49+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "9e3629cf7ec349",
+  "fuente_id": "el-heraldo",
+  "titular": "Ejército declaró desierta la adquisición de aeronaves livianas multipropósito por $273.535 millones",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/30/ejercito-declaro-desierta-la-adquisicion-de-aeronaves-livianas-multiproposito-por-273535-millones/",
+  "fecha": "2026-12-30T03:30:46+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "64a5989cbc5c96",
+  "fuente_id": "uicn",
+  "titular": "Should a Red List category come with legal consequences?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWlZYTRCQWUzdTJyOVpwZjlnNkpnejZNalhqR3AzNVdCRlBWeEwySnI3R2dEX1lBQ2t3R0lIRWpQYlNsNU1zY2NoR0VSQ0dXdlNCeDF1SlAwTDZvb0ctcmJnb0ltd0JoeDl3M2Vtd0N0N0kyN2gwWlp0NkdCTUc3LUVMbzlqUVpHeUhXV3Rld3lWNURhdFJsbk04b3ZFVWtUenhiRklSRDNDWDVUYllBZUpDNUdHaGJVNUE?oc=5",
+  "fecha": "2026-12-30T03:23:56+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "97e426ce54f533",
+  "fuente_id": "el-heraldo",
+  "titular": "Gobierno de Ecuador anuncia nuevo toque de queda en seis provincias comenzando el 2027",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/30/gobierno-de-ecuador-anuncia-nuevo-toque-de-queda-en-seis-provincias-comenzando-el-2027/",
+  "fecha": "2026-12-30T03:19:32+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "2b3222ea50a39b",
+  "fuente_id": "bbc-mundo",
+  "titular": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
+  "bajada": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación.",
+  "enlace": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-12-30T03:14:55+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "2d7d1397c3dddc",
+  "fuente_id": "yahoo-finance",
+  "titular": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUg4c2ZUUi1faGp0S3RrbDg0ckNoYXJJLVRWbUtQUXBlcXNWaFNvd0JTcDBCazJpRnlHRzYxZjJOdW9PcGJTUEphSXpqdDdjckQxbG53UUlwazRIdmJZdGlIbkxwM0lwVzdBM1dzdkFGVW5xYS04SDBKVkhwaWxLTHBfNVcwcURfZ1R4WmFabDVWNW5kVF9ldXEzaks5ZzRUdnc?oc=5",
+  "fecha": "2026-12-30T03:03:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "2b2795d63bba59",
+  "fuente_id": "wsj",
+  "titular": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "efd6464c68be57",
+  "fuente_id": "wsj",
+  "titular": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main",
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "021923a85fb7bf",
+  "fuente_id": "wsj",
+  "titular": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-30T03:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "37576279cb8c49",
+  "fuente_id": "el-heraldo",
+  "titular": "Trump invoca doctrina Monroe reforzada para justificar uso de la fuerza y lanza advertencia a Cuba",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/30/trump-invoca-doctrina-monroe-reforzada-para-justificar-uso-de-la-fuerza-y-lanza-advertencia-a-cuba/",
+  "fecha": "2026-12-30T02:52:01+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5eb95c0e0c1327",
+  "fuente_id": "yahoo-finance",
+  "titular": "The mighty 'AI dollar' is nearing its best year since 2015",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnVRNUk2U2ptQVRpUnNxMlozSTdOblNweU1Cek1RYW15UjU2N2FTN09tWTRPbUZxZjdDX2ZLazljVmRvWmJETzNkcjFMNW43Y2wwQmV4c1Jsd0NxbElnV3RTZ2pFTEFyMlY3a0NqNnhMOXNYcUZ0QUM4NEwtTVFXcmNPS2QtUENtSVVPVjh2cUI2aV9uR0tYM0lrdGlDdlFjdXY4SkhxZ3UxVER2QVU1ckttU0UzUjhCWmVYdFFleHZtQQ?oc=5",
+  "fecha": "2026-12-30T02:42:03+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "00f96adf433545",
+  "fuente_id": "the-hacker-news",
+  "titular": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+  "bajada": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management…",
+  "enlace": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+  "fecha": "2026-12-30T02:38:42+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "75d2689e52e7ab",
+  "fuente_id": "el-heraldo",
+  "titular": "Niños y adolescentes abren el teatro a cielo abierto en Galeras, Sucre",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/30/ninos-y-adolescentes-abren-el-teatro-a-cielo-abierto-en-galeras-sucre/",
+  "fecha": "2026-12-30T02:30:33+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "f6f5d682a2458d",
+  "fuente_id": "yahoo-finance",
+  "titular": "Why Investors Lose Interest in Fermi (FRMI) Ahead of 2027",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnpNa3R2cXhob2JDZ0VsVkRHbjlXN1l5YmFBdm5SbUEzd2xzVXhrYXpuU2VvdXBJQXpOUmVRcy1GYk9BWTFHeVNEQmR4YjRmM1BpNEVST0s0UnFham5lbmxSalBfNkNRbzhxWHdBMlJycjJ6Zk14RkVreGJ5MHlvNzBHQk94eDZ6ZmhPRnFtVmladjFNbTlHTFdDZ2psLUE?oc=5",
+  "fecha": "2026-12-30T02:27:05+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "cfee63f01fe7b4",
+  "fuente_id": "channellife",
+  "titular": "Samsung unveils six-model Odyssey gaming monitor line-up",
+  "bajada": "Availability will vary by market, with Australia pricing and launch timing still unannounced for Samsung's six new Odyssey gaming monitors.",
+  "enlace": "https://channellife.com.au/story/samsung-unveils-six-model-odyssey-gaming-monitor-line-up",
+  "fecha": "2026-12-30T02:21:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "9925e001fee94f",
+  "fuente_id": "futurefive",
+  "titular": "Samsung unveils six-model Odyssey gaming monitor line-up",
+  "bajada": "Availability will vary by market, with Australia pricing and launch timing still unannounced for Samsung's six new Odyssey gaming monitors.",
+  "enlace": "https://futurefive.com.au/story/samsung-unveils-six-model-odyssey-gaming-monitor-line-up",
+  "fecha": "2026-12-30T02:21:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d195dd5789fb86",
+  "fuente_id": "agronegocios",
+  "titular": "SAC aclara su posición frente a las reuniones del Gobierno con gremios agropecuarios",
+  "bajada": "La Sociedad de Agricultores de Colombia aseguró que no fue convocada a los encuentros realizados en Barranquilla y precisó que no se ha pronunciado sobre los resultados de las conversaciones con el Gobierno",
+  "enlace": "https://www.agronegocios.co/agricultura/sac-aclara-su-posicion-frente-a-las-reuniones-del-gobierno-con-gremios-agropecuarios-4556380",
+  "fecha": "2026-12-30T02:17:07+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "2495c086df6445",
+  "fuente_id": "el-heraldo",
+  "titular": "Córdoba fortalece estrategias de seguridad vial para reducir la siniestralidad",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/30/cordoba-fortalece-estrategias-de-seguridad-vial-para-reducir-la-siniestralidad/",
+  "fecha": "2026-12-30T02:15:03+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d432bc94324440",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44U1MzSzl2QWxBNVpEXzFVS29wTGwxZTU1WXFXQThZNmFiTnAwa1FCaUt4YUVGSFZDLWhIWGc1N2ZWVlVfUGFIdzlOanVRbmd0N3JkUU0tUzRwUzBMUnYzQUJ5WTdtdFRhNS1xdGpUQjhKdTYzZHln?oc=5",
+  "fecha": "2026-12-30T02:09:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "773e96cf6a2dc0",
+  "fuente_id": "portafolio",
+  "titular": "Copa Airlines anuncia el regreso de sus operaciones hacia y desde Cuba en la recta final de diciembre de 2026",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/negocios/empresas/copa-airlines-anuncia-el-regreso-de-sus-operaciones-hacia-y-desde-cuba-en-la-recta-final-de-diciembre-de-509250",
+  "fecha": "2026-12-30T02:01:26+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "8edae8c44ba883",
+  "fuente_id": "unite-ai",
+  "titular": "XPENG CEO Sees Humanoid Robot Profits Passing Autos Within Four Years",
+  "bajada": "XPENG founder and CEO He Xiaopeng expects humanoid robots to generate more profit than the company’s automotive business within three to four years, he said in an exclusive interview with TechCrunch published December 29, 2026. The forecast would put a business still preparing…",
+  "enlace": "https://www.unite.ai/xpeng-ceo-sees-humanoid-robot-profits-passing-autos-within-four-years/",
+  "fecha": "2026-12-30T02:01:02+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "23626a7a6dbd07",
+  "fuente_id": "wsj",
+  "titular": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews",
+  "fecha": "2026-12-30T02:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5fb2ca2a969bd9",
+  "fuente_id": "wsj",
+  "titular": "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
+  "fecha": "2026-12-30T02:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "0dc560f56af1e9",
+  "fuente_id": "wsj",
+  "titular": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main",
+  "fecha": "2026-12-30T02:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "e7322474d8e4fa",
+  "fuente_id": "wsj",
+  "titular": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-30T02:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4473ffc75879db",
+  "fuente_id": "unite-ai",
+  "titular": "1X Begins NEO Home Robot Deliveries to Friends and Family",
+  "bajada": "1X has started shipping its NEO home humanoid to a limited first group: pre-order holders who are friends or family of its team. A December 29, 2026 company update said the initial deliveries began earlier in December, with developers next in line and no timetable yet for…",
+  "enlace": "https://www.unite.ai/1x-begins-neo-home-robot-deliveries-to-friends-and-family/",
+  "fecha": "2026-12-30T01:51:04+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "99a286e7c54b4a",
+  "fuente_id": "el-heraldo",
+  "titular": "Trump anuncia que Marco Rubio mantiene conversaciones con Cuba: “Ha sido enviado para transmitir nuestras condiciones”",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/30/trump-anuncia-que-marco-rubio-mantiene-conversaciones-con-cuba-ha-sido-enviado-para-transmitir-nuestras-condiciones/",
+  "fecha": "2026-12-30T01:37:48+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5ec3bfbef82bb4",
+  "fuente_id": "el-heraldo",
+  "titular": "Juan Pablo ‘Tatay’ Torres fue oficializado por Junior para la temporada 2027",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/deportes/rincon-juniorista/2026/12/30/juan-pablo-tatay-torres-fue-oficializado-por-junior-para-la-temporada-2027/",
+  "fecha": "2026-12-30T01:25:17+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c5740476c33152",
+  "fuente_id": "el-heraldo",
+  "titular": "Petro admite vínculo con Deicy Jiménez ante el New YorK Times, pero rechaza los ‘sexocontratos’",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/30/petro-admite-vinculo-con-deicy-jimenez-ante-el-new-york-times-pero-rechaza-los-sexocontratos/",
+  "fecha": "2026-12-30T01:01:48+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "7755a2a46a7f75",
+  "fuente_id": "channellife",
+  "titular": "Endava deepens Geely tie-up for overseas sales push",
+  "bajada": "The carmaker's overseas push will depend on streamlined systems as it targets two million international vehicle sales by 2028.",
+  "enlace": "https://channellife.com.au/story/endava-deepens-geely-tie-up-for-overseas-sales-push",
+  "fecha": "2026-12-30T00:53:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "82d70f8c38f86e",
+  "fuente_id": "la-republica",
+  "titular": "El jefe de IA de Meta afirmó que la tecnología terminará desplazando a los humanos",
+  "bajada": "Alexandr Wang afirmó que la inteligencia artificial superará a las personas en la creación de empresas y transformará la economía. Sus declaraciones fueron reveladas por The New York Times",
+  "enlace": "https://www.larepublica.co/globoeconomia/el-jefe-de-inteligencia-artificial-de-meta-afirmo-que-la-tecnologia-terminara-desplazando-a-los-humanos-4556358",
+  "fecha": "2026-12-30T00:52:55+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4d63694a707229",
+  "fuente_id": "macrumors",
+  "titular": "Hacker Stole Google Gemini AI Code",
+  "bajada": "Google today said that it \"experienced a cyber intrusion\" on December 24 and 25. An attacker exploited a vulnerability \"involving an employee credential\" to access a cloud testing environment for Gemini models. Code from Gemini 4 Hydrogen and Gemini 4 Carbon was stolen before…",
+  "enlace": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+  "fecha": "2026-12-30T00:48:39+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "9d6e639f75e572",
+  "fuente_id": "el-heraldo",
+  "titular": "Desaparece Diógenes Vinicius Da Silva, portero del Santos de Brasil, tras choque de lanchas en Búzios",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/deportes/2026/12/30/buscan-a-diogenes-vinicius-da-silva-portero-del-santos-de-brasil-tras-choque-de-lanchas-en-buzios/",
+  "fecha": "2026-12-30T00:44:47+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "df133df4eca581",
+  "fuente_id": "la-republica",
+  "titular": "México consideraría ofrecer refugio a funcionarios cubanos tras ataque estadounidense",
+  "bajada": "El país consideraría acoger a funcionarios cubanos que buscaran refugio como parte de los esfuerzos por alcanzar una solución pacífica.",
+  "enlace": "https://www.larepublica.co/globoeconomia/mexico-consideraria-ofrecer-refugio-a-funcionarios-cubanos-tras-ataque-estadounidense-4556338",
+  "fecha": "2026-12-30T00:27:53+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d30aec5fd5f388",
+  "fuente_id": "la-republica",
+  "titular": "EE.UU. enfrenta rechazo en la ONU por Cuba y solo Colombia lo respalda sin reservas",
+  "bajada": "Las amplias críticas que enfrentó EE.UU. en la reunión pusieron de relieve cómo las repercusiones geopolíticas del ataque se extienden mucho más allá del hemisferio occidental",
+  "enlace": "https://www.larepublica.co/globoeconomia/ee-uu-enfrenta-amplio-rechazo-en-la-onu-por-cuba-y-solo-colombia-lo-respalda-sin-reservas-4556322",
+  "fecha": "2026-12-30T00:17:39+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4279d9b497cff7",
+  "fuente_id": "el-heraldo",
+  "titular": "Maybeline Rojas sale de la Vicepresidencia del FOMAG en medio de polémica por pagos de $27.000 millones a empresa que dirigió",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/30/maybeline-rojas-sale-de-la-vicepresidencia-del-fomag-en-medio-de-polemica-por-pagos-de-27000-millones-a-empresa-que-dirigio/",
+  "fecha": "2026-12-30T00:15:59+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "29a979750a1a0d",
+  "fuente_id": "la-republica",
+  "titular": "Cruz Roja Colombiana atendió a casi 200.000 personas en Colombia y Venezuela en 2026",
+  "bajada": "La organización también informó que suscribió compromisos de inversión por cerca de $17.500 millones para cinco departamentos: Chocó, Risaralda, Caldas, Quindío y Valle del Cauca",
+  "enlace": "https://www.larepublica.co/empresas/la-cruz-roja-colombiana-atendio-a-casi-200-000-personas-durante-las-emergencias-de-2026-en-colombia-y-venezuela-4556293",
+  "fecha": "2026-12-30T00:12:37+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "56b0e5a1a2fc28",
+  "fuente_id": "abc-economia",
+  "titular": "El coste de financiar 1.000 euros con una 'revolving' alcanza los 583,51 euros, el nivel más alto desde 2019",
+  "bajada": "Estos días en los que millones de españoles disfrutan de las fiestas navideñas suponen también uno de los picos de consumo más altos del año. En pocos días se concentran muchas compras y pagos, sobre todo destinados a comidas familiares y regalos a familiares y amigos. Pero esos…",
+  "enlace": "https://www.abc.es/economia/cuentas-corrientes/coste-financiar-1000-euros-revolving-alcanza-58351-20261230010955-nt.html",
+  "fecha": "2026-12-30T00:10:48+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "ed198a810e11fb",
+  "fuente_id": "abc-economia",
+  "titular": "Un abogado alerta sobre la subida del 3,5% en las pensiones de 2027 desde el 1 de enero: «No se les aplica»",
+  "bajada": "Con el año a punto de terminar, muchos trabajadores echan cuentas antes de dar el paso definitivo hacia la jubilación . El reciente anuncio de la Seguridad Social, que confirma un incremento del 3,5% para más de 10,6 millones de prestaciones contributivas el próximo ejercicio…",
+  "enlace": "https://www.abc.es/economia/cuentas-corrientes/abogado-alerta-sobre-subida-pensiones-2027-enero-20261230010113-nt.html",
+  "fecha": "2026-12-30T00:02:35+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "674dbfc108e955",
+  "fuente_id": "techcrunch",
+  "titular": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "bajada": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "enlace": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "fecha": "2026-12-30T00:02:26+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "3b90bfb670085b",
+  "fuente_id": "abc-economia",
+  "titular": "El error que te hace perder días de descanso: por qué tus vacaciones nunca deben empezar un viernes",
+  "bajada": "Los trabajadores en España dejan sin gastar una media de 3,3 días de descanso al año, según los últimos informes laborales del sector. A ese tiempo que se regala por pura inercia o carga de trabajo se suma otro despiste habitual al cuadrar los turnos en la oficina: marcar en…",
+  "enlace": "https://www.abc.es/economia/cuentas-corrientes/error-perder-dias-descanso-tus-vacaciones-nunca-20261230010055-nt.html",
+  "fecha": "2026-12-30T00:01:43+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "2bf712957233b4",
+  "fuente_id": "wsj",
+  "titular": "Is a $100,000-a-Year College Degree Worth It? How One Family Made the Decision",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/personal-finance/is-a-100-000-a-year-college-degree-worth-it-how-one-family-made-the-decision-96efc342?mod=rss_markets_main",
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5bc17b92085885",
+  "fuente_id": "el-heraldo",
+  "titular": "Caso Yahir Acuña: implementos adquiridos para los bomberos voluntarios de Sincelejo no eran los idóneos y tenían sobrecostos",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/caso-yahir-acuna-implementos-adquiridos-para-los-bomberos-voluntarios-de-sincelejo-no-eran-los-idoneos-y-tenian-sobrecostos/",
+  "fecha": "2026-12-29T23:58:54+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c325d6ddba0e0b",
+  "fuente_id": "el-heraldo",
+  "titular": "Alcaldía de Cartagena, a través del DATT, mantiene operativos de control en el carril exclusivo de Transcaribe",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/alcaldia-de-cartagena-a-traves-del-datt-mantiene-operativos-de-control-en-el-carril-exclusivo-de-transcaribe/",
+  "fecha": "2026-12-29T23:54:54+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d6dabcf57cb065",
+  "fuente_id": "abc-economia",
+  "titular": "David Jiménez, abogado experto en herencias: «Debería haber un impuesto único de Sucesiones porque es injusto que vivir en una zona implique pagar más. Es una decisión política»",
+  "bajada": "Desde hace un tiempo, las herencias se han convertido en un tema tabú en España. Más allá de la pérdida personal y del duelo que esta pueda llegar a suponer, recibir una herencia significaba que un dinero o una propiedad caían prácticamente del cielo. Y, por lo tanto, al menos…",
+  "enlace": "https://www.abc.es/economia/david-jimenez-abogado-experto-herencias-deberia-haber-20261229004857-nt.html",
+  "fecha": "2026-12-29T23:52:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4de507672a475b",
+  "fuente_id": "la-republica",
+  "titular": "Amenaza de bomba evacúa un avión de Frontier Airlines en aeropuerto de Nueva York",
+  "bajada": "Los pasajeros del vuelo 2652 fueron trasladados a la terminal mientras las autoridades inspeccionaban la aeronave en LaGuardia",
+  "enlace": "https://www.larepublica.co/globoeconomia/amenaza-de-bomba-provoca-evacuacion-de-un-avion-de-frontier-airlines-en-un-aeropuerto-de-nueva-york-4556294",
+  "fecha": "2026-12-29T23:40:47+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "cb3af5f838c432",
+  "fuente_id": "bloomberg-professional",
+  "titular": "Five charts for the month ahead: AI stocks in 2027, global earnings outlook and more",
+  "bajada": "",
+  "enlace": "https://www.bloomberg.com/professional/insights/markets/five-charts-for-the-month-ahead-bitcoin-us-dollar-stock-market-concentration-and-more-2/",
+  "fecha": "2026-12-29T23:35:11+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "9774abd11dcc23",
+  "fuente_id": "la-republica",
+  "titular": "La Ley de Rescate Económico cambió condiciones sobre el funcionamiento de los CDT",
+  "bajada": "CDT no cobrados durante más de tres años desde su exigibilidad deberán transferirse al Fondo para la Modernización, Descongestión y Bienestar de la Administración de Justicia",
+  "enlace": "https://www.larepublica.co/finanzas/la-ley-de-rescate-economico-cambio-condiciones-sobre-el-funcionamiento-de-los-cdt-4556250",
+  "fecha": "2026-12-29T23:35:04+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5b239e6ba94667",
+  "fuente_id": "el-heraldo",
+  "titular": "ADLE propone a Marco Rubio unir esfuerzos para capturar a cabecillas del Eln que están en Cuba",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/adle-propone-a-marco-rubio-unir-esfuerzos-para-capturar-a-cabecillas-del-eln-que-estan-en-cuba/",
+  "fecha": "2026-12-29T23:34:29+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "cb11df4d0a3b61",
+  "fuente_id": "bbva",
+  "titular": "¿Qué hago después de una ruptura?",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPblZ1Ukw4N0xaZWlCQzFUQzZ2YnllVzQyZ0drN1ZQY3BnZ3VGYTVEQVZ1SFR6eUhmZENtSWJ3ZWFqdHAzeUYxN2xyQUZXYlliQ2FnQnVUMXVtYWhXWlB0ZG91S0NDSUlkTmRMOW1hbE42QVZFSkFXN25QaXlwZGV3NUxHRnVGOWdjNXUyWDFnUHlLV0R6SDg5MHpoc3dPY3AyYzhaTDdNSWQ5YzByMDhzVA?oc=5",
+  "fecha": "2026-12-29T23:27:20+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "7a08972e8bc215",
+  "fuente_id": "the-register",
+  "titular": "Google cries thief as attacker steals code from two AI models",
+  "bajada": "The FBI is reportedly on the case",
+  "enlace": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+  "fecha": "2026-12-29T23:24:30+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "9344b62c8f337d",
+  "fuente_id": "techcrunch",
+  "titular": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "bajada": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+  "enlace": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "fecha": "2026-12-29T23:23:56+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "267e6ad57809a4",
+  "fuente_id": "el-heraldo",
+  "titular": "180 policías llegan a Barranquilla para reforzar la lucha contra el crimen",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/judicial/2026/12/29/180-policias-llegan-a-barranquilla-para-reforzar-la-lucha-contra-el-crimen/",
+  "fecha": "2026-12-29T23:17:20+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "67f8a89c581ce6",
+  "fuente_id": "la-republica",
+  "titular": "Terpel compra el Parque Solar Gualanday y sumó su tercera planta fotovoltaica",
+  "bajada": "Con el activo que tenía Sungrow Renewables, la compañía llegará a una capacidad de 78 megavatios pico en energías renovables",
+  "enlace": "https://www.larepublica.co/empresas/terpel-cerro-la-compra-de-parque-solar-gualanday-y-sumo-su-tercera-planta-fotovoltaica-4556229",
+  "fecha": "2026-12-29T23:04:22+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c17d574e48f277",
+  "fuente_id": "el-heraldo",
+  "titular": "Atlántico invirtió $30.105 millones en infraestructura cultural durante 2026",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/atlantico/2026/12/29/atlantico-invirtio-30105-millones-en-infraestructura-cultural-durante-2026/",
+  "fecha": "2026-12-29T23:01:26+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d3f70aa3a35f9c",
+  "fuente_id": "el-heraldo",
+  "titular": "Alcaldía de Montería restringe circulación de motocicletas durante cuatro noches para proteger la vida y prevenir siniestros viales",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/alcaldia-de-monteria-restringe-circulacion-de-motocicletas-durante-cuatro-noches-para-proteger-la-vida-y-prevenir-siniestros-viales/",
+  "fecha": "2026-12-29T22:56:17+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4d053859e1ae2e",
+  "fuente_id": "oms",
+  "titular": "Untitled",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNODdISUNCWHNsWGF5QklmaEpUSV9kd3ZKQXhEWjg3TnkxRmNxblV5ZnB2RFpiRDdsQkU0OWFGdUNidWxjZmN6akprdmV4SEl5SzEtTlZPUDVHcmdJcGk5VXZmeTNpRnFzOEUtSkptUzlPODFxbWxNV1JSaFEzWjJSN3dqQQ?oc=5",
+  "fecha": "2026-12-29T22:53:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "8ec3f2937b6d50",
+  "fuente_id": "el-heraldo",
+  "titular": "Rechazan violencia contra las mujeres por rentas ilegales",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/judicial/2026/12/29/rechazan-violencia-contra-las-mujeres-por-rentas-ilegales/",
+  "fecha": "2026-12-29T22:53:04+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5a1f67ece2b6ba",
+  "fuente_id": "wsj",
+  "titular": "Opinion | What Will 2027 Bring? Students Make Their Predictions",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/what-will-2027-bring-students-make-their-predictions-0d952b81?mod=rss_worldnews",
+  "fecha": "2026-12-29T22:53:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "8ad66900c0abc6",
+  "fuente_id": "bbva",
+  "titular": "Kepler y el secreto del universo",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYkZlVmotbWRoQnZUQUF6cm1rOEg1YjVCcmJ2Z0MzLVZObS1jSk5idHV0SFdyQjJ4LWROY1p3OTV0aHA5RXdHRzlidUFLbVlYZW40dmR3WXk5NXBxYzdtWkhRcG8yTTZZUmdkbkptU0MtZjZSOUZEYm1QM2tZYUg0QUNJN3hoeEtHcmdWbVRXZk5pcmowR3llb3ZGUUsxdFVaLXZCU1FfYmRZbUJo?oc=5",
+  "fecha": "2026-12-29T22:52:42+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "9e3a28e863d401",
+  "fuente_id": "unite-ai",
+  "titular": "Telegram Relicenses TinyASR and Its Models Under Apache 2.0",
+  "bajada": "Telegram’s TinyASR project has replaced GPL-3.0-or-later with Apache 2.0 for its on-device speech-recognition library and model files, giving developers broader rights to redistribute and adapt the stack. The change was committed on December 29, 2026, and also removed…",
+  "enlace": "https://www.unite.ai/telegram-relicenses-tinyasr-and-its-models-under-apache-2-0/",
+  "fecha": "2026-12-29T22:52:03+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "f98851364a16b1",
+  "fuente_id": "wsj",
+  "titular": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_worldnews",
+  "fecha": "2026-12-29T22:49:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4d6b1e9c6293c7",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Cuba and the ‘International Law’ Fantasy",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/cuba-international-law-united-nations-u-s-donald-trump-36e5869c?mod=rss_worldnews",
+  "fecha": "2026-12-29T22:48:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "7ffa964dcea88c",
+  "fuente_id": "el-universal",
+  "titular": "Caso Miguel Uribe: Iván Márquez y Zarco Aldinever serán imputados por el crimen",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/colombia/2026/12/29/caso-miguel-uribe-ivan-marquez-y-zarco-aldinever-seran-imputados-por-el-crimen/",
+  "fecha": "2026-12-29T22:44:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDZKVlVUYkRKN0YwSnhtdDNUMXRteEFmTEFpbWFrUXl2b3dVQlZwRWVuczNadmgyc2ViVGFxV3hkUEtndVlpV2J3MlpEOThhNy1nZHA3ejZIOERjVVBocFJhYVY3dTdkSzhib0FRWmZUampuSU1DUG96d21JTEU5UktTUHEwbnZnNHhYS0diWExEdmVuQ2xJaXpXd0Zic0d6X0xnM09feWZ1aFdycGxkYmh4bl9CVHowUWV3YW9qOGlBNzhwZnVEYVVB?oc=5"
+ },
+ {
+  "id": "53e0f9c8623965",
+  "fuente_id": "el-heraldo",
+  "titular": "Dapre contrató con Indumil sistema antidrones por $33.471 millones para proteger a De la Espriella y su familia",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/dapre-contrato-con-indumil-sistema-antidrones-por-33471-millones-para-proteger-a-de-la-espriella-y-su-familia/",
+  "fecha": "2026-12-29T22:43:55+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c38e86cd42d4f4",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Look Who’s Behind Trump on Cuba",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/eastern-europe-america-cuba-policy-43c4e255?mod=rss_worldnews",
+  "fecha": "2026-12-29T22:39:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "ff2a705be3b562",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fb2theFpCblQ2c0p4TWpCRERHVWlNWjFNUDV4NjlWUzVhdUMySW9NdjB3SWpFZDZvT25mNFc1a0JjMmhYMjlCdTdYMTJ5Z2xjX3pWdko5SVM1SjJES2ZnYmQwUWZsUnVFdW5XSVVvbw?oc=5",
+  "fecha": "2026-12-29T22:36:57+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "81b3e2e47464e8",
+  "fuente_id": "el-heraldo",
+  "titular": "New Stratus Energy cierra acuerdo para explotar dos yacimientos de petróleo en Venezuela por 20 años",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/29/new-stratus-energy-cierra-acuerdo-para-explotar-dos-yacimientos-en-venezuela-por-20-anos/",
+  "fecha": "2026-12-29T22:35:49+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "cf982a35f097fd",
+  "fuente_id": "el-heraldo",
+  "titular": "La Asamblea Departamental condecoró a miembros de la Policía de Córdoba y de la Metropolitana de Montería",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/la-asamblea-departamental-condecoro-a-miembros-de-la-policia-de-cordoba-y-de-la-metropolitana-de-monteria/",
+  "fecha": "2026-12-29T22:35:11+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5bb498c09f8a61",
+  "fuente_id": "cnbc",
+  "titular": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+  "bajada": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+  "enlace": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+  "fecha": "2026-12-29T22:24:58+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "a3d3335d8db4b0",
+  "fuente_id": "el-universal",
+  "titular": "Ejército Nacional destruyó 27 dispositivos explosivos en Norte de Santander y Guaviare",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/colombia/2026/12/29/ejercito-nacional-destruyo-27-explosivos-en-norte-de-santander-y-guaviare/",
+  "fecha": "2026-12-29T22:24:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWTEzdWlCYUEzeXc0U2F3aThSYzNBdkhDSHZBckVFNGtLbWlyNXFzVlVOa2kxendQX1FRSHhYNGJuMF9tS3NoWTEyNjVHaG9VUmVUWVJNMVJjZTREMEE3RVlaYUdCTGRqcHVNSTl1NlZlVWo3RUt3NW5icFNudzlaYnRpc0hKbjBlMnJ1Ym9OQTEzMWJ2akF4ZEZhWjNmaWY3aEhpQmNqSTNvZV9ocXV5cVJVdkNFZG9RRU9EWFdoR1p5Uk0?oc=5"
+ },
+ {
+  "id": "74db1158bebdf9",
+  "fuente_id": "el-heraldo",
+  "titular": "UNP exige “celeridad para investigar y lograr el esclarecimiento” del atentado contra el periodista en Arauca",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/unp-exige-celeridad-para-investigar-y-lograr-el-esclarecimiento-del-atentado-contra-el-periodista-en-arauca/",
+  "fecha": "2026-12-29T22:22:28+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "fa73e3529f0841",
+  "fuente_id": "el-universal",
+  "titular": "David González no seguiría como técnico de América de Cali, esto es lo que se sabe",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/12/29/david-gonzalez-no-seguiria-como-tecnico-de-america-de-cali-esto-se-sabe/",
+  "fecha": "2026-12-29T22:22:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSzhUY0tFX013bFhKSzdIa2NLTTFEZWN5d0tmMzRPX2dDOWM0NzVzbmUxM3I5Tmp2dEVpQllqUHJSSUVjR0RJMGgyUlF0M2FsM3RrU1F4Mm9GY0ZwTnhlQ19iWFZvT3hWc1RqMGc0LUJVRlR4Nmw0SGg1Q0J6UTZnYmotMlJYOTF6R09zTzduVUQxeGN3ZTZmR3c0M0JKN0F3RzJxd1gyVjBPMldKeXdhU2pLUHJpc3VFREFZUnJDSWI?oc=5"
+ },
+ {
+  "id": "346bbb6947ed9d",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Break Up the Car-Dealer Cartel",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/break-up-the-car-dealer-cartel-ec07ca66?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-29T22:19:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5d292f53058ab8",
+  "fuente_id": "wsj",
+  "titular": "Opinion | Sen. Tim Kaine: The New Congress Will Check Trump’s Warmongering",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/sen-tim-kaine-the-new-congress-will-check-trumps-warmongering-d30af11e?mod=rss_worldnews",
+  "fecha": "2026-12-29T22:13:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "07176480a6058c",
+  "fuente_id": "la-republica",
+  "titular": "Las compras con tarjetas de crédito inician 2027 con una tasa de usura de 28,40%",
+  "bajada": "El año inicia con una caída de 87 puntos básicos frente a diciembre de 2026, cuando el límite de interés para estos créditos fue de 29,27%",
+  "enlace": "https://www.larepublica.co/finanzas/las-compras-con-tarjetas-de-credito-inician-2027-con-una-tasa-de-usura-de-28-40-en-enero-4556207",
+  "fecha": "2026-12-29T22:11:22+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "a3eb9cb6dd7ef8",
+  "fuente_id": "el-heraldo",
+  "titular": "Seis cabecillas de la Segunda Marquetalia serán procesados como personas ausentes por el magnicidio de Miguel Uribe Turbay",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/seis-cabecillas-de-la-segunda-marquetalia-seran-procesados-como-personas-ausentes-por-el-magnicidio-de-miguel-uribe-turbay/",
+  "fecha": "2026-12-29T22:11:20+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "14c019a1b476e3",
+  "fuente_id": "el-universal",
+  "titular": "Canadá modifica rutas aéreas al Caribe tras ataques contra Cuba",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/mundo/2026/12/29/canada-modifica-rutas-aereas-al-caribe-tras-ataques-contra-cuba/",
+  "fecha": "2026-12-29T22:07:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2dkTUNDaUdwdVg1T0gweEpLQUZ0aDZIVEc4VlJlTEhwT0JjWFdESXQxa2dOcE90eE9hUHpDa042b1JtSm1VQmNSdVdoeHhYakRjaUlrSlpneWhZRWtYakkzY1E3TzBpZ2NpUnBkdlBrTGVURGlxV3hFOW5GZ242dzJKZ0psRTBiZFlxS1FJQW90aXNjWGpsbFlfS2pyQnlONGpwdlZDNmZUYkJrdGxEUEVn?oc=5"
+ },
+ {
+  "id": "f45fdf04e2c2a8",
+  "fuente_id": "el-heraldo",
+  "titular": "A la cárcel alias Winnie Pooh, presunto jefe del frente ‘Iván Merchán’ de las disidencias de las Farc",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/a-la-carcel-alias-winnie-pooh-presunto-jefe-del-frente-ivan-merchan-de-las-disidencias-de-las-farc/",
+  "fecha": "2026-12-29T22:06:29+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "34fb551e4c15cf",
+  "fuente_id": "el-universal",
+  "titular": "Colombiana murió tras ser estrangulada presuntamente por su pareja en un hotel de Madrid",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/sucesos/2026/12/29/colombiana-falllecio-tras-ser-estrangulada-presuntamente-por-su-pareja-en-un-hotel-de-madrid/",
+  "fecha": "2026-12-29T22:06:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQanh0ckI4MHdVVDJoX1lTTmdvS0NmRVNtSEFIS1NfRjdNdVhNT2t2OGs1Wkc1a2ltX0paNHIxeHlkQTNsTGFiN3FKTWh4ZFM5NDdnbVNQQklERmdmcmw5akVjZVZNMkMwRlRfaUpILVZuSGw4ODNPNzVwQVRKTnFHVkxvdTJleFhVTWNCNHQxdGtrSWlWUThIeGp2MWZYdEFlNFh1NkRYXzhkR2FZMUJoU1M2RTNxYXJHeFNncTdhX0FMNFVyY18zVFVka1daYXowTGpDMHgxSzVzcW8?oc=5"
+ },
+ {
+  "id": "798300600ff5ca",
+  "fuente_id": "automation-com",
+  "titular": "Evaluate Risk and Adoption: Process Manufacturing Agentic AI Governance",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcjBwOGwyQmpVeXhpeE84ejVKQktHMXV4ZXdoSVRVR1J6aHY3eTNETVpGUGV0VHEyT1M3TTdTSmxXUmtaejE0QXlYRmYzZ292UVdWUU1WY1pidnJMeWNndTlHcDBpaDg1X2FIbXlxUWptOHdfMi15eVY1bzFVQmdidWpXakpkc2dwSm5IN2NKejMwRWVQZ3hmODQyQ0Z5cjloUmZJb0ZDamJjc3c?oc=5",
+  "fecha": "2026-12-29T22:02:45+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "8408663239aa7a",
+  "fuente_id": "wsj",
+  "titular": "Energy & Utilities Roundup: Market Talk",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews",
+  "fecha": "2026-12-29T22:01:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5df7f6d6755338",
+  "fuente_id": "el-universal",
+  "titular": "Cuba lanza duro mensaje a Colombia tras respaldar ataque de EE. UU. a la isla",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/colombia/2026/12/29/cuba-lanza-duro-mensaje-a-colombia-tras-respaldar-ataque-de-ee-uu-a-la-isla/",
+  "fecha": "2026-12-29T22:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUVRQOW1Mc3pvMGZXZklXZWxlMjl6OElaS0RJd1czT19uNEVKU3FBQlgtZERuMEQ5STdjdWI2RFpQZHM2NVZwcElGU19iT0M1S1ZhNW1BanlYMXRUblI1VndzUWdlcWt5Zm5yLUlXUTdnZ0htblpKdHR1ZjZTUXVFYVppdXgtLTJPWnlGZllvOF9iTEtaaXBKX1djalUzcjRTR1I3bVVWNlZOQ3hZMktiU0pmSmRIVDEtSncwRUdkbDlpT2g3bUE?oc=5"
+ },
+ {
+  "id": "ad5ec87ed57364",
+  "fuente_id": "business-wire",
+  "titular": "NYSE to Commence Delisting Proceedings Against Local Bounti Corporation (LOCL)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSkxCN3FwR3RPN184S0oxVE9uN1diR2FXRmZFZEtBTEcyNE9pQ3R0RHFUenZ2T2VHdzZZa3M1TEFKQldJb0dJVHBhX3EtRHJVSnUtdng1VVZnYS01RTFaWTBSNnZRUHhwVEt0aDJvVkRHLWN0bXVVOS1heUhMcjhEZGV6cG1MbWliMGtJWEZDcEtUM3dxWmE2VF92bmV4NzBFMnZzVXJ5cGRaaWFoZVJvZERaTWVCaTdLVXV4dTZXUDZ2bFBpT2g1UmVMal9XUQ?oc=5",
+  "fecha": "2026-12-29T21:57:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4bd62dbe093472",
+  "fuente_id": "automation-com",
+  "titular": "TACH Systems Acquisitions Strengthen Its Manufacturing and Technological Footprint in Europe",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM3ZIMElqajM3NHowRnl4c2lkVEl4OXMzQmpBczNaZ3VtSS1PTGI5c3lnQVNXS25tOEJIVTVqVkpha05JZEpiV0w3dDRUTEhtaW1yR2pMdXI1QnV0ZVBoVUZZRjZDUS1EN3MzQW5pN2xLd0t4VXhZRVF5a1Ryc0NZUF9HVy1BbjRvaWdyT1h3SnZuMmh3dTI1Y01RX1RfV25FdEVUOTdEYU9aY1hTU3BGMjRpZzN1THVLeEpxOGJ0OE1Sdw?oc=5",
+  "fecha": "2026-12-29T21:51:03+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "040842d58d106f",
+  "fuente_id": "automation-com",
+  "titular": "Before Go-Live: Balancing Cloud Cost, Latency, and Reliability",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVEIxWnMxd0pUV3ZHdjc4YVBSbk9tZFNGczQ2THN3UDVmRFZfYXFHMzdnNE1hNXZ3X2lqR2dubnhCZ3hEMFF3Smk4d3V6NVlWVk1NbEVKZUZNOWJHb1RrTzhyZ0FwMlgtaXR2bGgzaldnUkZqdE9LaDlxZUJDdHhGXzNHOVktcG8?oc=5",
+  "fecha": "2026-12-29T21:51:03+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "fa6258e12fd721",
+  "fuente_id": "bbc-mundo",
+  "titular": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
+  "bajada": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban su seguridad nacional.",
+  "enlace": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-12-29T21:48:51+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d77eccaf118899",
+  "fuente_id": "el-universal",
+  "titular": "Video: Yesus Cabrera aclara el tema con Real Cartagena, esto fue lo que dijo",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/12/29/video-yesus-cabrera-aclara-el-tema-con-real-cartagena-esto-fue-lo-que-dijo/",
+  "fecha": "2026-12-29T21:48:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd3YxNUlRS1lJdFQtRU44d0tBaWtzVEV4SG0xSmI5dzhzWGFRTzI4bTlCTmhBWDlwazhvRTM0bjVnb1NFc3JyRWtLY0lXVUNQX1NEUGNBRW9OeVhJOWRXekozdjZzT01lbThmYVd6NkxlUGs4Y3N3ODk1d1BoZGhKS2hyMXl5RW9yRDBfb0U2WGVRdDlCdDRzNnBHa0EyWlVORHlCZTMzSXJBUElRLWw1czZjUzRvTm1VLWN3aGxENlBIOF9O?oc=5"
+ },
+ {
+  "id": "5e102e6542a1ff",
+  "fuente_id": "bbc-mundo",
+  "titular": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
+  "bajada": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd.",
+  "enlace": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
+  "fecha": "2026-12-29T21:44:30+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "2d6599caae7f3a",
+  "fuente_id": "wsj",
+  "titular": "Opinion | The Apprentice Plays Havana",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/opinion/the-apprentice-plays-havana-9409b061?mod=rss_worldnews",
+  "fecha": "2026-12-29T21:41:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "83532063556aa2",
+  "fuente_id": "la-republica",
+  "titular": "SIC puso la lupa sobre Booking por irregularidades en 12.559 anuncios de alojamientos",
+  "bajada": "La plataforma tendrá hasta el 31 de marzo de 2027 para retirar los hospedajes que no cuenten con un Registro Nacional de Turismo activo",
+  "enlace": "https://www.larepublica.co/empresas/sic-puso-la-lupa-sobre-booking-por-irregularidades-en-12-559-anuncios-de-alojamientos-4556206",
+  "fecha": "2026-12-29T21:39:50+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "75b7961f902d75",
+  "fuente_id": "el-heraldo",
+  "titular": "Dos astronautas terminan una caminata espacial después de más de seis horas de reparaciones a la EEI",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/29/dos-astronautas-terminan-una-caminata-espacial-despues-de-mas-de-seis-horas-de-reparaciones-a-la-eei/",
+  "fecha": "2026-12-29T21:38:41+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c0704552b50b37",
+  "fuente_id": "portafolio",
+  "titular": "Booking.com deberá revisar más de 12.500 anuncios de alojamientos turísticos en Colombia por orden de la SIC",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/negocios/empresas/booking-com-debera-revisar-mas-de-12-500-anuncios-de-alojamientos-turisticos-en-colombia-por-orden-de-la-sic-509244",
+  "fecha": "2026-12-29T21:38:32+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "36ce6854eb43ee",
+  "fuente_id": "yahoo-finance",
+  "titular": "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0lmWkxrYkxtRDhNWUh3OG85cmUxaUJ4cmZPaFV5ell1MG1SNm9xWFBKQ0hVM2R1eHc5dHFTUlJiUktHakZSajNxYjR4cEJIYzBXZkw1eFo2cDhMWVh4bWl6Z294ZHdKSW1NS0ItN002MXRiR21jR2IwX29aYzEtbVctNk55aThSM1dkRHBDSGlFYmZvcFQ4QVppRFBIUFYzbUxId0Vibk5aaEQ3Y3dB?oc=5",
+  "fecha": "2026-12-29T21:37:55+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "ec41a2906ff57e",
+  "fuente_id": "el-universal",
+  "titular": "Google reveló que hackearon su modelo más avanzado de Gemini, ¿qué le robaron?",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/mundo/2026/12/29/google-revelo-que-hackearon-su-modelo-mas-avanzado-de-gemini-que-le-robaron/",
+  "fecha": "2026-12-29T21:36:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRHJkM004TnZEVkZ6Q2U4SGV5Y2VOM3lvUWdvNnpvd0xOcktid25mbHl0d01xanVnM2dMcVMwVGhrM0RKOENmVmM3TlBmOWRmRjVMOFlHY1VydktuWGllNjBaeG1vRWJCc3JMWHpIYzk0bjdVOUVHYkFldE5NS2FTWmp4c2p3Rl9pTVVKbGsyVGhONlNObjZkMlUwLVgwYVp6d3JuWklTQlMzZFN1aThoaWI3Mk9PbFRGWTcyWGdqd0JSZw?oc=5"
+ },
+ {
+  "id": "cc09b33ac5a35b",
+  "fuente_id": "wsj",
+  "titular": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
+  "fecha": "2026-12-29T21:35:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "8d0a76c26d41da",
+  "fuente_id": "el-heraldo",
+  "titular": "Los manatíes convierten el invierno en un espectáculo natural en Tampa Bay, Florida",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/turismo/2026/12/29/los-manaties-convierten-el-invierno-en-un-espectaculo-natural-en-tampa-bay-florida/",
+  "fecha": "2026-12-29T21:32:09+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "062fc851942a50",
+  "fuente_id": "cnbc",
+  "titular": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+  "bajada": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+  "enlace": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+  "fecha": "2026-12-29T21:31:47+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "7d785fd145f0ac",
+  "fuente_id": "portafolio",
+  "titular": "10 empresas concentran el 40 % de las exportaciones de Colombia: estas registraron los mayores saltos",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/negocios/comercio/10-empresas-concentran-el-40-de-las-exportaciones-de-colombia-estas-registraron-los-mayores-saltos-509228",
+  "fecha": "2026-12-29T21:20:07+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "61c0b4ed23b8cd",
+  "fuente_id": "portafolio",
+  "titular": "En su nueva etapa empresarial, Frontera Energy buscará entrar en la subasta de energía del 2027",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/energia/en-su-nueva-etapa-empresarial-frontera-energy-buscara-entrar-en-la-subasta-de-energia-del-509241",
+  "fecha": "2026-12-29T21:15:49+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "a0894209a579cb",
+  "fuente_id": "business-wire",
+  "titular": "Pelagos Insurance Capital Sponsors New Herbie Re Ltd. Catastrophe Bond",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaE05bXFWNVhJY1RzNndNYTRSMk1uOWt5UEJKci1VZlgybkhPY1NjUk9XMW9BbEdndmhiYWRtMG16RUdTOUl2dHc4bTZRZU1VYzdDVTNjdVdpUjVYUW9qQ0Rpb2tVT005azh1Z2dCVjFfWlF3dm5xMzVQTEFseEltbk0zZGdORFdhcFYyZGhxSWV1YU5Ob1Z3WDFFcmoySWUxU3MzcnJMTEpBNXUwZFROdmlScllwOGF1OVZmdlNOdW9tQTZkM1E?oc=5",
+  "fecha": "2026-12-29T21:15:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "3d53a4a17e9769",
+  "fuente_id": "el-heraldo",
+  "titular": "Carnaval de Barranquilla abre convocatoria de disfraces en homenaje a los 100 años del natalicio de Gabriel García Márquez",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/sociedad/2026/12/29/carnaval-de-barranquilla-abre-convocatoria-de-disfraces-en-homenaje-a-los-100-anos-del-natalicio-de-gabriel-garcia-marquez/",
+  "fecha": "2026-12-29T21:10:22+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "9f2a9338b5e3bd",
+  "fuente_id": "el-universal",
+  "titular": "Lo que dijo Jorge Carrascal cuando le preguntaron por Real Cartagena",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/12/29/lo-que-dijo-jorge-carrascal-cuando-le-preguntaron-por-real-cartagena/",
+  "fecha": "2026-12-29T21:06:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0FBdWFwS0NSNHdHeHRoSExOTkIyUUtqQVBEc2w4YmRFeThHRVphRVo2ek45ZFBpNmNqOGNTNXdHX0k0TlBRTUcweFJSU1RhWmx0d0FWNDE3TnBlVU9qUTIwNk84WVdCcFVnNUZlMnJRSnlsSDZvVUtBOHBiYkNLalNyX0FTcnlUR2RuWUs5Rl9JSDJuNklWZlB6NnhyalNFdHhuQUg3czZTMmZ5NEwzUjRtQ0Zod0dvLXI0TQ?oc=5"
+ },
+ {
+  "id": "140484bb476c59",
+  "fuente_id": "portafolio",
+  "titular": "Aunque la UVT aumenta 6,3 %, el límite de ingresos para no declarar renta cae más de 21 % por la Ley de Rescate",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/impuestos/aunque-la-uvt-aumenta-6-3-el-limite-de-ingresos-para-no-declarar-renta-cae-mas-de-21-por-la-ley-de-rescate-509240",
+  "fecha": "2026-12-29T21:05:41+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "fd402d59a78464",
+  "fuente_id": "el-heraldo",
+  "titular": "Los Wizards traspasan a Davis a los Warriors a cambio de Draymond Green",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/deportes/2026/12/29/los-wizards-traspasan-a-davis-a-los-warriors-a-cambio-de-draymond-green/",
+  "fecha": "2026-12-29T21:04:04+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "19969e9203dc2a",
+  "fuente_id": "el-universal",
+  "titular": "Tensión entre Cuba y EE. UU.: así fue el choque en la ONU",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/mundo/2026/12/29/tension-entre-cuba-y-ee-uu-asi-fue-el-choque-en-la-onu/",
+  "fecha": "2026-12-29T21:02:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRHRhY1MtWjFQSThUZUFEVllDYVR1elNIT2tSc2lVUFJzUWRPejg1bTQwUC1CRmh5X3k1NUdFdFROMWw0RThha3BNZ3RKei03Z3FOR3NSS3c5UEVyVDh4VHBTVmpQcVR0NFlsZXlRUzZ2TW5qWWRVZW1wendvT0pmaFo2ZlpscUh6U09VNU42UEhBT0c3TTlvclh4OUh5Z3ZPTDJJaVp3?oc=5"
+ },
+ {
+  "id": "3e4c469a7a660c",
+  "fuente_id": "el-universal",
+  "titular": "“Las víctimas reales son los cubanos”: el mensaje de la hija de Fidel Castro",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/mundo/2026/12/29/las-victimas-reales-son-los-cubanos-el-mensaje-de-la-hija-de-fidel-castro/",
+  "fecha": "2026-12-29T21:01:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNW9JNG81a21OQjJULVhiWW93UzFLRHBWSnJOMldnYXBVNk0xcEdUWWN0M1E5U1dPSWtOYmNCUDhTaWx5YUMtT1E3R3VVc3l6UkRnbFRMQzctNFdxbUE2dVBUalBIY2xIX0Q4UkNvSGRLVTY3aUVrRXJscU1zNU1RSjRwbjNjd1ZiMktKQ2lZd1h2RWhLQUU2UXFPdUllazJkMk5yZHFRcDcwSUNHZ3dZbVR1SUM1UEh6aFFfQmJudw?oc=5"
+ },
+ {
+  "id": "163afb05069230",
+  "fuente_id": "channellife",
+  "titular": "MSPs, Windows 10 and the refresh you carry on your overdraft",
+  "bajada": "Late-paying clients could leave managed service providers funding Windows 10 refreshes for 60 days or more, putting overdraft limits under strain.",
+  "enlace": "https://channellife.com.au/story/msps-windows-10-and-the-refresh-you-carry-on-your-overdraft",
+  "fecha": "2026-12-29T21:00:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c23d3ac1100a22",
+  "fuente_id": "el-heraldo",
+  "titular": "Minagricultura pide a Bedoya apartarse de la SAC si mantiene sus críticas al acuerdo comercial con EE. UU.",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/minagricultura-pide-a-bedoya-apartarse-de-la-sac-si-mantiene-sus-criticas-al-acuerdo-comercial-con-ee-uu/",
+  "fecha": "2026-12-29T20:58:06+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "ac586391badcd0",
+  "fuente_id": "el-universal",
+  "titular": "Unidad de Búsqueda de Desaparecidos reducirá personal por recorte presupuestal",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/colombia/2026/12/29/unidad-de-busqueda-de-desaparecidos-reducira-personal-por-recorte-presupuestal/",
+  "fecha": "2026-12-29T20:58:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOF81UzQ4UERVUVNPTFU0YVNtcmdoLUFhQWVvNF93TnRpSWZRbXJuT2pwTXAtOW5fV0JtejFmU0U2STB1WjgzRmlEX2k2Xzg0UlVSS3RZSG9PeUJ4TjlKZDNXTlMzMmpqLVNUeDdTaTM4WThueXhuQlZ1dHhlUHctcnFxQjFZTXEzc2lGcl9kTjVTWXRobm1YbkF1cm1USHI1eUR6ZXVUWGdOUkFBYV9RelZKaks1RXM2Q2Q2Q0k0YVJEZFd3UWNTejN3?oc=5"
+ },
+ {
+  "id": "4b3b00e203b2bb",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LY2d1SU1ieWNMRGl2blpSYk0zNG9KcE9NNE5hTHFHWm5Td3d1a0otN1ZNV2RXY2RMdUxpZURfb0VreW1BMmloVjFvZnZieGh4emhlRUNMYXJtYUI3MnNHaUc4WU5WT0ZZYi03NlVfYzhXQUdpb2c?oc=5",
+  "fecha": "2026-12-29T20:57:28+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "888d91ceaae0dc",
+  "fuente_id": "el-heraldo",
+  "titular": "Superconcierto de la Feria de Cali: Pipe Bueno y su hermano Miguel protagonizaron fuerte altercado, ¿qué sucedió?",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/sociedad/2026/12/29/superconcierto-de-la-feria-de-cali-pipe-bueno-y-su-hermano-miguel-protagonizaron-fuerte-altercado-que-sucedio/",
+  "fecha": "2026-12-29T20:52:42+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "087b726c04ce23",
+  "fuente_id": "portafolio",
+  "titular": "X elimina una de las barreras de Premium: ahora podrá publicar artículos largos sin pagar suscripción",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/tecnologia/x-elimina-una-de-las-barreras-de-premium-ahora-podra-publicar-articulos-largos-sin-pagar-suscripcion-509239",
+  "fecha": "2026-12-29T20:49:30+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "ad2405adfe6e6a",
+  "fuente_id": "el-heraldo",
+  "titular": "¿Qué color usar para recibir el Año Nuevo 2027 y atraer amor, dinero y prosperidad?",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/sociedad/2026/12/29/que-color-usar-para-recibir-el-ano-nuevo-2027-y-atraer-amor-dinero-y-prosperidad/",
+  "fecha": "2026-12-29T20:48:47+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "3d2fbca4f8f35f",
+  "fuente_id": "el-heraldo",
+  "titular": "Invima alerta falsificación del medicamento Norditropin Nordiflex: utilizado como hormona de crecimiento",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/invima-alerta-falsificacion-del-medicamento-norditropin-nordiflex-hormona-de-crecimiento/",
+  "fecha": "2026-12-29T20:47:39+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "7b4fdaf1aaea3f",
+  "fuente_id": "wsj",
+  "titular": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-29T20:47:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "be0334ad8c2129",
+  "fuente_id": "el-heraldo",
+  "titular": "Tres jóvenes del Caribe recibirán las Becas ProExcelencia de Promigas para iniciar sus estudios en 2027",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/contenidos-en-alianza/2026/12/29/tres-jovenes-del-caribe-recibiran-las-becas-proexcelencia-de-promigas-para-iniciar-sus-estudios-en-2027/",
+  "fecha": "2026-12-29T20:45:07+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "69366cf4b3cf72",
+  "fuente_id": "el-heraldo",
+  "titular": "‘El crack de la humildad’: las historias de Lucho Díaz que pocos conocen",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/deportes/2026/12/29/el-crack-de-la-humildad-las-historias-de-lucho-diaz-que-pocos-conocen/",
+  "fecha": "2026-12-29T20:43:46+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "6808a209bd72ec",
+  "fuente_id": "yahoo-finance",
+  "titular": "TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUprZVhzUWRDdTdudVhDYVcxR3doWUd2UU9YSWxta2V6b0JqeVVYVFY5VlNpMFBmTlNUUjNVR2ZjdVAxVzlNQjZQbHctcUFmTk9fTHNrZTRyZEVnR3o4MzhZVmQ5bmZKZF95Zk95MnRjZnRKUWs4SF91TklJUzZwZEJqVGxZTDVjbHU3QXAyNFBFanlMNzBKaWRCRTJyOUpQ?oc=5",
+  "fecha": "2026-12-29T20:39:42+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "96a9b8ba3658a0",
+  "fuente_id": "portafolio",
+  "titular": "UVT 2027 en Colombia: qué es, para qué sirve y cuáles son los indicadores y tarifas que cambiarán con el ajuste",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/uvt-2027-en-colombia-que-es-para-que-sirve-y-cuales-son-los-indicadores-y-tarifas-que-cambiaran-con-el-ajuste-509237",
+  "fecha": "2026-12-29T20:39:10+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "49abdb81bb4616",
+  "fuente_id": "la-republica",
+  "titular": "Banxico pierde a su principal defensor de las tasas altas en plena presión inflacionaria",
+  "bajada": "La salida de Jonathan Heath abre la puerta a que Claudia Sheinbaum nombre a un integrante más favorable a los recortes de tasas en Banxico",
+  "enlace": "https://www.larepublica.co/globoeconomia/banxico-pierde-a-su-principal-defensor-de-las-tasas-altas-en-plena-presion-inflacionaria-4556173",
+  "fecha": "2026-12-29T20:37:50+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "e8acd16b4888b8",
+  "fuente_id": "agronegocios",
+  "titular": "El Vaticano presentó a Max, el cachorro que hará parte de la familia pontificia",
+  "bajada": "El perro de seis meses fue entregado como regalo al papa León XIV por un donante anónimo. Su llegada ocurrió antes del viaje del pontífice a Perú",
+  "enlace": "https://www.agronegocios.co/mascotas/el-vaticano-presento-a-max-el-cachorro-chow-chow-que-hara-parte-de-la-familia-pontificia-4556009",
+  "fecha": "2026-12-29T20:35:04+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "ee7c5ef118e6fa",
+  "fuente_id": "agronegocios",
+  "titular": "Procuraduría vigilará conservación del caimán llanero tras detectar presuntas irregularidades",
+  "bajada": "La entidad anunció además que hará seguimiento a los compromisos asumidos por los responsables de proteger a este reptil",
+  "enlace": "https://www.agronegocios.co/clima/procuraduria-vigilara-conservacion-del-caiman-llanero-tras-detectar-presuntas-irregularidades-4556014",
+  "fecha": "2026-12-29T20:34:21+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5586efd23ac6f0",
+  "fuente_id": "uicn",
+  "titular": "Best practice guidelines for observing and encountering marine megafauna in the Kingdom of Saudi Arabia",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNXZ5ZDVJaUk0akJWNzJWT3N6Q29yREpNYlNoYTZBdENjRnZmZmFmRWZhcFowcHpxRnZRTkhnQkNJM0syUEhNdjVMM2tsZXhuWUdWTmVrNTR5clVHRUR1WE5JX21MT2hIRG43bklzZExDRURCWUR3TzdoZ1dUeldUbmFzb1E?oc=5",
+  "fecha": "2026-12-29T20:26:49+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "a454565000339a",
+  "fuente_id": "el-universal",
+  "titular": "El día que Julián Quiñones y su esposa visitaron a Cartagena",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/12/29/el-dia-que-julian-quinones-y-su-esposa-visitaron-a-cartagena/",
+  "fecha": "2026-12-29T20:25:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdU1VdW5sTHVmdlIzV0xwVEs5bGV3aHA1NUdHWm5RVUhtSHpzUlYzMjRIQWlUeG91REU2SjAtUlBIeTVQRUlNemJXczdoVU02WHowUktWOWdrcDhwa2lFa1FKZnNMVWtjRXJFU2xuUXREaUM3dEVvVWk3S1lyYWc2UnAxWG5WTmhwRXVjenY0eEZkVGZwMndqX2lfc2xnRkttcUMxYTI4SU4wbU84c3EzNkN3?oc=5"
+ },
+ {
+  "id": "48bf9b55a6a589",
+  "fuente_id": "unicef",
+  "titular": "BUSCAR | UNICEF mundial",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MZlVua2NMcHVVSnFtZjVpbjZud2s3UHN0NDROekdyX1ppVUJTaU94TTgtNTl6MlNWY0VpMzJBRVdsdWhRUXBqWjVvVVN5OWd4Rm93d0RDMA?oc=5",
+  "fecha": "2026-12-29T20:23:20+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "e3169cbb2562d5",
+  "fuente_id": "la-republica",
+  "titular": "Dian fijó la UVT en $55.673 para 2027, tras un incremento de 6,3% por la inflación",
+  "bajada": "El ajuste se realizó con base en la inflación de los hogares de clase media y actualizará los valores de referencia para impuestos, sanciones y otras obligaciones tributarias en 2027",
+  "enlace": "https://www.larepublica.co/economia/dian-fijo-la-uvt-en-55-673-para-2027-tras-un-incremento-de-6-3-por-la-inflacion-4556150",
+  "fecha": "2026-12-29T20:21:46+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "72171bca6a7cd1",
+  "fuente_id": "el-heraldo",
+  "titular": "Dinero, amor y viajes los agüeros que no pueden faltar en fin de año",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/sociedad/2026/12/29/dinero-amor-y-viajes-los-agueros-que-no-pueden-faltar-en-fin-de-ano/",
+  "fecha": "2026-12-29T20:18:45+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4544a15be99e5b",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ERm5VWC1IUEE1MlRtN2VqRGZZM3k0TFE2d3FTZTRXbkozRDR6dnFKSkF4bTJGdS1Ec0o5a3NaSTBxQUM3ZTRzazFCNF9ldTdFMzllT0lqMjFINktiM1E2aHlUNjZtMm1pOWc?oc=5",
+  "fecha": "2026-12-29T20:17:47+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "3893ff1c073a9f",
+  "fuente_id": "techcrunch",
+  "titular": "XPeng CEO says humanoid robots could become more profitable than its cars",
+  "bajada": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+  "enlace": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "fecha": "2026-12-29T20:15:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "b90ac87235afad",
+  "fuente_id": "yahoo-finance",
+  "titular": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2RYSFFhR1dneDlHLXJVX0RwWkM5cnJOTFktU2wxR1RyYWxqb2xJYlg5dWlRaEh2RGxmTjZKdi1vLWR4aXN4TTRIOVVpaXcwVmJuOFNtLXRYVE1WbDRaM2lJMmhvNWdzWGFHa2NxQWVva01jM3Z1NFAyLUlKTXdKSmRjWVhHX0NidmRLY01BRnB1anVoTW9pUEtaN3JpdnVCVE1saTFHbzRuRl9iSTZNdjhUTi1Xa2IxVUpGSm5uUmRvQ0xzcGdtb1ZzQWV6RUtQTHc1bUR1dGFpRzA?oc=5",
+  "fecha": "2026-12-29T20:13:01+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "3cdf6a4047f7bf",
+  "fuente_id": "portafolio",
+  "titular": "De falsas ofertas de empleo a extorsiones: las siete estafas que circularon por WhatsApp en América Latina en 2026",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/tecnologia/de-falsas-ofertas-de-empleo-a-extorsiones-las-siete-estafas-que-circularon-por-whatsapp-en-america-latina-en-509235",
+  "fecha": "2026-12-29T20:12:31+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4c6c105992041e",
+  "fuente_id": "la-republica",
+  "titular": "Gobierno de Cuba negó ante la ONU tener armas ofensivas para atacar a los Estados Unidos",
+  "bajada": "El embajador cubano, Ernesto Soberón Guzmán, calificó los ataques estadounidenses contra La Habana como una violación del derecho internacional",
+  "enlace": "https://www.larepublica.co/globoeconomia/cuba-nego-ante-la-onu-tener-armas-ofensivas-para-atacar-a-estados-unidos-4556155",
+  "fecha": "2026-12-29T20:08:58+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "805da23922bf93",
+  "fuente_id": "portafolio",
+  "titular": "JetSMART y Addi permiten pagar vuelos en 3 cuotas sin interés: así cambia el presupuesto de viaje",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/negocios/empresas/jetsmart-y-addi-permiten-pagar-vuelos-en-3-cuotas-sin-interes-asi-cambia-el-presupuesto-de-viaje-509234",
+  "fecha": "2026-12-29T20:08:08+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5e791e553bb345",
+  "fuente_id": "la-republica",
+  "titular": "Chile busca calmar la inquietud por la contaminación causada por Anglo American",
+  "bajada": "Mas dijo que las mediciones de la calidad del agua estaban dentro de los límites seguros para el agua potable y el riego",
+  "enlace": "https://www.larepublica.co/globoeconomia/chile-busca-calmar-la-inquietud-por-la-contaminacion-causada-por-anglo-american-4556154",
+  "fecha": "2026-12-29T20:06:49+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d517499dfa3723",
+  "fuente_id": "portafolio",
+  "titular": "¡Ojo con su plata! Nequi advierte sobre tres modalidades de fraude digital en diciembre",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/negocios/empresas/ojo-con-su-plata-nequi-advierte-sobre-tres-modalidades-de-fraude-digital-en-diciembre-509233",
+  "fecha": "2026-12-29T20:04:32+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c76aef99bba9f0",
+  "fuente_id": "la-republica",
+  "titular": "Aerolíneas cancelan y ajustan vuelos hacia Cuba tras restricciones al espacio aéreo",
+  "bajada": "Las medidas se producen después de los ataques contra instalaciones militares en La Habana y de las advertencias de autoridades aeronáuticas sobre los riesgos de operar en la zona",
+  "enlace": "https://www.larepublica.co/globoeconomia/aerolineas-cancelan-y-modifican-vuelos-hacia-cuba-tras-restricciones-al-espacio-aereo-4556071",
+  "fecha": "2026-12-29T20:01:37+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "989a4dfeec72f4",
+  "fuente_id": "el-universal",
+  "titular": "¡Llegó el día de la gran final! Duelo de titanes en el Estadio de Martínez Martelo por el título navideño",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/12/29/llego-el-dia-de-la-gran-final-duelo-de-titanes-en-el-estadio-de-martinez-martelo-por-el-titulo/",
+  "fecha": "2026-12-29T20:01:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUHlEWWRhbXB2NEpGYWtzQm84ZnFQVXFNemFsWkRZdWZVdktiZmhpVk8ySzlFX2lVQ1dNbnMxWlZ4aUZsaGpWQ283cFpaYUNPLXIxTnJ0V04zTjh4QzR0MjRqVFBrWEVZUXVDMGF2SlVyNjNfZ3FnUVBuR2RqTHBXcDFIRzdVazlrVm9JZVgtNkVKcHQzTUhwby1yZWc1cS1FOHA4ZmlhMzIycUlhdnJRSm5hXzRrNElpMEUzUnFEWFV6Y2UyVlVPbUVxbHpGdzYwUW1qbGtOekFJdU5udWFR?oc=5"
+ },
+ {
+  "id": "a24def3d984fd5",
+  "fuente_id": "yahoo-finance",
+  "titular": "Greg Abel's First Year Running Berkshire Hathaway Is Almost Over. Here's My Top Buy for the New Year.",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3M5Ry11NHNBazRoUGxlaXo1dzFydFJqNURrVnl3bllRa2xMOF9hblFXWnpaSk1mLU04M0F3c3hWTmdpbEFKSWRSUEYtcnlQV3JyWFlIWEQ0d3FWQXR2Yy1FX0JDWGlmVy0zVGl6VmFtRXJWZXZyOTA0aVhTX1ItN1hNUGUydWd0YVI4RmVVQ2lBSlpzSjM1YkFTSm1UYk5y?oc=5",
+  "fecha": "2026-12-29T19:59:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "0e611cb375c7ab",
+  "fuente_id": "the-register",
+  "titular": "AI-free Haiku OS seeing lots of AI-related activity",
+  "bajada": "Plus it has a whole new family of LLM-assisted forks",
+  "enlace": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+  "fecha": "2026-12-29T19:58:57+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "bb027ba1c91734",
+  "fuente_id": "el-heraldo",
+  "titular": "Valeria Butrón, la voz que le pone sabor al bullerengue con ‘La Cocá’",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/sociedad/2026/12/29/valeria-butron-la-voz-que-le-pone-sabor-al-bullerengue-con-la-coca/",
+  "fecha": "2026-12-29T19:57:43+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "000198c5c83525",
+  "fuente_id": "el-heraldo",
+  "titular": "Senadores demócratas cuestionan a Trump por operación militar en Cuba sin aval del Congreso",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/29/senadores-democratas-cuestionan-a-trump-por-operacion-militar-en-cuba-sin-aval-del-congreso/",
+  "fecha": "2026-12-29T19:56:35+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "b77f82f9992ca6",
+  "fuente_id": "yahoo-finance",
+  "titular": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVR6M2QyTVljOVRvMkZxMWdCSnRvdXJQYmdBWm05UTM1SzJHeTJQdWYzS2dJUUdqYmVTWUpiQTNTd01nTWlQWllaMlN1d2FLdmhJbHJ0bjhpdmg5R2daZGVDVTIwdzFkVHJ1VTlVSVZvR2Jad3ROa1N0ZVJxbGdkc0k4MHlMN01QbURfOU9VUDdmVU8xMG1kQ0RBeHVVUHk4OGRJZWFlRQ?oc=5",
+  "fecha": "2026-12-29T19:55:44+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "28e552b8df1eb7",
+  "fuente_id": "portafolio",
+  "titular": "¿A quién le mandó más plata en 2026? Nequi lanza su Recap y así puede descubrirlo",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/mis-finanzas/ahorro/a-quien-le-mando-mas-plata-en-2026-nequi-lanza-su-recap-y-asi-puede-descubrirlo-509231",
+  "fecha": "2026-12-29T19:53:31+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "87a2927e9f6ac9",
+  "fuente_id": "el-universal",
+  "titular": "Falleció famosa actriz de ‘La Rosa de Guadalupe’ a sus 75 años en México",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/farandula/2026/12/29/fallecio-famosa-actriz-de-la-rosa-de-guadalupe-a-sus-75-anos-en-mexico/",
+  "fecha": "2026-12-29T19:53:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeEdTb3plbER6N1ZaUV84cXhFYXMtdWQ5OUw0cDd6S3RwME5MaklsekhFV1QzcTFQN2RMMmI5RjFIcWNiUGJlWFN4aHdFQUx1YXk3UFhFRkdvN0JOSHpJS18zOHNkeGp5VVA2YVJYQVpMOXlRZUhLSl9xUEFrcGx5ejY1SnFWbzROSnNPOGNBUG5VT0FqQTN6QWhib0lnV1l5dk5yU21SckkxUm9iclpUclVaVjBQUWd2emwtSGpja3g?oc=5"
+ },
+ {
+  "id": "e2802baa733ae4",
+  "fuente_id": "la-republica",
+  "titular": "Cusezar amplía su oferta en Ricaurte con apartamentos desde $192 millones",
+  "bajada": "La constructora puso a la venta cuatro torres de Puerto Tranquilo, un proyecto dirigido a quienes buscan una segunda casa para descansar o invertir",
+  "enlace": "https://www.larepublica.co/empresas/cusezar-amplia-su-oferta-de-vivienda-en-ricaurte-con-apartamentos-desde-192-millones-4556141",
+  "fecha": "2026-12-29T19:52:18+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5cc45e0a3ef650",
+  "fuente_id": "el-heraldo",
+  "titular": "Expulsan a pelotero cubano de la Liga Nicaragüense por publicar en redes sociales el mensaje “Viva Cuba libre”",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/deportes/2026/12/29/expulsan-a-pelotero-cubano-de-la-liga-nicaraguense-por-publicar-en-redes-sociales-el-mensaje-viva-cuba-libre/",
+  "fecha": "2026-12-29T19:46:49+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "78ed1d3014dbe3",
+  "fuente_id": "techcrunch",
+  "titular": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+  "bajada": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal…",
+  "enlace": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+  "fecha": "2026-12-29T19:44:30+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "b337c1e077f801",
+  "fuente_id": "el-universal",
+  "titular": "¿Por qué le quitaron la vida a famoso brujo de México? usaba un amuleto de protección",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/sucesos/2026/12/29/sicarios-le-quitaron-la-vida-a-famoso-brujo-de-mexico-usaba-un-amuleto-de-proteccion/",
+  "fecha": "2026-12-29T19:44:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSTZDV1pmOUZrNG9hOFFMczZ6RDl0WXFIZ3d1SmprQlhHbnhWT1FSYkZrSkhCRnVldi1MSmJhd2lmdzhRejdtMGloeDFfSk1pZEFZSmxGSEZCc0FXalQ1bjNhSm1QVlJPakxKbmswYmN4NWdUZ1NzUXNRQkY3TEJrd2o0R0dGeFVTSTNrY1B0Nk5nYkNwNVhnRnFldjdNM19hSDFpUXNZN2FDbG41UUpIUTNXR29zbDh4T0o1RFU3MFhjYVBjZVBRLWxqeElZWEdX?oc=5"
+ },
+ {
+  "id": "177ba6f1bd4d95",
+  "fuente_id": "portafolio",
+  "titular": "¿Sin gasolina? Filas de una hora y límites de compra: la escasez de combustible por El Niño golpea a Quito",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/energia/sin-gasolina-filas-de-una-hora-y-limites-de-compra-la-escasez-de-combustible-por-el-nino-golpea-a-quito-509230",
+  "fecha": "2026-12-29T19:43:05+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "0d44ac2e9cf58c",
+  "fuente_id": "business-wire",
+  "titular": "Generational Group Advises Keystone Fur Dressing, Inc. and Mass Expediting Inc. on its Sale to Next Bend Group",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVHdEQjA4ZkpDLXpuX0pBelBZalI2UThuUVd3MzVjNVRtWjlHdk1YTGV0UGJwdG4yVnpzQkpuS1pNcFdNNkxRLUthRXVHR2RIU2k4SDlKNTNFYl93Y1BJMW80WFpZUVU4b0ZUcFA3REpaN3NMZldsOUdKeG5Dd2M4X0Y2LWJLNDVmYXQwRUtNclk4Qkd2cldfMHhZQlpGajVNQkZGcmU1dXQwSm5HbUU5RUxxeE1mNm9jRUVzaU5RWXRDbVQyR0FHbGlpY3ZoNTN0SjAySzQyc0QxX29XVkJKTVVBemEyR0xia0JRVExHTHlXaU5tX0lCRmV3?oc=5",
+  "fecha": "2026-12-29T19:43:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "a379317b371c02",
+  "fuente_id": "el-heraldo",
+  "titular": "¿Por qué algunas personas no disfrutan las fiestas de fin de año? Esto explica la psicología",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/salud/2026/12/29/por-que-algunas-personas-no-disfrutan-las-fiestas-de-fin-de-ano-esto-explica-la-psicologia/",
+  "fecha": "2026-12-29T19:40:37+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c28c26f7acdec5",
+  "fuente_id": "portafolio",
+  "titular": "David Vélez lidera el ranking de los diez principales referentes de inteligencia artificial en Colombia en 2026",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/economia/david-velez-lidera-el-ranking-de-los-diez-principales-referentes-de-inteligencia-artificial-en-colombia-en-509229",
+  "fecha": "2026-12-29T19:40:10+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "f3b106eb5fe440",
+  "fuente_id": "la-republica",
+  "titular": "Uruguay denuncia ante la ONU que el ataque de EE.UU. a Cuba \"viola el derecho internacional\"",
+  "bajada": "La embajadora Laura Dupuy Lasserre habló ante el organismo, citando el comunicado de la Cancillería y exigiendo que América Latina y el Caribe sigan siendo “una zona de paz”",
+  "enlace": "https://www.larepublica.co/globoeconomia/uruguay-ante-la-onu-el-ataque-de-ee-uu-a-cuba-viola-el-derecho-internacional-4556139",
+  "fecha": "2026-12-29T19:37:50+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c30ed9a172d134",
+  "fuente_id": "la-republica",
+  "titular": "La IA resolvió en 47 minutos un problema matemático que llevaba 20 años sin respuesta",
+  "bajada": "Los modelos de OpenAI y Anthropic avanzaron en la solución de problemas matemáticos abiertos y demostraciones que durante décadas habían desafiado a investigadores",
+  "enlace": "https://www.larepublica.co/globoeconomia/la-ia-resolvio-en-47-minutos-un-problema-matematico-que-llevaba-20-anos-sin-respuesta-4556123",
+  "fecha": "2026-12-29T19:34:19+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "93f40c8a2caaf7",
+  "fuente_id": "la-republica",
+  "titular": "Empresarios de Paraguay rechazan alza de impuestos y exigen recortar el gasto público en 2027",
+  "bajada": "La Cámara Nacional de Comercio y Servicios de Paraguay advirtió sobre el deterioro de la confianza empresarial y ciudadana tras el escándalo financiero de Ueno Bank",
+  "enlace": "https://www.larepublica.co/globoeconomia/empresarios-de-paraguay-rechazan-alza-de-impuestos-y-exigen-recortar-el-gasto-publico-en-2027-4556125",
+  "fecha": "2026-12-29T19:33:07+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "5e7291d2c0b48c",
+  "fuente_id": "el-heraldo",
+  "titular": "Rescatan a un puma que ingresó a un hostal en Dibulla, La Guajira",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/corpoguajira-rescato-un-puma-de-40-kilos-que-ingreso-a-un-hostal-en-dibulla/",
+  "fecha": "2026-12-29T19:32:02+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "3d5bfe6a937d87",
+  "fuente_id": "yahoo-finance",
+  "titular": "UK watchdog tells consumers not to share bank details with AI agents",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmNKUENmOXRjZlhkSDYtVnBiZW5Nc0xDODNsaG9tZThSWUotZXJET3pHbFh5MmwxTGREMG1pVkNRWnczZFBUN2FySUpTNWl1a2NwQ0Q1S0c1V01YbzVFQ3I5WTR0TGs3MjZCdnBOREJMei1HMVdTc3Y5OVhVbUwtbjBUYkoyTUdnT3N0bzd4WDVSR2w5b3MzYlplcw?oc=5",
+  "fecha": "2026-12-29T19:27:20+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "496065e9e25ee3",
+  "fuente_id": "el-heraldo",
+  "titular": "La hija de Fidel Castro defiende la presión de EE. UU. sobre Cuba y pide sentarse a negociar",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/29/la-hija-de-fidel-castro-defiende-la-presion-de-ee-uu-sobre-cuba-y-pide-sentarse-a-negociar/",
+  "fecha": "2026-12-29T19:27:13+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "36c1f84089ecb2",
+  "fuente_id": "la-republica",
+  "titular": "Daniel Ossa renunció a la presidencia ejecutiva del DIM tras nueve meses en el cargo",
+  "bajada": "La Junta Directiva de El Equipo del Pueblo busca a quien asumirá la dirección del club, que en 2025 registró pérdidas por $19.253 millones",
+  "enlace": "https://www.larepublica.co/empresas/daniel-ossa-renuncio-a-la-presidencia-ejecutiva-del-dim-tras-nueve-meses-en-el-cargo-4556106",
+  "fecha": "2026-12-29T19:24:34+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d0f6789cd1c07d",
+  "fuente_id": "macrumors",
+  "titular": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+  "bajada": "Anthropic included an undisclosed fraud detection test in its Claude desktop app that was collecting extensive amounts of device data from users. The code has been removed after customer backlash, but some Claude users described it as spyware and have lost trust in the company…",
+  "enlace": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+  "fecha": "2026-12-29T19:23:53+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "9597bca3599187",
+  "fuente_id": "la-republica",
+  "titular": "Perú pide a Cuba iniciar transición democrática, insta a evitar escalada militar",
+  "bajada": "El Gobierno peruano pidió una transición democrática en Cuba y llamó a evitar una escalada militar, tras los ataques de Estados Unidos contra instalaciones militares en la isla",
+  "enlace": "https://www.larepublica.co/globoeconomia/peru-pide-a-cuba-iniciar-transicion-democratica-insta-a-evitar-escalada-militar-4556101",
+  "fecha": "2026-12-29T19:21:52+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "baf1e2ea8cab09",
+  "fuente_id": "la-republica",
+  "titular": "Banco Caja Social anunció nuevos horarios de atención durante la Feria de Manizales",
+  "bajada": "Los canales que estatán disponibles de forma permanente es la App Banco Caja Social, el portal de Internet, la Línea Amiga y la red de cajeros automáticos",
+  "enlace": "https://www.larepublica.co/finanzas/banco-caja-social-anuncio-sus-horarios-de-atencion-durante-la-semana-de-la-feria-de-manizales-4555968",
+  "fecha": "2026-12-29T19:19:26+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "8a44454748e8aa",
+  "fuente_id": "la-republica",
+  "titular": "Colombia se declara \"víctima directa del régimen cubano\" ante asamblea de la ONU",
+  "bajada": "Gaona acusó al gobierno cubano de ser responsable de \"violaciones masivas, graves y sistemáticas a los derechos humanos\"",
+  "enlace": "https://www.larepublica.co/economia/colombia-se-declara-victima-directa-del-regimen-cubano-ante-asamblea-de-la-onu-4556103",
+  "fecha": "2026-12-29T19:12:57+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "e52ee1575e8c7b",
+  "fuente_id": "la-republica",
+  "titular": "Anthropic desactiva función de Claude que revisaba computadores de sus usuarios",
+  "bajada": "Un componente integrado en Claude Desktop podía recopilar información sobre el hardware, la seguridad y la actividad de los equipos",
+  "enlace": "https://www.larepublica.co/globoeconomia/anthropic-desactiva-herramienta-de-claude-que-inspeccionaba-los-computadores-de-sus-usuarios-4556094",
+  "fecha": "2026-12-29T19:11:05+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "ae695148ed57da",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SbVVRWll0d3ZQZ01rSkxrLTRJTExIZEppcWVjUE01Q1c2Tmg1ODlsaFFpbzBKQ291dUljcnNJVnhlZGJPQWRlOGQzdzBBWnN3YmxtZFlxNVVOY19lTTJrUkVQN1Bqd19NZy1jalhLdHJUUUtPbVE?oc=5",
+  "fecha": "2026-12-29T19:10:17+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "bc6cf53e22a83f",
+  "fuente_id": "oms",
+  "titular": "Golfito",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55YnA3UFl5bW1wdUJzVEpwOXVoSmNYTkQ4dVhfdUZ4ZTZUNi1McFdxU25QcWQxZkRrbFVFckdFWHpnVm1nWFNISGZJTmR0a3prb3JlWHVZOUZjSkpuc1RJelE2N3NYTHBjeFE?oc=5",
+  "fecha": "2026-12-29T19:10:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "6ce92390776832",
+  "fuente_id": "el-heraldo",
+  "titular": "Air-e encontró conexiones clandestinas y medidores manipulados en conjunto residencial de Alameda del Río",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/atlantico/2026/12/29/air-e-encontro-conexiones-clandestinas-y-medidores-manipulados-en-conjunto-residencial-de-alameda-del-rio/",
+  "fecha": "2026-12-29T19:08:47+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "07f271bb62c9ec",
+  "fuente_id": "el-universal",
+  "titular": "Abelardo de la Espriella firma 23 nuevas extradiciones y eleva la cifra a 233",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/colombia/2026/12/29/abelardo-de-la-espriella-firma-23-nuevas-extradiciones-y-eleva-la-cifra-a-233/",
+  "fecha": "2026-12-29T19:06:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3ZWYXBxbld2Mzl2cHBnMDJKMjF4Q3FwTTJHaERNc1psS1haX2hhaXQ1UDJZVmJMT2NlTEJVbmVJUlBVaUJxNGp4NC1STmRIOW43RUtIODZvT0ZiLWtvZDBwbUpLUms5bHd3Z3owaW40UXVYQzd0NlNaS1Z6ekZhbWtULVVzRW9jdjVuaHh5MU5NMmNHSERmcWFZS3lMTW1YcWNzV1NVaHY5TkpORHNKdUhzYUgweHFIUzExMVBadnR2aHNWNDc1dA?oc=5"
+ },
+ {
+  "id": "1372d5a28cb64a",
+  "fuente_id": "yahoo-finance",
+  "titular": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5",
+  "fecha": "2026-12-29T19:03:48+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4bc07592ccc2f6",
+  "fuente_id": "la-republica",
+  "titular": "Nequi presentó su Recap del año para mostrar a sus usuarios cómo movieron la plata",
+  "bajada": "Con el Recap, la compañía busca que las personas puedan revisar ese comportamiento, reconocer sus hábitos financieros durante el año",
+  "enlace": "https://www.larepublica.co/finanzas/nequi-presenta-su-recap-2026-para-mostrar-a-los-usuarios-como-movieron-la-plata-en-2026-4556081",
+  "fecha": "2026-12-29T19:03:38+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "e5026ce86bcbad",
+  "fuente_id": "yahoo-finance",
+  "titular": "The AI trade has swallowed the stock market. Investors are barely noticing — yet.",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkVMX0E3cEVxbnpkc0wtQlFYR1Q5N2pFVldOOElQSXliT3JMNHdsUTRjbmRzSGdvcjFkcE44Q2xraU1HRTg0c1NhZ0o3NTVsdmQ1RlhaX2VVbkM4dTdNSklRS3FQN2VSNnNiOTdoTDRWYkc5ajFDTGdJZWRNU2txcjNfcklnbmJ5MXNKdU81TDZBMVVwRmZvRXZfNkdKSWRwTWtXS21QSGs1dGxQVU1Pek9sQmk2RFJ6bUkyYnVCM0E2eEk1MW8tR2Z3TW9EZ09h?oc=5",
+  "fecha": "2026-12-29T19:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "b3fe0db15d397a",
+  "fuente_id": "el-heraldo",
+  "titular": "5 actividades para animar la fiesta de fin de año con familia y amigos",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/sociedad/2026/12/29/5-actividades-para-animar-la-fiesta-de-fin-de-ano-con-familia-y-amigos/",
+  "fecha": "2026-12-29T18:59:41+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "d8c48515426c89",
+  "fuente_id": "el-heraldo",
+  "titular": "Ester Expósito, Georgina Rodríguez e Inés García se robaron el protagonismo en los Globe Soccer Awards",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/entretenimiento/2026/12/29/ester-exposito-georgina-rodriguez-e-ines-garcia-se-robaron-el-protagonismo-en-los-globe-soccer-awards/",
+  "fecha": "2026-12-29T18:59:18+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "e2add629a8f488",
+  "fuente_id": "la-republica",
+  "titular": "AgResource vuelve a rebajar previsión de cosecha de soja de Brasil ante preocupación por lluvias",
+  "bajada": "La consultora AgResource Brasil redujo su pronóstico de producción de soja para la temporada 2026/27 debido a la sequía y las altas temperaturas en las principales regiones productoras",
+  "enlace": "https://www.larepublica.co/globoeconomia/agresource-vuelve-a-rebajar-prevision-de-cosecha-de-soja-de-brasil-ante-preocupacion-por-lluvias-4556098",
+  "fecha": "2026-12-29T18:54:45+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "2450d54674ee9e",
+  "fuente_id": "wsj",
+  "titular": "J&J Moves Forward With $5.5 Billion Settlement Over Talc Lawsuits",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/health/pharma/j-j-moves-forward-with-5-5-billion-settlement-over-talc-lawsuits-3e665662?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-29T18:54:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "950356483c1627",
+  "fuente_id": "la-republica",
+  "titular": "Universidad del Norte, con Becas ProExcelencia de Promigas, ha beneficiado a 438 jóvenes",
+  "bajada": "Tres estudiantes se suman al programa que iniciaran sus carreras profesionales en enero de 2027 bajo el modelo de becas que ofrece la institución de educación superior",
+  "enlace": "https://www.larepublica.co/empresas/becas-proexcelencia-de-promigas-4556083",
+  "fecha": "2026-12-29T18:46:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "8ea62c6c3fe3ba",
+  "fuente_id": "la-republica",
+  "titular": "Google dice que un atacante robó código de dos modelos de inteligencia artificial de Gemini",
+  "bajada": "Google dijo que estaba colaborando con las fuerzas del orden para investigar el incidente e identificar al atacante",
+  "enlace": "https://www.larepublica.co/globoeconomia/google-dice-que-un-atacante-robo-el-codigo-de-dos-modelos-de-ia-de-gemini-4556082",
+  "fecha": "2026-12-29T18:43:42+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "cb3f3134222d61",
+  "fuente_id": "uicn",
+  "titular": "- International Union for Conservation of Nature | IUCN",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oMFNyZk9uSGZQZmozTXFxSmtiS1JQX094MngyRnRIN2hFY1dtMU9Da0ZqdndwQTJDMUo4MGFSNTJlVEpMX1ZqbVp1cFRPRndaSXhwdDFSVmdOQzlrTU5IVnNiRm1kaFg5eWxV?oc=5",
+  "fecha": "2026-12-29T18:43:37+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-15T08:12:58+00:00"
+ },
+ {
+  "id": "82231e60fa96a8",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aNm1xY3dxeHlBYS1aRXY3MHpMa1ZZcUZwNjVId3JEZEliWHBEYlpONkYtY0NCWmJrNFllRWZIdjctaEoyTGdsU1BYR1VOZFdsUThWc0hucUlNdG8wamhidThDelFLSmtJTTNzamk5WXVJUQ?oc=5",
+  "fecha": "2026-12-29T18:40:53+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "f073cdcc3eb7ae",
+  "fuente_id": "el-heraldo",
+  "titular": "14 presuntos miembros del Tren de Aragua fueron detenidos en tres departamentos por extorsión y narcotráfico",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/14-presuntos-miembros-del-tren-de-aragua-fueron-detenidos-en-tres-departamentos-por-extorsion-y-narcotrafico/",
+  "fecha": "2026-12-29T18:40:07+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c189934a85fa52",
+  "fuente_id": "portafolio",
+  "titular": "EE. UU. defiende ante la ONU sus ataques contra Cuba y cuestiona el uso de drones militares",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/internacional/ee-uu-defiende-ante-la-onu-sus-ataques-contra-cuba-y-cuestiona-el-uso-de-drones-militares-509224",
+  "fecha": "2026-12-29T18:39:52+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "c12f944329fbd2",
+  "fuente_id": "yahoo-finance",
+  "titular": "Judge Shakes Hyperliquid's America Plan, But There's One Unexpected Upside",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTBYR1ZDLVlkRF9KX0FmNEVTY294MTNGazVuVjJWTnNGSHdYak9OWkk3N1ViWERmdmswZ0lrU1FPZndfMWJRNW9ZUFozLWJBWjI4dDNtMXlRTENMclZGTnE2LXltWFpKZTR3d1lOODdjUkxOOFdGX0hnMmxQbEZsSy1xQkwtaGUySk1OaEg0QVpyTzRXcDE1U1ZBN045UjhSWWZ6MzRn?oc=5",
+  "fecha": "2026-12-29T18:28:52+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "015f929285863b",
   "fuente_id": "mongabay",
   "titular": "Los bosques tropicales en 2026: balance de un año",
@@ -50,6 +2017,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "d651c254295212",
+  "fuente_id": "cnbc",
+  "titular": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+  "bajada": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+  "enlace": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+  "fecha": "2026-12-29T18:28:32+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "974ae5a41eebe8",
   "fuente_id": "la-republica",
   "titular": "EE.UU. detiene a empresario vinculado a Maduro por presunto lavado de dinero",
@@ -58,6 +2035,27 @@
   "fecha": "2026-12-29T18:27:56+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "c9c46b24d0082f",
+  "fuente_id": "el-universal",
+  "titular": "Max Verstappen, el piloto del año en la Fórmula 1: así lo votaron",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/deportes/2026/12/29/max-verstappen-el-piloto-del-ano-en-la-formula-1-asi-lo-votaron/",
+  "fecha": "2026-12-29T18:25:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcW9QRWpUTUdyZnBoMzhjZXg0RV9OaHFORlZaQUJPWE9vbXl3R3FNZEpsNjVreWg4aDZzQWc0VVc4TzFpNTRmdWFZblVEX3B1cUE0bGhURE01TlRHX1Z1V0hpLVdYbS1sR3VRRS03dGUyRWNuaXp1ZDNpOHpnTDZZYld4VjR5Z1hDZXpDVGdqVjlxeU1EMWNJQU9mNDZkdjZ6eFVYVmI4SHI2Z3lwb0pyLVU2LVdsdw?oc=5"
+ },
+ {
+  "id": "d0886306a16082",
+  "fuente_id": "oms",
+  "titular": "^L—yuni^i^^j^î",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ2lMUEVraVNPa1VXY09mNHliM3dVbjV0UktHSHIzUFdMQ1plSmxHUzFybllSR0RDR2FVNzhRWXNWZGptcXZhUXJfNENmdFJSWXRGSExEeGVXSDRSb1h2OHlhYmd5YzY2NHZGWGZ3b1NoTWttTWkyellnb0s4ei1Wa01lTQ?oc=5",
+  "fecha": "2026-12-29T18:21:33+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "54bc6d144a072c",
@@ -141,6 +2139,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "91b596c916c7ae",
+  "fuente_id": "el-heraldo",
+  "titular": "Fenavi tendrá un asiento en la Junta Directiva de ProColombia para impulsar las exportaciones del sector avícola",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/fenavi-tendra-un-asiento-en-la-junta-directiva-de-procolombia-para-impulsar-las-exportaciones-del-sector-avicola/",
+  "fecha": "2026-12-29T18:09:45+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "dbf2b98753ef2c",
   "fuente_id": "forbes",
   "titular": "Ambassador Tells U.N. Trump Was ‘Damn Right’ To Attack Cuba, Calls For Free Elections",
@@ -149,6 +2157,17 @@
   "fecha": "2026-12-29T18:09:27+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "e4d7767689e575",
+  "fuente_id": "el-universal",
+  "titular": "Siete jóvenes recibieron una segunda oportunidad a través de la educación en Bolívar",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/regional/bolivar/2026/12/29/siete-jovenes-recibieron-una-segunda-oportunidad-a-traves-de-la-educacion-en-bolivar/",
+  "fecha": "2026-12-29T18:09:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSFNWN3kzcEhQbGRkMlRYSnJDNUdSM0ltZmVjbjN1cEhXSDFqSDVqYnpzdXB2MnluczNCZy1HTU9JOFJKUGhsbXFLc29BandESWVXb0JGSXFrNWJlbWJqOEltVXY1NElmbWRZSmFlcGpVR1NTZU93S0VxMHZVT3BLT19XMm53UGxtUWtwWGJ1WEttdUlrYVpqMGlZWkoxbnBxamVPZDZFWjB2Q3RBZlpuX2tpS2ZOdkpXRlFQWGZ5UWhJeXNkSzMwUHFVR29jMDExdEd6bFE1bFpOYVZQ?oc=5"
  },
  {
   "id": "c39d77025d8e72",
@@ -169,6 +2188,16 @@
   "fecha": "2026-12-29T18:04:14+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "9c83bf6814ef9a",
+  "fuente_id": "yahoo-finance",
+  "titular": "Bitcoin's 45% crash may be masking an even bigger threat to crypto",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmppN09CNlg5RUd1cXljR0ktb3RoTlV3aGVZaEE3eUF6ZkstVmNiTzc4UXNtcnp6OTRXV1N3SnpQNzJwOV8xN3dyVktKaHY5dHdUeUNlMU1ucW03cjNkOWk5NnVobFc1OGRGcDBRMlZka3FJd21mT3l3RlhJYmxPTG9rUURJejRVUnhjVDR4dGZZcmhrdDhPZWhHWG5UV29LZ0xoRWhxVXFZbzZQNXJLMmEtcTdLeVFpYm5mUEtkV2R2aWpaRkNR?oc=5",
+  "fecha": "2026-12-29T18:03:53+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "e55440ace73d04",
@@ -199,6 +2228,26 @@
   "fecha": "2026-12-29T18:00:50+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "d7ec58eef05bda",
+  "fuente_id": "yahoo-finance",
+  "titular": "Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalVwYUtCeEJ3d0ltWDJDeWlldjdUVzRKaWl5STU3b2JKMi04bl96bDVNQ1R4dC1xZ193RThtdGhvbXBZVmFaZGUtQlZzanMxWEdJLUhISjg5TW1PcGhiamU5WXdKOVZOZXM2SVV5aVRTdUhNN1JkZnFJd0JkbHNXTllRQ3Z3ejZ4bzNyYlRpOHpmZzd0OXFUa29PSUhsMlp6cmtJUlBERVU2STJHSUdORzVvcWptUkNPdWU3VmpDbnV6emh5UVVMdzlKdVc1WVU?oc=5",
+  "fecha": "2026-12-29T17:59:27+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "b96d011df03168",
+  "fuente_id": "yahoo-finance",
+  "titular": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFJkTE5kQVNEeUgzVUF2YzlSNE9tUzV5WXJpbXNNUXNwVjYyVF9CYUNjSFJwTXM5aGdWenNZVHE2M25pbDN0X1puTVNIczc4Q2IxM0FPTUZQNndkSGRhTXdIalRYUDBPNzhVNl9LeC0ycXhCVHZDUEpyemk5Q3h6US1JR1k1eUZHdUM4T1RabU94bm1IS1RaTHZacHVzbk1lNENIM2h6UlVwcU5jZjhmX09jTXpqTW9iNkU3cEdCZmM5eFptQVF4MEpQMkUyU25tdjdxaQ?oc=5",
+  "fecha": "2026-12-29T17:58:55+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "83fb2ea73afab3",
@@ -259,6 +2308,26 @@
   "fecha": "2026-12-29T17:54:22+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "7872b74750d50b",
+  "fuente_id": "yahoo-finance",
+  "titular": "Moderna Is Having the Best Year of Any S&P 500 Stock This Century",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3N5bEpzV09QMzdySWt0UGd0RzFseDUxU1J4alB2SUpRZVNzakxRUGtLV3ozaFF0MWtfcTJiQTR1dm4zUERDeWxhYVFYY0tPMVFHZ1NOaEJpNEVTMkt2Q2JZcm81S095TjlNUHZwX1FEYWpTZ1R4VzBRQTBzejU1cDFqMnVjOUZ6aV9TLXMxdGZlWHpL?oc=5",
+  "fecha": "2026-12-29T17:51:14+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "0e8942886283ab",
+  "fuente_id": "bbva",
+  "titular": "Mi suegro y Maradona. Una historia que (casi) acaba en desastre",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjhKU1FleHBpUnA5c2dhZGJRaDVUOEdyU2w1UGE3aUdFamdteVBabXNacW96RXo3d3lBYjQ4NGZ6Y0FwWWtMenFEY282OC1fdkExWkY0S1dlU0E2NUtuV3V2dW4wQXBvN2hJU1Z0QkJSNFlkQm5EQ1lCT0lXeE1WMnFERzVCb0cwR253XzYxQl9LNk9EZDdPbmRaRkw0cERfOENCclFuaG84VmRfNFBmSkdpYmg4c1h3bzRoMHNzU2ZtMDNWRV9wR1JCcm9qSFZpUWYtXw?oc=5",
+  "fecha": "2026-12-29T17:50:22+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "3c87055c6bac07",
@@ -351,6 +2420,17 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "eb469c98eda144",
+  "fuente_id": "el-universal",
+  "titular": "Colombia acusa a Cuba de respaldar a las Farc y al ELN ante la ONU",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/colombia/2026/12/29/colombia-acusa-a-cuba-de-respaldar-a-las-farc-y-al-eln-ante-la-onu/",
+  "fecha": "2026-12-29T17:35:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcW5JbnBUbmxyaFJqTG1TcEZ6ZHdfVnN5V1dhZUZfZ0IxQ0lqcW0tRC1DUG1qTTc4aTlRRC1nU3lrbS1vbi10eWZ5VUVqRnMwWk9jR1lUVXUzVnJaQ185bFRyVV9COXROeVJLTmJiRFA0LXZvYUluU2ZoTllzYlhZeHIyb2FzTW5jM25KX2pBaEhLYWlpRGVZTW9PN1U5SEFKdWIxUVRkU043dEVwaTB6dm1jd3pGOTV3bnc?oc=5"
+ },
+ {
   "id": "582f980fb0997e",
   "fuente_id": "agronegocios",
   "titular": "Fenalce entregó insumos y asistencia técnica a 350 productores de fríjol de Cundinamarca",
@@ -379,6 +2459,36 @@
   "fecha": "2026-12-29T17:31:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "509219dbd9e4dd",
+  "fuente_id": "unicef",
+  "titular": "BUSCAR - Page 13",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWU9GaDVwaUNpYkk2bEM1R2dBWWVCYkVwU3U5Z1hLaWZVVzBWZVVwSTJ1MklsUVlSQkJmZXBZYmtwUExEQ1N0T1d0TW43YXR2ZS0tcEVlUll2UGJBSnhxVjQ5QWthQ2Z4d2NJY3JTN0dSRE1xelJKaF9sRXVIVWM5c2N2YS11Nk9tRjBwdGNtaEw2S3RsR3AwTEJrZw?oc=5",
+  "fecha": "2026-12-29T17:30:48+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "b99374edd1413d",
+  "fuente_id": "el-heraldo",
+  "titular": "“Colombia ha sido una víctima directa del régimen cubano”: embajador ante la ONU",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/embajador-de-colombia-ante-la-onu-cuestiona-que-se-invoque-la-soberania-para-defender-al-regimen-cubano/",
+  "fecha": "2026-12-29T17:30:43+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "7b96fd45caaca2",
+  "fuente_id": "el-heraldo",
+  "titular": "Pevipaz pide investigar reducción del esquema de protección del periodista atacado en Arauca",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/pevipaz-pide-investigar-reduccion-del-esquema-de-proteccion-del-periodista-atacado-en-arauca/",
+  "fecha": "2026-12-29T17:30:04+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "b96637a588c6c1",
@@ -429,6 +2539,16 @@
   "fecha": "2026-12-29T17:30:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "bd796f91efb567",
+  "fuente_id": "el-heraldo",
+  "titular": "‘Cuqui’ sorprendió a los vendedores de la plaza del pescao",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/sociedad/2026/12/29/cuqui-sorprendio-a-los-vendedores-de-la-plaza-del-pescao/",
+  "fecha": "2026-12-29T17:29:53+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "9f11213fb3659c",
@@ -523,6 +2643,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "9cc2031bef7b74",
+  "fuente_id": "oms",
+  "titular": "Untitled",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUEV5UGxaTVNZaTVvNFVtTWN3RVVfVHRqUHZRa1FwRExaRkRKaGdKT19KMThKdnpUUmdPSjE5QXBILUFBaFlMTTkzc3I5RHNnUU5CRVBER0Y0bGVYQmlFWUw4STBibHhDeVNaVUJsMjhnNUluNXh3OG1QcExoR24ybUxLYw?oc=5",
+  "fecha": "2026-12-29T17:19:41+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "f516b289312059",
   "fuente_id": "portafolio",
   "titular": "Cómo la reducción del voltaje de la energía en Colombia podría afectar sus electrodomésticos y su factura",
@@ -553,6 +2683,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "3b2febf44fcac0",
+  "fuente_id": "yahoo-finance",
+  "titular": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdXhyeUJzNHVhWjBQYS1LYVZoVm45aHZwS2FJMEt2Zk1PdjZMVGdqTXQ1OHdUZ3NScjdzWl91T1FaQlptbDlmUjkxZ3JrMXlkVzFiM2xKOWRaTUlhamJEZ1J1czZ1N1V5TE54OFdHR1JqcEV3ZFV0V2Y5Vl95aml1bHhtUTlIWTFNRU11RERIcG5xbmtpMzYxYlBB?oc=5",
+  "fecha": "2026-12-29T17:08:12+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "9d3b6c56ba9631",
   "fuente_id": "yahoo-finance",
   "titular": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling",
@@ -571,6 +2711,16 @@
   "fecha": "2026-12-29T17:06:19+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "64da04d7816156",
+  "fuente_id": "portafolio",
+  "titular": "La serie de Harry Potter lleva a HBO Max a romper su récord de suscripciones en un solo día tras el estreno",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/tendencias/sociales/la-serie-de-harry-potter-lleva-a-hbo-max-a-romper-su-record-de-suscripciones-en-un-solo-dia-tras-el-estreno-509218",
+  "fecha": "2026-12-29T17:05:29+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "69065ffc080d08",
@@ -943,6 +3093,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "c40f53a5652f17",
+  "fuente_id": "yahoo-finance",
+  "titular": "SpaceX stock rises after seeking approval to bring Starlink-like network to the moon",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTC1YejJMWVE1djFJUzVRWC11Rkc2SWttMjEyWXJYNUNYV283NHdUeXJKR0JmMm4xMjFVVVo3SnFXNmdQQWgxME0yeHNxM01EUFRXY21Pdm5LZWZmMVBvTzc3VHc3MURIVDU3dnFfVi0wSlJYbnFSMDdxQUI0SEE4TTk4dTBveGJnaXcycjQzTVdodXJyOGtZSTR6Z2JBbk5od1RaVy11cURIaktHM0RZbk5MUjVUWW1UcS1EV01sSlYtek5nS21GN2tqM0doS0d6enAzN21FdnVQUmdY?oc=5",
+  "fecha": "2026-12-29T16:10:04+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "b9896a162fe1e7",
   "fuente_id": "la-republica",
   "titular": "Restrepo viajó a EE.UU. para participar en la cena de líderes del Escudo de las Américas",
@@ -1184,6 +3344,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "2576d9f76b9514",
+  "fuente_id": "portafolio",
+  "titular": "Unión Europea pone en marcha su ley contra la deforestación tras dos años de aplazamientos y recortes",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/internacional/union-europea-pone-en-marcha-su-ley-contra-la-deforestacion-tras-dos-anos-de-aplazamientos-y-recortes-509205",
+  "fecha": "2026-12-29T15:47:12+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "9957888cee28bc",
   "fuente_id": "portafolio",
   "titular": "Creg abre la puerta para que empresas y comercios usen sus plantas eléctricas y reciban descuentos en la factura",
@@ -1202,6 +3372,16 @@
   "fecha": "2026-12-29T15:45:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "65060253c9b9ef",
+  "fuente_id": "business-wire",
+  "titular": "AHF Statement on MISTR’s Abuse of 340B Program",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXZ5T2g1Q3RnZ3NMU3RWSlktMTdkV3RkNTB3ZEt4eE9odkNWNDJuRkpnSl9RY3hoUFc2WGRTcGxNRUc4LVBzSk9UZEV5SEZrTHY0MWx2eUNodXdmVERRa2J1ZDZ6WlU5N25wdXh6SWdybUJkNEhlcjJ1dzBMSFJ6Tnc0SldHdVFLcGFJYUdjajFxb2d6eHhvTUR5aWx1SlZKM0V4SA?oc=5",
+  "fecha": "2026-12-29T15:45:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "12410e3f7b80b7",
@@ -1232,6 +3412,16 @@
   "fecha": "2026-12-29T15:39:19+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "0ba22dfcce06c4",
+  "fuente_id": "unicef",
+  "titular": "Search Jobs",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPQ3BQQjJLS1BJNXBuNHJzdlpTYXIwSm4wektjNGtmTFJMN0ppMDBkYnlodWJ3Zms4Zk9vN0x4ZU1yazYwZW9tbHFyNTkzUDh0bDZuT2tIc2RKUUhIcklwdnhfRWpQbEZvWVhraG5Cb0hlLWwzU2xBY1UwTWRiZjhETTA5SzJiWVNPRDJiTy04aXk3Q2FoUHhqaEFPd0VZak9GWnM0YnRib2VFUDNMcXF3RlFTY3dZczZ5VWV2bTJQbm9zdVJKMW5FNjlMX1QyTE93c1lhVmZINkdUMlBtWE5pOFI2UVFFQzVmVm1NNXVuZkFDZEJKOUd0TzdyRDdWOTNsMVNUSDVRVnlUQXNla053NUN1bVk2dFZ3SUh1U0FsUXdYdXI5?oc=5",
+  "fecha": "2026-12-29T15:38:31+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "fae9c84c426c6c",
@@ -1305,6 +3495,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "555b393ab5c0fa",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EUldJM0lSMWFjYlV3bTNHWHAwampzalplRUlXV2lGTV93U2p4bnVuZ3ZFTHRYd1ZVcEdMLXFaU29qTFM3M3JJVTl2RWpQVTZ5RkdERklSNWN3Z2NGU0ZyQTZvenhlblRqZnFsSg?oc=5",
+  "fecha": "2026-12-29T15:24:09+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "b4c8c3101c4693",
   "fuente_id": "wsj",
   "titular": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes",
@@ -1323,6 +3523,16 @@
   "fecha": "2026-12-29T15:11:01+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "3be3568c8c11cf",
+  "fuente_id": "yahoo-finance",
+  "titular": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUVNeEFuWGlkSEpYYnVxYXFCWnNwNmxKcVBFQW9FclhKaDBBSk5aRTk1M3FtcWtYdWJ5Vi1iamFGQVZldDJzTkxULWV0clROQnhhMVdZT2E2RFZnMkViYVZnalVuSkFaR1dSQmt5alJsMVdTMEQzQloxcDMtMjNnbUJhbEh3NzlLRFNielhoNE10MDhsaU96amdB?oc=5",
+  "fecha": "2026-12-29T15:08:34+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "469acae1e8e5e7",
@@ -1373,6 +3583,16 @@
   "fecha": "2026-12-29T15:06:00+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "3a2b06e33ba73f",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HQnJxQzVpbXZsT1NDVDJjNnV2TTdCUXRoWHlEVzl5akJVSnVOczFsWmRGMnR6ZWM3ajctWjdZMkMxSVI5MWxVMjRxdXNVekx6ZmJYNmVQd3lqUFVsTDNac3EzVXoyc2U3cjltZmFfVHVhR1NaV3Zv?oc=5",
+  "fecha": "2026-12-29T15:05:49+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "f921f2d2d681a0",
@@ -1456,6 +3676,26 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "09cf935d472b8b",
+  "fuente_id": "business-wire",
+  "titular": "Blue Bunny Introduces Mini Ice Cream Cookie Sandwiches with Crisp Cookies, Real Ice Cream and Fudge Swirls",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNenRRRGxzWElnU3hTbHpqeWlLSnhOOHYybkVNUzhYZ3lEMWRfczNCbUJEZG02ajU4NXc1YU5scUhxV1BJZWU4dXN6YlV4REdjdTktUlktd3ZzeE9hUE1vLXJwWEM1YjdJODdtVy1oSGRYMl95OE5aN1JFbENHQkhKam5EVkJZS2lsLXpUMmtuczBxQndUemxvYlpfeTRLUUFTczctNlRyUW8tQWlfNXd6WEpBR3lIMGl1LXhXUkJUM283eHJ6TGs3WUJlZ3l4MTFEanRicDJWU3d5eFQ4a1dEc2FyNEh4MGItLXViUF92MWRnOGtL?oc=5",
+  "fecha": "2026-12-29T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "4a188a3739c2e6",
+  "fuente_id": "business-wire",
+  "titular": "Evolus Announces FDA Approval of Evolysse® Sculpt Injectable Hyaluronic Acid Gel Product",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmtKbldOU1RfWjk5MnVOc0ZKMldDbHFuRHJrREZKV2R0b3NjWE9Cb3lqal9vTHlqbC1RY3VGVDhmeDd3b0JOcVRqUkduYnU0OXJ1aUZkVjFGZ3Y4SGFHRnUtR2F1MjFqOVBCbXQ1eG5uZXVUNDY3cjR3MVhSRHNianhaWTVDVzJ0eldjb2tETFZnZVhGa3Z4amU4S0oyX2FmWmJDX0Myazd5ZUtTVXZ0MllNVmtKS1Nta01md2ZjT1hNRXpBcDhBQ2hweHFuVW9MMlNocGxDTkl6a2ZQ?oc=5",
+  "fecha": "2026-12-29T15:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "10c1b1164502b6",
   "fuente_id": "agronegocios",
   "titular": "Estas son las cuatro razas de ganado más destacadas por su alta producción de leche",
@@ -1506,6 +3746,26 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "4558dfba938907",
+  "fuente_id": "business-wire",
+  "titular": "Net Asset Value(s)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWowaHNWQ3I4ZGR4QjMtaUN2TWFjeXQyclQ5TTY0Q1lPQkE2NDg2Z08xazlHWUhZRTVwNGlacFpRSHlacTFuZmJUM0k1X1JqSXp2X08wSS1qOXpVZ2VZOGlIMVVrU0dobEIwSTFVQXNDN1U5WkRDVEZkNFpnc3R3Z0lXWVVFMHhyUS1Cb09vU3JaQ19JaHYxV1lCYURlWWVrTTBlbXc0MGZGY0Rvb2ZTNjFGclFRcXBXa0NETFMyenpwX1FiWFVfWg?oc=5",
+  "fecha": "2026-12-29T14:50:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "a3165eb0200a9c",
+  "fuente_id": "el-heraldo",
+  "titular": "Vicepresidente viaja a Estados Unidos para el encuentro del Escudo de las Américas convocado por Trump",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/colombia/2026/12/29/vicepresidente-viaja-a-estados-unidos-para-el-encuentro-del-escudo-de-las-americas-convocado-por-trump/",
+  "fecha": "2026-12-29T14:49:25+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "75b1e9fe68ddde",
   "fuente_id": "forbes",
   "titular": "2026 Drone Firsts: Swarms, Airborne Assault And Casualty Evacuation",
@@ -1514,6 +3774,16 @@
   "fecha": "2026-12-29T14:47:56+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "193f2ab51025e0",
+  "fuente_id": "oms",
+  "titular": "Untitled",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY3FFYWMtdEdNYjU4endWMk14MHZSTXlOS0JEck8wRWttOXhDNjY4UVBUTllMajZUVGVDVTBUb0F5clUyYXZ3eWw2ZEdjMnFUTkFvQ3NkN2xYVWN5Zk1qZTBkT3pqdS1vNFMtQjN0bHdRVlVNc0ZBWHpuVlZqUDBNa1Zicw?oc=5",
+  "fecha": "2026-12-29T14:47:44+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "184d82f51b5bfa",
@@ -1544,6 +3814,16 @@
   "fecha": "2026-12-29T14:42:51+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "e60bd227389c4d",
+  "fuente_id": "el-heraldo",
+  "titular": "Díaz-Canel agradece a Sheinbaum su “solidaridad y apoyo” tras el ataque de EE. UU. a Cuba",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/29/diaz-canel-agradece-a-sheinbaum-su-solidaridad-y-apoyo-tras-el-ataque-de-ee-uu-a-cuba/",
+  "fecha": "2026-12-29T14:42:50+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "8c4ab7b7713a48",
@@ -1586,6 +3866,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "8b36ead63c7b95",
+  "fuente_id": "yahoo-finance",
+  "titular": "Home prices jumped 2.5% in October even as mortgage rates hit their highest levels of the year",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdWJNLV9QdklmUGVVZGZRQ3NsZFNLRUhraW9tcFFDX1VjUVpBbmFjeWdQZDFBMHdxX3lqcHRITHRXZEdyczZOU3VIVnZ1a3dZdmFkYmhodGprTmtXelo3dmdQS3ZwQUlUTDVxSUxUbWhrMWpnMFRLcHNGZ0doQWEtUVV1Wnp6V0VMMXNEdi1iVGlaSGt0c0NxeDVFVGRMZHByZmJPQ3UxaVB1X2FqbTh4ZEJ5a0tvMmRVckF3cEwtMlZ0Q2pmbXFLa2xvVXZDV19laTN3Ql9sUDk0QTQ2dWU4em4wX0lieTlD?oc=5",
+  "fecha": "2026-12-29T14:39:57+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "c05a6da392f82f",
   "fuente_id": "yahoo-finance",
   "titular": "Google says hacker stole code from 2 Gemini AI models",
@@ -1596,6 +3886,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "c51aff61a5b77b",
+  "fuente_id": "el-heraldo",
+  "titular": "Irán rechaza las acusaciones de EE. UU. de haber suministrado drones de ataque a Cuba",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/mundo/2026/12/29/iran-rechaza-las-acusaciones-de-eeuu-de-haber-suministrado-drones-de-ataque-a-cuba/",
+  "fecha": "2026-12-29T14:36:30+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "a1cdf5fc5e5926",
   "fuente_id": "agronegocios",
   "titular": "Gobierno y arroceros acuerdan una hoja de ruta para reducir costos y organizar las siembras",
@@ -1604,6 +3904,16 @@
   "fecha": "2026-12-29T14:33:48+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "9f05cc70b68fa7",
+  "fuente_id": "el-heraldo",
+  "titular": "Linda Caicedo recibió el premio al mejor gol de la Liga F de España 2025-26",
+  "bajada": "",
+  "enlace": "https://www.elheraldo.co/deportes/2026/12/29/linda-caicedo-recibio-el-premio-al-mejor-gol-de-la-liga-f-de-espana-2025-26/",
+  "fecha": "2026-12-29T14:33:30+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "9969b1ff890695",
@@ -1634,6 +3944,16 @@
   "fecha": "2026-12-29T14:23:17+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "7225cc800d8b09",
+  "fuente_id": "wsj",
+  "titular": "Ant Group’s Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech",
+  "bajada": "",
+  "enlace": "https://www.wsj.com/pro/private-equity/ant-groups-robbyant-raises-around-900-million-to-develop-humanoid-robot-tech-28bd158b?mod=pls_whats_news_us_business_f",
+  "fecha": "2026-12-29T14:21:00+00:00",
+  "via": "rss",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "7058fb68af67a1",
@@ -1796,6 +4116,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "6e9bf498a42a51",
+  "fuente_id": "yahoo-finance",
+  "titular": "IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400. After a 29% Slide This Year, Here’s What Forced Index Buying Could Mean",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUZKNW9uTFk3MXNibnFWSkVlUlcwZGJHNnhFOWEyNjl5SDBlWVpfNGR5WUtGdnc1TGk4WHNUWHUyZ3hLelQ1U0VQTGJybnM5bk1QNzJva2s4UTJGMlpzcm5UcXFxM3BVRnlBR3NDQi1VLWhIU2Vval8yWDBmT3c1Q1VTMGdFeE00cUN3M2p3?oc=5",
+  "fecha": "2026-12-29T14:09:49+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "31a02d25fd29dc",
   "fuente_id": "unite-ai",
   "titular": "XtalPi Reports Early Ovarian Cancer Signal for AI-Designed SIGX1094",
@@ -1927,6 +4257,16 @@
   "enlace_google_news": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdlhFYnVhOWVOOWxqNm9aYi1pOGNvaTltU1BnLVYyaHpXNmtOYTRwYmY1amlEUjVnVlluN2Y5dlhCaXotdVhEODNYQW1RMEoyR3A3Z3BHY0tWaTBNOFU1VUxDZXlGU25PZ082M1RyTDJtZUl6ekpqQkZvQjdiSjdIbEZyX0tIMmJlMlB5b2IxUGN4RDc2RnJKLTJpTWx5YlQ5dW0zZXFrWU1nTzY3cE5VZUVocXhMODBTa0pqR0xOcEhlMktjWFFlWQ?oc=5"
  },
  {
+  "id": "2acebe523b5dee",
+  "fuente_id": "marklines",
+  "titular": "[Gen-AI Analysis] Electric/Autonomous Electrified Vehicles by Model",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CZXI1RDltYUF4Vl8wdTRkblRZVEZWSnNqTV9PNmNObzJsVWdSMHhsVklpZDdtbXZpZnJQUW1SUGxFSmNlQlBKZnRHSEt5ZjVlNW9UV29lTjF3Z3lQa1RTWWhDd1RfUGp2OTIxZFdR?oc=5",
+  "fecha": "2026-12-29T13:50:26+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "6cc58b406ec6ee",
   "fuente_id": "portafolio",
   "titular": "Propietarios en Bogotá tendrán hasta julio de 2027 para pagar la nueva sobretasa de alumbrado público",
@@ -1935,6 +4275,16 @@
   "fecha": "2026-12-29T13:47:29+00:00",
   "via": "portada",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "975dce77b5e194",
+  "fuente_id": "oms",
+  "titular": "- World Health Organization (WHO)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RUmNaVUFFMDNicVc0eXpHSERvZ29OdjI4SWVMYXFuMW9sNE8zZmNEN1RvQzVmUy1wNHBsdF9kZ0VKTjJ3T2NwcW5fbm83VEp3QndCVVhBTm9UaENTT1Z1RUJqMVE2aTJleEFqRlZ3?oc=5",
+  "fecha": "2026-12-29T13:45:15+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "51116e4fd36846",
@@ -2097,6 +4447,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "b81c5ea1dfe9e8",
+  "fuente_id": "yahoo-finance",
+  "titular": "GoPro captures new meme stock momentum after doubling in the past week",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0NjcjRhbjNfS3FaWGlTallWdVE5SGxCek5BNnRRM1hVc1R1OEhyRFFRakJLcUF3Tlp2cmx5VDZLQ2NNQ1dwQW5qRjFfYlRqSHpMMC11NTlMekQ0RGJCQ0RwdUstazdzNFVqNUJwU2hFR0h3UHl3a1h5Z20yYUhQalp4TmZiWV9XcEJDVFBBX3dINDR6OEZheFpRSkhKajRxSDFwTENHZTZ1LVdUSEpjSUNaOUpSYWFtVkk0YWhJTVEzaVltUlBabGU3cXpmLWc?oc=5",
+  "fecha": "2026-12-29T13:04:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-28T21:19:29+00:00"
+ },
+ {
   "id": "a1fd563e94d884",
   "fuente_id": "securityweek",
   "titular": "CISO Conversations: James Blake, CISO of CISOs",
@@ -2167,6 +4527,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "43ad2d51fcb2b4",
+  "fuente_id": "yahoo-finance",
+  "titular": "Some of the wildest stuff tech CEOs said in 2026",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3ZQRVUxMjk0NG0zbk9kVS1oS2xUMmUtMGcyQXJZYThpczl2UHpJdnpTRllvb18yQS1JZEVtSWNPLXVrRVZZUmhhTjVLMUZMWlBhNzlJdEVKOVRRbURKZFhHQ25JZllZMDBDa2F3ejVHajdvbmJuT0FNanEzaEhMaTZlLXFReW81cmNmaWt5eHJBQnN3Z2hNekptNnE5RzhDS2lPYVBfNk5HY3B2?oc=5",
+  "fecha": "2026-12-29T13:00:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "d7882e68c52fdf",
   "fuente_id": "la-republica",
   "titular": "Metro de Bogotá multó con $2.626 millones al concesionario de la Línea 1",
@@ -2205,6 +4575,16 @@
   "fecha": "2026-12-29T12:52:14+00:00",
   "via": "portada",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "086ce7501e9b14",
+  "fuente_id": "oms",
+  "titular": "WHA25.25 Modificación de los Estatutos del Centro Internacional de Investigaciones sobre el Cancer 1 La 25a Asamblea Mundial de",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTW5HWUFpM2llTnlPeDl5XzVyakVoRlRraVV1cGE1M1RPaXFfU3NDM3NaV053Q2ZRc2VDYzhqRDRtTURwbm9JQ0hNclAwdWY3YmdPZmNzWl9Bc0h3U002OTNjR3p5Vkl6MTZTM01taTRyejlQVW0zTHk5cDg4QXBQdEFQUQ?oc=5",
+  "fecha": "2026-12-29T12:46:50+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "bed8313f9c3261",
@@ -2355,6 +4735,17 @@
   "fecha": "2026-12-29T12:20:13+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "5ccea7d37c0fbd",
+  "fuente_id": "el-universal",
+  "titular": "¿Nuevo amor? El hombre con el que Sofía Vergara se estaría preparando para recibir el 2027",
+  "bajada": "",
+  "enlace": "https://www.eluniversal.com.co/farandula/2026/12/29/nuevo-amor-el-hombre-con-el-que-sofia-vergara-se-estaria-preparando-para-recibir-el-2027/",
+  "fecha": "2026-12-29T12:20:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00",
+  "enlace_google_news": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONmY4Vk1LMWltT25MZ1BVMUh6WGdONmlBQXA0UXZ6SmMxOFppbVUwSEdtd1RTbm14M2xtOVB1M3d1LWNydmNad1BqZTl4bWxEbGp6ekVHRGE3VzBOaFlDbzZVa0Vud2JxMHJHNm5oMzdJWTBfSHFUTnFwc1lmODcxY29QNEZPYlpUZm5sRmlwaFpqWEpmWGRFd2RlaGhqMHMxY1l4dDBHM0JFY3BQTS01MzYwT2hmYXh2VXM4SnJxN3Q3UEhIT1BOdmtxT2syN2FOeTZ5dXVTYlM?oc=5"
  },
  {
   "id": "4370c708615bc4",
@@ -2647,6 +5038,26 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "68f58862f76342",
+  "fuente_id": "oms",
+  "titular": "Untitled",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc0U2a0FVdHlWcUNQVkFFTlprX0tiWjF4Zlpxekx4LVRsMmxfODBTWEpHY09RQXhremxvSjJGb1FJTk5sSm9XN3lZc2drQ0NJbjhiUDNrNXhtMGg5alh2cHdxR3lkOWlKZ1dTemlHQXUtVnNVWnI5Yi1RUnNuQmc1WERnQQ?oc=5",
+  "fecha": "2026-12-29T11:37:27+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "eb6f3575dfa883",
+  "fuente_id": "portafolio",
+  "titular": "Ataque de EE. UU. a Cuba subió las tensiones entre Washington y el Kremlin: Rusia dice que Trump no informó a Putin",
+  "bajada": "",
+  "enlace": "https://www.portafolio.co/internacional/ataque-de-ee-uu-a-cuba-subio-las-tensiones-entre-washington-y-el-kremlin-rusia-dice-que-trump-no-informo-a-putin-509175",
+  "fecha": "2026-12-29T11:36:51+00:00",
+  "via": "portada",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "ede0d0282c63c2",
   "fuente_id": "business-wire",
   "titular": "NGL Energy Partners LP Announces Sale of Grand Mesa Pipeline",
@@ -2697,6 +5108,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "c7c2ad39318777",
+  "fuente_id": "yahoo-finance",
+  "titular": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVJjT3JILWUzZkNxbE9CUTFydG0tSmlqa3ByQmMyNU92YzRMN1NrOGVKWFF6R1ljY0p5VU1lRXJib0V4RHRQbW1pVWl3c3U4aVNIUE1SM1hHNnZ3UXNvbk1renV6Wnl1d3ZFN2E5MDV2YTVzRkV2ZnQ1dmpJVEY2VVRaVU90WVlyVlpOZFc1bDF3MWRUX05GaXAtTF80ajB0aEhzUGl3WVZuWmM?oc=5",
+  "fecha": "2026-12-29T11:30:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "4c06173ec69a9b",
   "fuente_id": "el-universal",
   "titular": "Estos son los nombres más registrados y los más raros en Colombia en 2026",
@@ -2706,6 +5127,16 @@
   "via": "google_news",
   "primera_vista": "2026-12-29T18:28:48+00:00",
   "enlace_google_news": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX05wT3NQa1NMN3Nkdms5alZaN3BSWnR3WktEUmttQ2pkandiUko5TmRWTEt5Uk5tZ3lmZWZXRC03d2s2bmpWZk9aVlFCYXRhalRBSm1ibHBVMk1qS2ZhQTh0QlhNSnptUTZON1dWZG9WYmxqVG5LYVJUVG1hcklpRzF3X3NpT1U4M2xzTEk0T2RENVl3TEVSTnlCY0lVRkpkTXVxOXBVLWJsa3o1X0xPUHE3Qk1fRUh2QVNQbXdaeEQ2ZUk?oc=5"
+ },
+ {
+  "id": "fbf2f4582b1448",
+  "fuente_id": "business-wire",
+  "titular": "Net Asset Value(s)",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdEtoREZuQ252QmJWbWpZa3RDLS1uMEg4SzJ3T2pMZFZiMDFRSzJuNlVzaUw4dXJVQVlkQTlHalpLMFQ0cHRpOWh6dHgxZ011SWdrYnVOd3dqMzB3dFIzZzVkd180aWJsblc4SXpDRjFSbjRYQWdvVWZTRUw2SUlrTHFuY3ZobDFSVEdnTkkwMTZRVjA2UGdnOUJsSFppOUowQnFmY0hzYW0xWURkQ1VMdTBSbkhGLUFxblFRU1BMQ045MTRENmJ5UA?oc=5",
+  "fecha": "2026-12-29T11:22:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "cade002c7e9f2c",
@@ -2756,6 +5187,16 @@
   "fecha": "2026-12-29T11:10:53+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "b7084d84bb7c6f",
+  "fuente_id": "the-manufacturer",
+  "titular": "Skills - Page 49 of 379 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPOGtSbi1nT0UzbVZDZUZBV0F6NkdsMXFKZ2M4cmo1QlRyV0EyeG9fanBlb0pTSzl4M3drTW8yRnM1VXUzTjgxbXNhckwwWXZUODlvdllaWGN4aFZHbWVDV3o5RXI3SHlXbktYODVwYkZ1ZDhsTmJJRUI5QTVOVnNWOFdTZzM5YnJFOGRKbnNiVXoxU2xRMmF2bUhYeXNNNVdvY29zNUU3Rm1zZjYzNEszLWFqa1VpbjctWFlWc3BESTg1VzhGVVhUS1MycGx0eXZna0cwVTRvVGxHTkxVanZlU2FKYTA2bVpUbWRoZUVCMHR1M1hTallYMDU3b05ucXdBN0pQY29zT0p6V1k3c0VKNGNsWEQzOTN2NEQxUzR0d2tfdw?oc=5",
+  "fecha": "2026-12-29T11:08:20+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "15b679aed6c45e",
@@ -2908,6 +5349,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "0771b1750a829a",
+  "fuente_id": "oms",
+  "titular": "EB15.R11 Comité de Expertos en Salud Mental : Cuarto informe El Consejo Ejecutivo 1. TOMA NOTA del cuarto informe del Comité d",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2g2M0h4aGJFODNZTnlSQTNfYmt0Y1Q3cHFPRkhKbjNiVFczcWRja2tzdFVodzZtOUt1bmx3V2tvVHVlNGF3aUE2WWdSb3FwRXdzUmN0bVVjZjM4SkVqT28zbkRBbWFrSTJYcUI5RzZMSTJYdzFWR1duTkxkZzQyVWw3WQ?oc=5",
+  "fecha": "2026-12-29T10:46:02+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "66d5d742b4479a",
   "fuente_id": "unite-ai",
   "titular": "South Korea Plans Early Rollout of Security-Specialized AI",
@@ -3038,6 +5489,26 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "150188c4be5bf8",
+  "fuente_id": "oms",
+  "titular": "CONSEJO EJECUTIVO 36a REUNION Ginebra, 24 - 25 de mayo de 1965 Agosto I965",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONTFlRjZ6aUFWQ25DVUpwSVViWU1qVUV2cnhYOGlobXZGUGFFRlJTSVZhUHREa2JnMnJuNkYxZmxSR3lSWGFEX3FaNk9PVzFkcTJZamIzZ0V6V1EySlBhQ0pvNm9STFI0RVNLSzhYZUw1OUk5NFVIYmRPdXJhbEIzQW9aYw?oc=5",
+  "fecha": "2026-12-29T09:48:46+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
+  "id": "cd5c848abf5727",
+  "fuente_id": "business-wire",
+  "titular": "Uncrated: Hasenkamp Looks Back on Its Artist Residency in Abu Dhabi",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVFNtdVFtR1ZrWXFJOE9hbGxQWlpBUUw5eTZkSE1OcjBmR1BYNlVtaE5ZRUY0Z2VZUHNqM1BieGpOeXRsOF82S1NDcTEwQU1LUnloTHpxSi01VlpjOFNYemlUX0RJUHJTdzdOZFlSR0hjMThsaW1oYzRzSFZlcWdnNmRNbkxHOC1WMU5tY2FjQTVYQ2YyYndMbnJEa3FOMmw0TzVmZ2FHSndXMVprU2Y1cFRXY3pvVXRaelhuWlloSlM?oc=5",
+  "fecha": "2026-12-29T09:46:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "ed15346a1d8e7a",
   "fuente_id": "forbes",
   "titular": "PlayStation Plus Free Games January 2027: Reveal Date, Rumors, Predictions And More",
@@ -3088,6 +5559,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "e4756db077aba0",
+  "fuente_id": "yahoo-finance",
+  "titular": "Stock Market News for Dec 29, 2026",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHNnSXEyN1JYUjhHNjZtaGhmWHh4Rkk1Mkw3Nm0tYTR6UUpsNndCaEo4c0RsSmVuWUozYm41cGZwZ0dFRUtCWFh2QWxGRWJ1aWF3TmRMLVFNbUZIaWx2N2prRlA0U1pFdkRvMDViOV8yR09YbzN5UmduSzlZZjVMQ21pRW4tUTk5b3N3TXVLRzVtV3c?oc=5",
+  "fecha": "2026-12-29T09:28:00+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "4089c47548f8a1",
   "fuente_id": "cybersecurity-news",
   "titular": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login",
@@ -3136,6 +5617,16 @@
   "fecha": "2026-12-29T08:45:42+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "4e97e52e418a4d",
+  "fuente_id": "oms",
+  "titular": "EB53.R16 Miembros que tienen atrasos de contribuciones de importancia bastante para que resulte aplicable lo dispuesto en el Art",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2xKbHN5dkxQODBvemhSTWptS2xoQWZtMFlXeE4ydzVDUUc4b3J2bEdkOTNSN19sRFRRRTRVRkd0b1Ntb3VKeHZicEF0Wk8xVEVjS1M2RGtmTUVFSzFxdWd1NjVUckR5ZDNHY1JfdHlMbnJiN181cVFiaTZTeXVhVl9UTQ?oc=5",
+  "fecha": "2026-12-29T08:45:24+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "b70ca0fa40eb34",
@@ -3318,6 +5809,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "450c1de7828ef8",
+  "fuente_id": "oms",
+  "titular": "CONSEJO EJECUTIVO 53a REUNION Ginebra, 15-25 de enero de 1974",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1ZNdHd1Qmg4R3g2d0NyUUd0bjhXS3pvMkE4Ri1sbEZnUHg2R0NxRUUxdXN6ZGdFSGtaTHBGbWtzeHRuTXlTWGtkblhIMm5EanA0QXRpLWxIRVdrdHUtUTdiX3kwTGdrOUFYUHZFZUs0RTRLYVRfVGt2SWZYa2V5aTVBUQ?oc=5",
+  "fecha": "2026-12-29T07:50:46+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "10b019e7896d71",
   "fuente_id": "the-hacker-news",
   "titular": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -3489,6 +5990,16 @@
   "primera_vista": "2026-12-29T18:28:48+00:00"
  },
  {
+  "id": "1871ddee8c826a",
+  "fuente_id": "bbva",
+  "titular": "Cómo me reconcilié con mi padre",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2kycTlIM2Zhb1JCWVpqWFh1RGI0QWlVSmVlRWQxTGpBTUlMbDhjVUcxQk12NS1WUDRPbWs0R3Y3b1VWaHdDemJQZXJyeUc5XzlGWENUYm91bnBaU3A2cTQxVkdNSktLX1BKRFlSOU1HVjZSRDlySnBpWFBtaXJ1ZlpXSFZjT2xvaXdPMWlzTkNEZmxiQm1kOEVzSkRQcnpPUlJfLTBTRVpsTURt?oc=5",
+  "fecha": "2026-12-29T05:49:03+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
+ },
+ {
   "id": "5bfe57138479f7",
   "fuente_id": "abc-economia",
   "titular": "El éxodo hotelero español de Cuba despeja el camino a las cadenas estadounidenses tras la ofensiva de Trump",
@@ -3537,6 +6048,16 @@
   "fecha": "2026-12-29T05:21:02+00:00",
   "via": "rss",
   "primera_vista": "2026-12-29T18:28:48+00:00"
+ },
+ {
+  "id": "6e5dc006a1ba04",
+  "fuente_id": "the-manufacturer",
+  "titular": "R&D - Page 70 of 273 - The Manufacturer",
+  "bajada": "",
+  "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPb2lRN2pmS1dqUWh3Tm02dGYwaVpySHkzbVZXanhSUlgzTmttTE44UkhLdmlLUWhCZ0N4LUI5SklwanRyZEI5UjcxZTR3ZjAxcXB5WkxndHAzNUpqT3RkMFFVbm1YY0RLZm04clZVdWg3dUw3WEtWSGlFTzhGMW9FanlXdEt4VmxlOENBY0dzeFFsdnUyUU1OSEJEZnZaOVdBT0dod0puZndXUUhlMl9jblhVQ1AwMmhVM2hnNTBPTnVOUEF0NDVHQmRIWXlSNkhkN2ZmVVoxanVMWUlMLVljRk9pWktSUlRqQ3dpUUFNYWx5UnpoczR4eEZfdDF4YkZZZ1BoT2l0U1p2QU53VTktYUNsR1VISVJ4bXhlWQ?oc=5",
+  "fecha": "2026-12-29T05:17:07+00:00",
+  "via": "google_news",
+  "primera_vista": "2026-12-30T18:13:35+00:00"
  },
  {
   "id": "7374c2b9681786",
